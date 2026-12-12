@@ -1,0 +1,142 @@
+{
+  "hook": "Cash-only Pilsen taqueria with a huge dining room and tacos until the early hours on weekends.",
+  "story": [
+    {
+      "text": "A counter-service taqueria on Blue Island Ave, open late: about 10pm on weeknights and into the early morning (2am to 4am) on weekends.",
+      "source_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "The space is large and high-ceilinged, with easy seating, which makes it a good fit for groups. You can also take your order to go.",
+      "source_ids": [
+        1,
+        5
+      ]
+    },
+    {
+      "text": "The business describes itself as built by immigrants, for immigrants and for the community around it.",
+      "source_ids": [
+        8
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Atotonilco specialty taco (steak with crema, tomato and onion)",
+    "why": "It's flavorful enough that you don't need salsa. The spicy, crispy al pastor and the carne asada are also good.",
+    "source_ids": [
+      1
+    ]
+  },
+  "local_tip": {
+    "text": "Bring cash. Tacos run around $4 each, and street parking is available nearby.",
+    "source_ids": [
+      1,
+      4,
+      7
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Late-night Mexican tacos are found in many cities, though this one is a Pilsen staple."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "like",
+    "summary": "Both like the tacos. Diners stress the low prices, quick service and roomy space; critics call it a good late-night pick."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp showed updated December 2026 reviews and posted hours for this address.",
+    "source_ids": [
+      4,
+      5,
+      6
+    ]
+  },
+  "coverage": "rich",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.theinfatuation.com/chicago/reviews/tortilleria-y-taquerias-atotonilco",
+      "title": "Tortiller\u00eda y Taquer\u00edas Atotonilco - Review - Pilsen - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.theinfatuation.com/chicago/guides/tacos-18th-street",
+      "title": "Where To Get Tacos On 18th Street - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://www.theinfatuation.com/chicago/cuisines/tacos",
+      "title": "Tacos - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://www.yelp.com/biz/taquerias-atotonilco-chicago-2?start=80",
+      "title": "TAQUERIAS ATOTONILCO - Updated December 2026 - 234 Reviews",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.yelp.com/biz/taquerias-atotonilco-chicago-2?start=120",
+      "title": "TAQUERIAS ATOTONILCO - Updated December 2026 - 235 Reviews",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/taquerias-atotonilco-chicago-2",
+      "title": "Taquerias Atotonilco - Chicago, IL - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d6696870-Reviews-Atotonilco-Chicago_Illinois.html",
+      "title": "ATOTONILCO, Chicago - Pilsen - Photos & Restaurant Reviews",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.facebook.com/atotonilcochicago/posts/today-is-crucial-as-many-businesses-are-choosing-to-close-and-stand-with-our-com/1410258197780199",
+      "title": "Today is crucial as many businesses are choosing to close and stand with ...",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "place": {
+    "id": "node-8508251818",
+    "name": "Taquieria Atotonilco",
+    "lat": 41.8590328,
+    "lon": -87.6599523,
+    "kind": "restaurant",
+    "cuisine": "mexican",
+    "address": "1637 South Blue Island Avenue",
+    "website": "",
+    "opening_hours": "",
+    "distance_m": 137,
+    "walk_min": 2
+  },
+  "generated_at": "2026-12-12 13:50"
+}

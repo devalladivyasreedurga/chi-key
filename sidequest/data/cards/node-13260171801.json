@@ -1,0 +1,94 @@
+{
+  "hook": "Family-run Pilsen coffeehouse with Mexican-flavored twists on your morning cup.",
+  "story": [
+    {
+      "text": "Run by mother and son Gaby Franco and Jose Franco Jr., the family opened this 18th Street spot in 2023. They are from Pilsen.",
+      "source_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "text": "It is the second shop for the family. The first opened in Garfield Ridge in 2019.",
+      "source_ids": [
+        4
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "",
+    "why": "",
+    "source_ids": []
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "A neighborhood coffeehouse, not a dish or style tied to Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "unknown",
+    "summary": "Diners rave about the coffee and its Mexican flavor twists. Press coverage of the Pilsen shop is mostly about its opening."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Hours posted for Monday through Tuesday, 6 am to 7 pm, as of December 2026.",
+    "source_ids": [
+      6
+    ]
+  },
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    4,
+    6,
+    7
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://blockclubchicago.org/2023/04/04/family-run-coffeehouse-opening-this-month-on-pilsens-18th-street-this-is-home",
+      "title": "Family-Run Coffeehouse Opening This Month On Pilsen's 18th Street",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://blockclubchicago.org/2026/02/08/a-cup-of-joe-cafe-faced-boycotts-for-its-anti-ice-stance-neighbors-showed-up-in-droves-to-show-support",
+      "title": "Neighbors Pack Southwest Side Coffee Shop To Show Support For ...",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://m.yelp.com/biz/a-cup-of-joe-chicago-4",
+      "title": "A CUP OF JOE - Updated December 2026 - 35 Reviews - 53 Photos",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d26335430-Reviews-A_Cup_of_Joe_Coffeehouse-Chicago_Illinois.html",
+      "title": "A Cup of Joe Coffeehouse - Chicago Restaurants - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "place": {
+    "id": "node-13260171801",
+    "name": "A Cup of Joe Coffeehouse",
+    "lat": 41.8577771,
+    "lon": -87.6592639,
+    "kind": "cafe",
+    "cuisine": "breakfast, coffee shop",
+    "address": "1309 West 18th Street",
+    "website": "https://a-cup-of-joe.com",
+    "opening_hours": "",
+    "distance_m": 14,
+    "walk_min": 1
+  },
+  "generated_at": "2026-12-12 13:50"
+}

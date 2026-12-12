@@ -1,0 +1,94 @@
+{
+  "hook": "A calm Pilsen cafe on Blue Island Ave with grilled veggie sandwiches and room to settle in.",
+  "story": [],
+  "must_order": {
+    "dish": "Veggie sandwich",
+    "why": "One regular calls it the best veggie sandwich ever, and the menu highlights a mix of grilled vegetables meant to win over meat eaters too.",
+    "source_ids": [
+      7,
+      8
+    ]
+  },
+  "local_tip": {
+    "text": "Good spot to bring a laptop or book; one regular calls it a perfect study spot.",
+    "source_ids": [
+      7
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "A neighborhood cafe with sandwiches and coffee, not a Chicago-specific dish or style."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "unknown",
+    "summary": "Diners praise the friendly staff, the veggie sandwich and the study-friendly vibe, with one noting a mixed-up order. No critic coverage found."
+  },
+  "status": {
+    "value": "unknown",
+    "evidence": "Only a business directory and Yelp pages list it at 1640 S Blue Island Ave, with no recent dates.",
+    "source_ids": [
+      7,
+      9
+    ]
+  },
+  "coverage": "thin",
+  "relevant_source_ids": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sources": [
+    {
+      "id": 5,
+      "url": "https://www.yelp.com/menu/efebinas-cafe-chicago-2/item/latte",
+      "title": "Latte - Menu - Efebina's Cafe - Chicago - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/menu/efebinas-cafe-chicago-2/item/espresso",
+      "title": "Espresso - Menu - Efebina's Cafe - Chicago - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.yelp.com/biz/efebinas-cafe-chicago-2",
+      "title": "Efebina's Cafe - 1640 S Blue Island Ave, Chicago, Illinois - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.yelp.com/menu/efebinas-cafe-chicago-2",
+      "title": "Efebina's Cafe - Menu - Chicago - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://coffeeshopatlas.com/illinois/chicago",
+      "title": "772 Coffee Shops in Chicago, IL [18 Matcha, 56 Roaster]",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "place": {
+    "id": "node-699226527",
+    "name": "Efebina's",
+    "lat": 41.8586987,
+    "lon": -87.6606769,
+    "kind": "cafe",
+    "cuisine": "",
+    "address": "",
+    "website": "",
+    "opening_hours": "",
+    "distance_m": 145,
+    "walk_min": 2
+  },
+  "generated_at": "2026-12-12 13:50"
+}

@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.tavily/
+.DS_Store
+
+# local only
+.claude/
+sidequest/data/monitors/

@@ -1,0 +1,149 @@
+{
+  "hook": "Cheesy, crisp-edged birria tacos with a rich consomm\u00e9 for dunking, in a tiny Pilsen shop.",
+  "story": [
+    {
+      "text": "The tacos are doused in chili-laden consomm\u00e9, layered with cheese, filled with beef birria (or chicken or shrimp) and crisped on the grill. You can mix and match in packs of three to 12.",
+      "source_ids": [
+        1
+      ]
+    },
+    {
+      "text": "It's a small counter-service room with only four tables. The decor is chaotic and charming, with Star Wars memorabilia and inspirational wooden signs.",
+      "source_ids": [
+        1
+      ]
+    },
+    {
+      "text": "A second location opened in Portage Park at 3904 N Cicero Ave, with quesabirria, tacos and birria ramen.",
+      "source_ids": [
+        2,
+        10
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Beef quesabirria tacos with consomm\u00e9",
+    "why": "Tender birria dunked in the broth and topped with spicy salsa verde, which cuts the richness. The meat is halal.",
+    "source_ids": [
+      1,
+      11
+    ]
+  },
+  "local_tip": {
+    "text": "Seating is very limited and lines can be long, so plan on takeout. Hours are Tuesday to Saturday, 11:30 to 8.",
+    "source_ids": [
+      1,
+      6,
+      11
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Quesabirria has roots in Jalisco and Tijuana, so it isn't a Chicago-born style."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "love",
+    "summary": "Both praise the tacos. Diners add that the line is long and the portions are generous."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Posted open at this address in December 2025, with fall 2026 hours listed and Yelp updated November 2026.",
+    "source_ids": [
+      10,
+      11,
+      6
+    ]
+  },
+  "coverage": "rich",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.theinfatuation.com/chicago/reviews/quesabirria-jalisco-tacos",
+      "title": "Quesabirria Jalisco Tacos - Review - Pilsen - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.theinfatuation.com/chicago/reviews/quesabirria-jalisco-tacos-2",
+      "title": "Quesabirria Jalisco Tacos 2 - Review - Portage Park - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://www.theinfatuation.com/chicago/guides/pilsen-restaurants",
+      "title": "The Best Restaurants In Pilsen - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://www.theinfatuation.com/chicago/guides/best-birria-tacos-chicago",
+      "title": "13 Great Birria Tacos In Chicago - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.theinfatuation.com/chicago/cuisines/tacos",
+      "title": "Tacos - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/quesabirria-jalisco-chicago-9",
+      "title": "QUESABIRRIA JALISCO - Updated November 2026 - 165 Reviews - 167 Photos - 1314 W 18th St, Chicago, Illinois - Tacos - Restaurant Reviews - Phone Number - Menu - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d26312308-Reviews-Quesabirria_Jalisco-Chicago_Illinois.html",
+      "title": "QUESABIRRIA JALISCO, Chicago - Pilsen - Restaurant Reviews, Photos ...",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 10,
+      "url": "https://www.facebook.com/quesabirriajalisco/videos/voted-best-tacos-in-chicago-2025quesabirria-jalisco-restaurant-now-open-1314-w-1/1554893832299455",
+      "title": "Quesabirria Jalisco Restaurant on Facebook: \"Voted BEST TACOS IN CHICAGO 2025 Quesabirria Jalisco Restaurant NOW OPEN! 1314 w 18th st #Pilsen #Ch\u2026\"",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 11,
+      "url": "https://margomoments.com/pilsen-food-guide",
+      "title": "Pilsen Food Guide: What to Eat in Chicago's Mexican Heart",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "place": {
+    "id": "node-5928912596",
+    "name": "Quesabirria Jalisco",
+    "lat": 41.8580162,
+    "lon": -87.6595637,
+    "kind": "restaurant",
+    "cuisine": "mexican",
+    "address": "1314 West 18th Street",
+    "website": "",
+    "opening_hours": "Tu-Sa 11:30-20:00",
+    "distance_m": 25,
+    "walk_min": 1
+  },
+  "generated_at": "2026-12-12 13:50"
+}

@@ -1,0 +1,118 @@
+{
+  "hook": "Garlicky tonkotsu and yakitori right across from Thalia Hall, handy before a show.",
+  "story": [
+    {
+      "text": "Takumi Ramen sits in Pilsen, directly across the street from Thalia Hall, which makes it a natural stop before a concert.",
+      "source_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "text": "Diners order food and ask for the check with buttons on the side of the table, so you won't miss the opening act. The concrete dining room is relaxed.",
+      "source_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Tonkotsu ramen",
+    "why": "The namesake bowl has a garlic-sweet broth you'll want to finish, with pleasantly firm noodles.",
+    "source_ids": [
+      1,
+      2
+    ]
+  },
+  "local_tip": {
+    "text": "BYOB friendly, and good for dining solo. Order with the table buttons if you're heading to a show.",
+    "source_ids": [
+      1,
+      2
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Japanese ramen and yakitori, not a style tied to Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "love",
+    "summary": "Critics praise the tonkotsu and yakitori; diners call out friendly, quick service and enjoy the kimchi, spicy tonkotsu and miso bowls."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp lists regular daily hours at 1239 W 18th St, and a critic guide was updated in 2026.",
+    "source_ids": [
+      5,
+      4
+    ]
+  },
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.theinfatuation.com/chicago/guides/the-best-ramen-in-chicago",
+      "title": "The 15 Best Ramen Spots In Chicago - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://theinfatuation.com/chicago/reviews/takumi-ramen",
+      "title": "Takumi Ramen - Review - Pilsen - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://www.theinfatuation.com/chicago/cuisines/japanese",
+      "title": "Japanese - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://www.theinfatuation.com/chicago/cuisines/ramen",
+      "title": "Ramen - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.yelp.com/biz/takumi-ramen-chicago-2",
+      "title": "Takumi Ramen - Chicago, IL - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/reservations/takumi-ramen-chicago-2",
+      "title": "Takumi Ramen - Reservations - Izakaya, Ramen, Desserts - Chicago ...",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "place": {
+    "id": "node-6397277460",
+    "name": "Takumi Ramen",
+    "lat": 41.8578137,
+    "lon": -87.6579875,
+    "kind": "restaurant",
+    "cuisine": "japanese",
+    "address": "1239 West 18th Street",
+    "website": "",
+    "opening_hours": "",
+    "distance_m": 109,
+    "walk_min": 1
+  },
+  "generated_at": "2026-12-12 13:50"
+}

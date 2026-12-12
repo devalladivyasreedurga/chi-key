@@ -1,0 +1,71 @@
+{
+  "hook": "A Pilsen panaderia on 18th Street for a sweet treat to take home.",
+  "story": [
+    {
+      "text": "It sits at 1339 W 18th St, on the Pilsen stretch of 18th Street known for vintage shops, a bookstore and plant and ceramics stores.",
+      "source_ids": [
+        1
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Pound cake with nuts",
+    "why": "A Yelp reviewer described a ring-shaped nut pound cake that was less dense than most pound cakes.",
+    "source_ids": [
+      5
+    ]
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Mexican panaderias exist well beyond Chicago; this one is a neighborhood bakery stop."
+  },
+  "locals_vs_critics": {
+    "locals": "unknown",
+    "critics": "like",
+    "summary": "Time Out points to it as a sweet stop on a Pilsen shopping stroll; the one local review only describes a cake."
+  },
+  "status": {
+    "value": "unknown",
+    "evidence": "Not confirmed either way. Check before you go.",
+    "source_ids": []
+  },
+  "coverage": "thin",
+  "relevant_source_ids": [
+    1,
+    5
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.timeout.com/chicago/shopping/chicagos-best-shopping-strolls",
+      "title": "Where to shop in Chicago this summer",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.yelp.com/biz/panaderia-del-refugio-chicago",
+      "title": "Panaderia Del Refugio - Chicago, Illinois - Yelp",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "place": {
+    "id": "node-6324287830",
+    "name": "Panaderia Del Refugio",
+    "lat": 41.8577489,
+    "lon": -87.6604073,
+    "kind": "bakery",
+    "cuisine": "",
+    "address": "1339 West 18th Street",
+    "website": "",
+    "opening_hours": "",
+    "distance_m": 93,
+    "walk_min": 1
+  },
+  "generated_at": "2026-12-12 13:50"
+}

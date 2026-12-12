@@ -1,0 +1,130 @@
+{
+  "hook": "A Pilsen breakfast and lunch spot on 18th Street, with vegetable hash and fresh juice.",
+  "story": [
+    {
+      "text": "Azul 18 is a BYOB breakfast and lunch spot in Pilsen, with dishes like s'mores Nutella French toast, breakfast burritos and burgers.",
+      "source_ids": [
+        3
+      ]
+    },
+    {
+      "text": "The owner also ran a second Azul 18 on Taylor Street, which closed in early November 2026. The Pilsen restaurant is still open.",
+      "source_ids": [
+        1
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Breakfast vegetable hash",
+    "why": "A local Pilsen guide recommends it for breakfast, along with a morning juice.",
+    "source_ids": [
+      2
+    ]
+  },
+  "local_tip": {
+    "text": "It's BYOB, so bring your own drinks. Hours run daytime only, breakfast and lunch.",
+    "source_ids": [
+      3,
+      7
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Mexican-leaning breakfast and brunch fare you could find in many cities."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "like",
+    "summary": "Diners rate it 4.1 stars and call it fun and relaxing; guides point to the breakfast hash and the BYOB brunch menu."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Owner said in December 2026 that the Pilsen location remains open; the Taylor Street branch closed.",
+    "source_ids": [
+      1
+    ]
+  },
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://blockclubchicago.org/2026/12/03/new-grocery-store-restaurants-bring-change-to-taylor-street",
+      "title": "New Grocery Store, Restaurants Bring Change To Taylor Street",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.wbez.org/chicago-neighborhoods/2024/11/14/pilsen-neighborhood-chicago-restaurants-bars-things-to-do",
+      "title": "The Pilsen neighborhood guide for eating and shopping - WBEZ Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://www.timeout.com/chicago/restaurants/azul-18",
+      "title": "Azul 18 | Restaurants in Lower West Side, Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://blockclubchicago.org/2023/08/15/3-pilsen-restaurants-targeted-in-weekend-break-ins-police-say",
+      "title": "3 Pilsen Restaurants Targeted In Weekend Break-Ins, Police Say",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/azul-18-chicago?start=260",
+      "title": "Azul 18 - Chicago, Illinois",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://m.yelp.com/biz/azul-18-chicago",
+      "title": "Azul 18",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d7173915-Reviews-Azul_18-Chicago_Illinois.html",
+      "title": "AZUL 18, Chicago - Pilsen",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://m.yelp.com/biz/azul-18-chicago-2",
+      "title": "AZUL 18 - Updated December 2026",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "place": {
+    "id": "node-6263803114",
+    "name": "Azul 18",
+    "lat": 41.8580471,
+    "lon": -87.6579046,
+    "kind": "restaurant",
+    "cuisine": "mexican",
+    "address": "1236 West 18th Street",
+    "website": "https://azul18chicago.com/",
+    "opening_hours": "",
+    "distance_m": 117,
+    "walk_min": 1
+  },
+  "generated_at": "2026-12-12 13:50"
+}

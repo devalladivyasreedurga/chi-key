@@ -1,0 +1,148 @@
+{
+  "hook": "Charcoal-grilled chicken in Pilsen with warm tortillas, pickled onions and salsa. Bring cash.",
+  "story": [
+    {
+      "text": "A small, cash-only Pilsen spot with about eight tables and a short menu built around chicken.",
+      "source_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "text": "The Pilsen original has a Ravenswood sibling on Lawrence Ave, which opened in 2025.",
+      "source_ids": [
+        2
+      ]
+    },
+    {
+      "text": "Yelp lists it at 19 years in business.",
+      "source_ids": [
+        8,
+        9
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Half or whole charcoal-grilled chicken",
+    "why": "Juicy, well-flavored charcoaled meat that comes with soft tortillas, pickled onions and salsa.",
+    "source_ids": [
+      1,
+      4
+    ]
+  },
+  "local_tip": {
+    "text": "Bring cash. Reviewers have pointed to Tuesday and Thursday buy-one-get-one-free half-chicken deals, but check that they still apply before you go.",
+    "source_ids": [
+      1,
+      4
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Charcoal-grilled Mexican-style chicken is found in many cities, not just Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "love",
+    "summary": "Both praise the chicken. Diners also mention fast, friendly service and a clean dining room."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp shows the 18th Street location with updates through December 2026.",
+    "source_ids": [
+      8,
+      9
+    ]
+  },
+  "coverage": "rich",
+  "relevant_source_ids": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    2
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.theinfatuation.com/chicago/guides/where-to-take-a-chronic-chicken-orderer",
+      "title": "Where To Take A Chronic Chicken Orderer - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.theinfatuation.com/chicago/reviews/pollo-express-lawrence-ave",
+      "title": "Pollo Express - Review - Ravenswood - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://www.theinfatuation.com/chicago/reviews/brasa-roja-express",
+      "title": "Brasa Roja - Review - Irving Park - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://www.theinfatuation.com/chicago/reviews/pollo-express",
+      "title": "Pollo Express - Review - Pilsen - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://m.yelp.com/biz/pollo-express-chicago-2?start=220",
+      "title": "POLLO EXPRESS - Updated October 2026 - 411 Reviews - 200 Photos",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://m.yelp.com/biz/pollo-express-chicago-2?start=160",
+      "title": "POLLO EXPRESS - Updated November 2026 - 409 Reviews",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://m.yelp.com/biz/pollo-express-chicago-2?start=80",
+      "title": "POLLO EXPRESS - Updated November 2026 - 409 Reviews",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://m.yelp.com/biz/pollo-express-chicago-2?start=40",
+      "title": "POLLO EXPRESS - 19 Years in Business - Updated December 2026",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://m.yelp.com/biz/pollo-express-chicago-2",
+      "title": "POLLO EXPRESS - 19 Years in Business - Updated December 2026",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "place": {
+    "id": "way-210222147",
+    "name": "Pollo Express",
+    "lat": 41.857721,
+    "lon": -87.6595468,
+    "kind": "fast_food",
+    "cuisine": "mexican",
+    "address": "1315 West 18th Street",
+    "website": "",
+    "opening_hours": "",
+    "distance_m": 29,
+    "walk_min": 1
+  },
+  "generated_at": "2026-12-12 13:50"
+}

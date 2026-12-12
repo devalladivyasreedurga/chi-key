@@ -1,0 +1,159 @@
+{
+  "hook": "Wood-fired Mexican seafood and a beach-party mood, right inside Pilsen's Thalia Hall building.",
+  "story": [
+    {
+      "text": "Chef Oliver Poilevey opened it in June 2024 with chef-partners Marcos Ascencio and Antonio Incandela and pastry chef Alex Martinez.",
+      "source_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "text": "It sits in the Thalia Hall building on 18th Street, in the old Dusek's space.",
+      "source_ids": [
+        2,
+        3,
+        8
+      ]
+    },
+    {
+      "text": "The team also runs Taqueria Ching\u00f3n, and the housemade tortillas and cheese-fried shrimp taco carry over from there.",
+      "source_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Tuna Tostada",
+    "why": "Baja tuna with salsa macha, black garlic and citrus. Critics call it a standout, and it's one of the most popular dishes on the menu.",
+    "source_ids": [
+      5,
+      6
+    ]
+  },
+  "local_tip": {
+    "text": "It gets packed, so book a reservation. Sit at the counter to watch the chefs work at the wood-fired oven.",
+    "source_ids": [
+      5,
+      9
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Mexican coastal seafood with a chef-driven twist, not a dish or style tied to Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "love",
+    "summary": "Both praise the tostadas, the seafood and the warm service."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp showed hours and fresh reviews as of December 2026, and a 2026 Restaurant Week menu is posted.",
+    "source_ids": [
+      6,
+      7,
+      10
+    ]
+  },
+  "coverage": "rich",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.theinfatuation.com/chicago/guides/best-mexican-restaurants-chicago",
+      "title": "The 23 Best Mexican Restaurants In Chicago - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://chicago.suntimes.com/food-and-restaurants/2024/07/17/thalia-hall-restaurant-mariscos-san-pedro-chef-oliver-poilevey",
+      "title": "Oliver Poilevey expands his Chicago food empire with Mariscos San Pedro, the new restaurant in Thalia Hall - Chicago Sun-Times",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://www.wbez.org/food-drink/2024/06/25/thalia-hall-restaurant-mariscos-san-pedro-chef-oliver-poilevey-le-bouchon",
+      "title": "Oliver Poilevey expands his Chicago food empire with Mariscos San Pedro, the new restaurant in Thalia Hall - WBEZ Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://www.timeout.com/chicago/restaurants/mariscos-san-pedro",
+      "title": "Review: Mariscos San Pedro Serves Some of the City\u2019s Best Mexican Seafood",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.theinfatuation.com/chicago/reviews/mariscos-san-pedro",
+      "title": "Mariscos San Pedro is a wildly delicious seafood party - Review - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/mariscos-san-pedro-chicago",
+      "title": "MARISCOS SAN PEDRO - Updated December 2026 - 141 Reviews - 512 Photos - 1227 W 18th St, Chicago, Illinois - Mexican - Restaurant Reviews - Phone Number - Menu - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://m.yelp.com/biz/mariscos-san-pedro-chicago?start=40",
+      "title": "MARISCOS SAN PEDRO - Updated December 2026 - 141 Reviews",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d28021020-Reviews-Mariscos_San_Pedro-Chicago_Illinois.html",
+      "title": "MARISCOS SAN PEDRO, Chicago - Pilsen - Restaurant Reviews, Photos ...",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://www.highstuff.com/best-seafood-restaurants-in-chicago",
+      "title": "The 9 Best Seafood Restaurants in Chicago",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 10,
+      "url": "https://www.dineit4ward.com/new/2026-chicago-restaurant-week-cant-miss-deals",
+      "title": "2026 Chicago Restaurant Week \u2018Can\u2019t Miss\u2019 Deals \u2014 Dine-It-4ward",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "place": {
+    "id": "node-4075429622",
+    "name": "Mariscos San Pedro",
+    "lat": 41.8578003,
+    "lon": -87.6574498,
+    "kind": "restaurant",
+    "cuisine": "mexican",
+    "address": "1227 West 18th Street",
+    "website": "https://mariscossanpedro.com",
+    "opening_hours": "",
+    "distance_m": 154,
+    "walk_min": 2
+  },
+  "generated_at": "2026-12-12 13:50"
+}

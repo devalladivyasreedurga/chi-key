@@ -1,0 +1,133 @@
+{
+  "hook": "Maxwell Street Market favorite turned Pilsen taqueria, with charcoal-grilled asada and al pastor on thick handmade tortillas.",
+  "story": [
+    {
+      "text": "Longtime Maxwell Street Market vendors, Rubi's moved into a brick-and-mortar space in Pilsen in 2021.",
+      "source_ids": [
+        2,
+        5
+      ]
+    },
+    {
+      "text": "The taqueria was featured on Netflix's Taco Chronicles, and the line often goes out the door, though it moves fast.",
+      "source_ids": [
+        11,
+        13
+      ]
+    },
+    {
+      "text": "The menu centers on tacos and quesadillas with charcoal-grilled asada and pastor.",
+      "source_ids": [
+        2,
+        5
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Al pastor and steak tacos",
+    "why": "Juicy meat on thick handmade tortillas. Also try the nopales, lengua and rajas tacos, plus the chilate drink.",
+    "source_ids": [
+      3,
+      13
+    ]
+  },
+  "local_tip": {
+    "text": "Hours are limited (Thursday to Sunday), so order ahead to skip the line and check the hours before you go.",
+    "source_ids": [
+      3,
+      5
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Excellent Mexican taqueria fare, but not a dish or style unique to Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "love",
+    "summary": "Critics praise the tacos and the Maxwell Street roots; diner reviews note huge tacos, tasty guac and homemade sauces."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Hours posted as Thursday to Sunday, and a recent guide still lists the Pilsen address.",
+    "source_ids": [
+      3,
+      13
+    ]
+  },
+  "coverage": "rich",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    11,
+    13
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://chicago.suntimes.com/2022/11/28/23482104/netflix-series-gives-chicago-mexican-restaurant-recognition-they-deserve-editorial",
+      "title": "Giving a shout-out to some of Chicago's Mexican restaurants",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://timeout.com/chicago/restaurants/best-mexican-restaurants-in-chicago-tacos-tamales-and-more",
+      "title": "38 Best Mexican Restaurants in Chicago to Try Right Now",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://www.theinfatuation.com/chicago/guides/chicago-best-tacos",
+      "title": "The Best Tacos In Chicago - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.timeout.com/chicago/restaurants/rubis-on-18th",
+      "title": "Rubi's on 18th | Restaurants in Lower West Side, Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://m.yelp.com/biz/rubis-chicago",
+      "title": "Rubi's - Chicago, IL",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 11,
+      "url": "https://www.instagram.com/reel/DezG6yXJu0U",
+      "title": "Are these the best tacos in Chicago? We always love to stop at ...",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 13,
+      "url": "https://www.texasmonthly.com/food/texans-guide-chicago-tacos",
+      "title": "The Texan\u2019s Guide to Chicago\u2019s Tacos",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "place": {
+    "id": "node-6280027510",
+    "name": "Rubi\u2019s Tacos",
+    "lat": 41.8580151,
+    "lon": -87.6596457,
+    "kind": "restaurant",
+    "cuisine": "mexican",
+    "address": "1316 West 18th Street",
+    "website": "https://rubischicago.square.site",
+    "opening_hours": "Th-Fr 11:00-18:00; Sa-Su 10:00-18:00",
+    "distance_m": 31,
+    "walk_min": 1
+  },
+  "generated_at": "2026-12-12 13:50"
+}

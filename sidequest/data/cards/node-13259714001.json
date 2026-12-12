@@ -1,0 +1,56 @@
+{
+  "hook": "",
+  "story": [],
+  "must_order": {
+    "dish": "",
+    "why": "",
+    "source_ids": []
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "A neighborhood burger spot; nothing ties it to a Chicago-only style."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "unknown",
+    "summary": "Only a Yelp listing mentions it, with a note that the staff is very friendly; no critic coverage."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp listing updated December 2026 shows posted hours at 1311 W 18th St.",
+    "source_ids": [
+      6
+    ]
+  },
+  "coverage": "thin",
+  "relevant_source_ids": [
+    6
+  ],
+  "sources": [
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/craft-burger-18-chicago",
+      "title": "CRAFT BURGER 18 - Updated December 2026 - 47 Reviews - Yelp",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "place": {
+    "id": "node-13259714001",
+    "name": "Craft Burger",
+    "lat": 41.8577857,
+    "lon": -87.6594042,
+    "kind": "restaurant",
+    "cuisine": "american, burger, hot dog",
+    "address": "1311 West 18th Street",
+    "website": "https://www.craftburger18.com/",
+    "opening_hours": "Su-Th 12:00-20:00; Fr-Sa 12:00-22:00",
+    "distance_m": 15,
+    "walk_min": 1
+  },
+  "generated_at": "2026-12-12 13:50"
+}

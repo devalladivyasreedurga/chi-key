@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Chicago Side Quest</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<style>
+  :root {
+    --blue: #41b6e6; --red: #e4002b; --ink: #15202b; --muted: #5b6875;
+    --bg: #f6f8fa; --card: #fff; --line: #e3e8ee; --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); }
+  header { background: #fff; border-bottom: 1px solid var(--line); padding: 12px 20px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .brand { display: flex; align-items: center; gap: 10px; margin-right: auto; }
+  .flag { width: 44px; height: 28px; border-radius: 4px; background:
+      linear-gradient(#fff 0 16%, var(--blue) 16% 33%, #fff 33% 67%, var(--blue) 67% 84%, #fff 84%);
+      display: grid; place-items: center; color: var(--red); font-size: 9px; letter-spacing: 1px; border: 1px solid var(--line); }
+  .brand h1 { font-size: 20px; margin: 0; letter-spacing: -.3px; }
+  .brand p { margin: 0; font-size: 12px; color: var(--muted); }
+  select, input, button { font: inherit; font-size: 14px; border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; background: #fff; }
+  button { cursor: pointer; }
+  button.primary { background: var(--ink); color: #fff; border-color: var(--ink); }
+  button.red { background: var(--red); color: #fff; border-color: var(--red); }
+  button:disabled { opacity: .5; cursor: wait; }
+  main { display: grid; grid-template-columns: 420px 1fr; height: calc(100vh - 62px); }
+  #list { overflow-y: auto; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+  #map { height: 100%; }
+  .spot { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; cursor: pointer; transition: box-shadow .15s, transform .15s; }
+  .spot:hover { box-shadow: 0 4px 16px rgba(0,0,0,.07); transform: translateY(-1px); }
+  .spot.closed { opacity: .55; }
+  .spot .top { display: flex; justify-content: space-between; gap: 8px; }
+  .spot h3 { margin: 0; font-size: 16px; }
+  .meta { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .hook { margin: 8px 0 0; font-size: 14px; line-height: 1.4; }
+  .hook.loading { color: var(--muted); font-style: italic; }
+  .badges { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+  .badge { font-size: 11px; padding: 3px 8px; border-radius: 999px; background: #eef2f6; color: var(--ink); }
+  .badge.chi { background: #e6f6fc; color: #0b6e94; }
+  .badge.open { background: #e8f7ee; color: #1f7a45; }
+  .badge.closed { background: #fde8eb; color: var(--red); }
+  .badge.thin { background: #fff4e0; color: #8a5a00; }
+  .section-title { font-size: 12px; text-transform: uppercase; letter-spacing: .8px; color: var(--muted); margin: 6px 2px 0; }
+  /* drawer */
+  #drawer { position: fixed; top: 0; right: 0; width: min(520px, 100%); height: 100vh; background: #fff; box-shadow: -8px 0 30px rgba(0,0,0,.12);
+            transform: translateX(105%); transition: transform .25s; z-index: 1000; overflow-y: auto; padding: 22px 24px 40px; }
+  #drawer.open { transform: none; }
+  #drawer .close { position: absolute; top: 14px; right: 14px; border: none; font-size: 22px; background: none; }
+  #drawer h2 { margin: 0 30px 4px 0; font-size: 24px; letter-spacing: -.4px; }
+  .block { margin-top: 18px; }
+  .block h4 { margin: 0 0 6px; font-size: 12px; text-transform: uppercase; letter-spacing: .8px; color: var(--muted); }
+  .must { background: #fff7f8; border: 1px solid #f8d2d8; border-radius: 12px; padding: 12px 14px; }
+  .must .dish { font-size: 18px; font-weight: 650; }
+  .cite { display: inline-block; font: 600 11px/1.6 ui-sans-serif, system-ui, sans-serif; color: #0b6e94; background: #e6f6fc; border-radius: 999px; padding: 0 8px; margin-left: 4px; text-decoration: none; white-space: nowrap; vertical-align: 2px; }
+  .cite:hover { background: #cdeefb; }
+  .drawer-hook { font: italic 19px/1.4 Georgia, "Times New Roman", serif; margin: 14px 0 0; }
+  .lore { margin-top: 18px; background: #fffaf0; border: 1px solid #f0e2c0; border-left: 5px solid var(--red); border-radius: 12px; padding: 16px 18px 6px; }
+  .lore h4 { margin: 0 0 10px; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--red); }
+  .lore p { font: 18px/1.6 Georgia, "Times New Roman", serif; margin: 0 0 14px; }
+  .lore p.none { font-size: 15px; color: var(--muted); }
+  .teaser { margin: 6px 0 0; font: 13px/1.45 Georgia, serif; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .meter a { display: inline-block; margin-top: 4px; }
+  .actions { position: sticky; bottom: -40px; background: #fff; border-top: 1px solid var(--line); margin: 20px -24px -40px; padding: 12px 24px 16px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .num-pin { width: 26px; height: 26px; border-radius: 50%; background: var(--red); color: #fff; display: grid; place-items: center; font-weight: 700; border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,.35); }
+  .quest-stop { cursor: pointer; }
+  .progress { font-size: 12px; color: var(--muted); padding: 0 2px; }
+  .meter { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .meter div { background: #f3f6f9; border-radius: 10px; padding: 10px; text-align: center; }
+  .meter b { display: block; font-size: 16px; margin-top: 2px; }
+  .sources a { display: block; font-size: 13px; color: var(--ink); margin: 6px 0; text-decoration: none; }
+  .sources a span { color: var(--muted); }
+  .sources a:hover { text-decoration: underline; }
+  .panel { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; }
+  .panel h3 { margin: 0 0 6px; font-size: 15px; }
+  .quest-stop { display: flex; gap: 10px; margin: 8px 0; }
+  .quest-stop .n { width: 24px; height: 24px; border-radius: 50%; background: var(--red); color: #fff; display: grid; place-items: center; font-size: 13px; flex: none; }
+  .alert { border-left: 4px solid var(--blue); padding: 6px 10px; margin: 8px 0; background: #f6fbfe; border-radius: 6px; font-size: 14px; }
+  .alert.urgent { border-color: var(--red); background: #fff6f7; }
+  .passport label { display: flex; gap: 8px; align-items: center; font-size: 14px; margin: 4px 0; }
+  .empty { color: var(--muted); font-size: 14px; padding: 20px 4px; }
+  .star-pin { color: var(--red); font-size: 22px; text-shadow: 0 1px 2px #fff; }
+  @media (max-width: 860px) { main { grid-template-columns: 1fr; grid-template-rows: 300px auto; height: auto; } #map { grid-row: 1; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="flag">★★★★</div>
+    <div><h1>Chicago Side Quest</h1><p>The local friend you don't have yet</p></div>
+  </div>
+  <select id="preset"></select>
+  <button id="locate">📍 Use my location</button>
+  <input id="minutes" type="number" value="45" min="10" max="240" style="width:80px" title="Minutes you have" />
+  <input id="prefs" placeholder="e.g. vegetarian, want something only Chicago has" style="width:300px" />
+  <button id="questBtn" class="red">Plan my side quest</button>
+  <button id="checkBtn" title="Re-check followed spots">🔔</button>
+</header>
+<main>
+  <div id="list"><div class="empty">Pick a neighborhood or use your location.</div></div>
+  <div id="map"></div>
+</main>
+<aside id="drawer"><button class="close" onclick="closeDrawer()">×</button><div id="drawerBody"></div></aside>
+
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const state = { places: [], cards: {}, markers: {}, here: null, hereMarker: null, route: null, stops: [], extra: "", open: null, run: 0, followed: new Set() };
+
+const PASSPORT = ["Italian beef (dipped, with giardiniera)", "Chicago-style hot dog (no ketchup!)", "Tavern-style thin crust", "Deep dish",
+                  "Jibarito", "Maxwell Street Polish", "Rainbow Cone", "Garrett-style caramel + cheese popcorn", "A shot of Malört (brave)"];
+const store = {
+  get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+};
+
+// ---------- map ----------
+const map = L.map("map").setView([41.8837, -87.6278], 15);
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>', maxZoom: 19,
+}).addTo(map);
+const starIcon = L.divIcon({ className: "", html: '<div class="star-pin">✶</div>', iconSize: [22, 22], iconAnchor: [11, 11] });
+
+async function api(path, body) {
+  const res = await fetch(path, body ? { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) } : {});
+  if (!res.ok) throw new Error((await res.json().catch(() => ({}))).detail || res.statusText);
+  return res.json();
+}
+
+// ---------- load spots ----------
+function clearRoute() {
+  if (state.route) { state.route.remove(); state.route = null; }
+  state.stops.forEach((m) => m.remove()); state.stops = [];
+}
+async function load(lat, lon) {
+  const run = ++state.run;  // a newer load() makes this one stop
+  state.here = [lat, lon]; state.extra = ""; closeDrawer();
+  Object.values(state.markers).forEach((m) => m.remove());
+  state.markers = {}; state.cards = {};
+  clearRoute();
+  map.setView([lat, lon], 16);
+  if (state.hereMarker) state.hereMarker.remove();
+  state.hereMarker = L.circleMarker([lat, lon], { radius: 8, color: "#41b6e6", fillOpacity: 1 }).addTo(map).bindTooltip("You are here");
+  $("#list").innerHTML = '<div class="empty">Finding independent spots nearby…</div>';
+  try {
+    const found = await api(`/api/nearby?lat=${lat}&lon=${lon}`);
+    if (run !== state.run) return;
+    state.places = found;
+  } catch (e) {
+    $("#list").innerHTML = `<div class="empty">Couldn't load places: ${esc(e.message)}</div>`; return;
+  }
+  if (!state.places.length) { $("#list").innerHTML = '<div class="empty">No independent spots found here. Try another area.</div>'; return; }
+  for (const p of state.places) {
+    state.markers[p.id] = L.marker([p.lat, p.lon], { icon: starIcon }).addTo(map).bindTooltip(p.name).on("click", () => openCard(p.id));
+  }
+  renderList();
+  // fetch lore cards, 3 at a time
+  const queue = [...state.places];
+  await Promise.all([0, 1, 2].map(async () => {
+    while (queue.length && run === state.run) {
+      const p = queue.shift();
+      let card;
+      try { card = await api("/api/card", { place: p }); }
+      catch (e) { card = { error: e.message }; }
+      if (run !== state.run) return;
+      state.cards[p.id] = card;
+      renderList();
+      if (state.open === p.id) openCard(p.id);
+    }
+  }));
+}
+
+function badges(c) {
+  if (!c || c.error) return "";
+  const b = [];
+  if (c.chicago_only?.value) b.push('<span class="badge chi">★ Chicago-only</span>');
+  if (c.status?.value === "open") b.push('<span class="badge open">✓ Appears open</span>');
+  if (c.status?.value === "closed") b.push('<span class="badge closed">Closed</span>');
+  if (c.coverage === "thin" || c.coverage === "none") b.push('<span class="badge thin">Hidden gem: little written yet</span>');
+  if (c.must_order?.dish) b.push(`<span class="badge">Get: ${esc(c.must_order.dish)}</span>`);
+  return `<div class="badges">${b.join("")}</div>`;
+}
+
+function renderList() {
+  const passport = store.get("passport", {});
+  const done = PASSPORT.filter((d) => passport[d]).length;
+  const ready = Object.keys(state.cards).length;
+  const progress = ready < state.places.length ? `<div class="progress">Reading up on the neighborhood… ${ready}/${state.places.length}</div>` : "";
+  $("#list").innerHTML = state.extra + progress + state.places.map((p) => {
+    const c = state.cards[p.id];
+    const hook = !c ? '<p class="hook loading">Asking the locals…</p>'
+      : c.error ? `<p class="hook loading">Couldn't build lore: ${esc(c.error)}</p>`
+      : `<p class="hook">${esc(c.hook || "Not much written about this one yet.")}</p>`;
+    return `<div class="spot ${c?.status?.value === "closed" ? "closed" : ""}" onclick="openCard('${p.id}')">
+      <div class="top"><h3>${esc(p.name)}</h3><span class="meta">${p.walk_min} min walk</span></div>
+      <div class="meta">${esc([p.cuisine || p.kind, p.address].filter(Boolean).join(" · "))}</div>
+      ${hook}${c?.story?.length ? `<p class="teaser">${esc(c.story[0].text)}</p>` : ""}${badges(c)}</div>`;
+  }).join("") + `
+    <div class="section-title">Dish passport · ${done}/${PASSPORT.length}</div>
+    <div class="panel passport">${PASSPORT.map((d) =>
+      `<label><input type="checkbox" ${passport[d] ? "checked" : ""} onchange="stamp('${esc(d)}', this.checked)"> ${esc(d)}</label>`).join("")}</div>`;
+}
+function stamp(d, on) { const p = store.get("passport", {}); p[d] = on; store.set("passport", p); renderList(); }
+
+// ---------- lore card drawer ----------
+const PUBS = { "chicago.eater.com": "Eater Chicago", "eater.com": "Eater", "chicagoreader.com": "Chicago Reader", "blockclubchicago.org": "Block Club",
+  "chicagotribune.com": "Tribune", "theinfatuation.com": "The Infatuation", "chicagomag.com": "Chicago Mag", "timeout.com": "Time Out",
+  "suntimes.com": "Sun-Times", "wbez.org": "WBEZ", "chicagobusiness.com": "Crain's", "reddit.com": "Reddit", "yelp.com": "Yelp", "tripadvisor.com": "Tripadvisor",
+  "m.yelp.com": "Yelp", "texasmonthly.com": "Texas Monthly", "instagram.com": "Instagram", "facebook.com": "Facebook" };
+const href = (u) => (/^https?:\/\//i.test(u || "") ? esc(u) : "#");
+function pub(url) {
+  try { const h = new URL(url).hostname.replace(/^(www|old)\./, ""); return PUBS[h] || h; } catch { return "source"; }
+}
+function chip(s) { return `<a class="cite" href="${href(s.url)}" target="_blank" rel="noopener" title="${esc(s.title)}">${esc(pub(s.url))} ↗</a>`; }
+function cite(ids, c) {
+  const found = (ids || []).map((id) => c.sources.find((x) => x.id === id)).filter(Boolean);
+  return [...new Map(found.map((s) => [pub(s.url), s])).values()].map(chip).join("");  // one chip per publication
+}
+const FACE = { love: "😍 Love it", like: "🙂 Like it", mixed: "😐 Mixed", dislike: "🙁 Not fans", unknown: "🤷 No word yet" };
+
+function openCard(id) {
+  const p = state.places.find((x) => x.id === id);
+  const c = state.cards[id];
+  const sameCard = state.open === id;
+  state.open = id;
+  if (!sameCard) map.panInside([p.lat, p.lon], { paddingTopLeft: [60, 60], paddingBottomRight: [Math.min(560, map.getSize().x - 120), 60] });  // keep the pin clear of the drawer
+  let body = `<h2>${esc(p.name)}</h2><div class="meta">${esc([p.cuisine || p.kind, p.address, p.walk_min + " min walk"].filter(Boolean).join(" · "))}</div>`;
+  if (!c) body += '<p class="hook loading">Still asking the locals… try again in a few seconds.</p>';
+  else if (c.error) body += `<p>${esc(c.error)}</p>`;
+  else {
+    body += badges(c);
+    if (c.hook) body += `<p class="drawer-hook">${esc(c.hook)}</p>`;
+    body += `<section class="lore"><h4>✶ The lore</h4>${c.story?.length
+      ? c.story.map((s) => `<p>${esc(s.text)}${cite(s.source_ids, c)}</p>`).join("")
+      : '<p class="none">No one has written this one\'s story yet. We only tell what a source says, so ask at the counter.</p>'}</section>`;
+    if (c.must_order?.dish) body += `<div class="block must"><h4>Must order</h4><div class="dish">${esc(c.must_order.dish)}${cite(c.must_order.source_ids, c)}</div><div>${esc(c.must_order.why)}</div></div>`;
+    if (c.local_tip?.text) body += `<div class="block"><h4>Local tip</h4><p>${esc(c.local_tip.text)}${cite(c.local_tip.source_ids, c)}</p></div>`;
+    const m = c.locals_vs_critics || {};
+    const side = (label, value, kind) => `<div>${label}<b>${FACE[value] || "?"}</b>${[...new Map(c.sources.filter((s) => s.kind === kind).map((s) => [pub(s.url), s])).values()].slice(0, 2).map(chip).join("")}</div>`;
+    body += `<div class="block"><h4>Diners vs. critics</h4><div class="meter">${side("Diners (Yelp, Tripadvisor)", m.locals, "local")}${side("Critics (press)", m.critics, "critic")}</div><p>${esc(m.summary)}</p></div>`;
+    body += `<div class="block"><h4>Still open?</h4><p>${esc(c.status?.evidence || "")}${cite(c.status?.source_ids, c)}</p></div>`;
+    if (c.chicago_only?.value) body += `<div class="block"><h4>Why it's Chicago-only</h4><p>${esc(c.chicago_only.why)}</p></div>`;
+    if (c.sources?.length) body += `<div class="block sources"><h4>Sources</h4>${c.sources.map((s) =>
+      `<a href="${href(s.url)}" target="_blank" rel="noopener">${esc(s.title || s.url)} <span>· ${esc(pub(s.url))}${s.published ? " · " + esc(s.published.slice(0, 16)) : ""}</span></a>`).join("")}</div>`;
+    const following = state.followed.has(p.name);
+    body += `<div class="actions"><button class="primary" ${following ? "disabled style='cursor:default'" : ""} onclick="follow('${id}', this)">${following ? "✓ Following" : "🔔 Follow this spot"}</button>
+             <button onclick="refreshCard('${id}', this)">↻ Refresh lore</button><span class="meta">Lore built ${esc(c.generated_at || "")}</span></div>`;
+  }
+  $("#drawerBody").innerHTML = body;
+  if (!sameCard) $("#drawer").scrollTop = 0;
+  $("#drawer").classList.add("open");
+}
+function closeDrawer() { state.open = null; $("#drawer").classList.remove("open"); }
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeDrawer(); });
+
+async function refreshCard(id, btn) {
+  btn.disabled = true; btn.textContent = "Re-asking the locals…";
+  const p = state.places.find((x) => x.id === id);
+  try { state.cards[id] = await api("/api/card", { place: p, refresh: true }); } catch (e) { alert(e.message); }
+  renderList(); openCard(id);
+}
+async function follow(id, btn) {
+  btn.disabled = true; btn.textContent = "Saving baseline…";
+  try {
+    const p = state.places.find((x) => x.id === id);
+    const r = await api("/api/follow", { place: p });
+    state.followed.add(p.name); updateBell();
+    btn.textContent = `✓ Following (${r.baseline_urls} pages baselined)`;
+  }
+  catch (e) { btn.textContent = "Failed: " + e.message; }
+}
+
+// ---------- quest ----------
+$("#questBtn").onclick = async () => {
+  const ready = state.places.filter((p) => state.cards[p.id] && !state.cards[p.id].error);
+  if (!ready.length) return alert("Load a neighborhood first.");
+  const btn = $("#questBtn"); btn.disabled = true; btn.textContent = "Planning…";
+  try {
+    const q = await api("/api/quest", { place_ids: ready.map((p) => p.id), places: ready, minutes: +$("#minutes").value, prefs: $("#prefs").value });
+    const stops = q.stops.map((s) => ({ ...s, p: state.places.find((x) => x.id === s.place_id) })).filter((s) => s.p);
+    clearRoute();
+    state.stops = stops.map((s, i) => L.marker([s.p.lat, s.p.lon], { zIndexOffset: 500, icon: L.divIcon({ className: "", html: `<div class="num-pin">${i + 1}</div>`, iconSize: [26, 26], iconAnchor: [13, 13] }) }).addTo(map).bindTooltip(s.p.name).on("click", () => openCard(s.p.id)));
+    state.route = L.polyline([state.here, ...stops.map((s) => [s.p.lat, s.p.lon])], { color: "#e4002b", weight: 4, dashArray: "6 8" }).addTo(map);
+    map.fitBounds(state.route.getBounds(), { padding: [40, 40] });
+    state.extra = `<div class="panel"><h3>🗺️ ${esc(q.title)}</h3>${stops.map((s, i) =>
+      `<div class="quest-stop" onclick="openCard('${s.p.id}')"><div class="n">${i + 1}</div><div><b>${esc(s.p.name)}</b> <span class="meta">${s.p.walk_min} min from start</span><br>Get: ${esc(s.order)}<div class="meta">${esc(s.why)}</div></div></div>`).join("")}
+      ${q.note ? `<p class="meta">${esc(q.note)}</p>` : ""}</div><div class="section-title">All nearby</div>`;
+    renderList(); $("#list").scrollTop = 0;
+  } catch (e) { alert(e.message); }
+  btn.disabled = false; btn.textContent = "Plan my side quest";
+};
+
+// ---------- monitor ----------
+function updateBell() { $("#checkBtn").textContent = state.followed.size ? `🔔 ${state.followed.size}` : "🔔"; }
+$("#checkBtn").onclick = async () => {
+  const btn = $("#checkBtn"); btn.disabled = true; btn.textContent = "Checking the web…";
+  try {
+    const alerts = await api("/api/monitor/check", {});
+    const follows = await api("/api/follows");
+    state.open = null;
+    $("#drawerBody").innerHTML = `<h2>🔔 Followed spots</h2>` + (!follows.length
+      ? '<p class="empty">You are not following anything yet. Open a spot and press “Follow this spot”.</p>'
+      : (alerts.length
+        ? alerts.map((a) => `<div class="alert ${a.level === "urgent" ? "urgent" : ""}"><b>${esc(a.place)}</b>: ${esc(a.message)}
+            ${a.links.map((l) => `<a class="meta" style="display:block" href="${href(l.url)}" target="_blank" rel="noopener">${esc(l.title || l.url)}</a>`).join("")}</div>`).join("")
+        : '<p class="empty">Nothing new since your last check.</p>')
+      + `<div class="block"><h4>Watching</h4>${follows.map((f) => `<p><b>${esc(f.name)}</b><br><span class="meta">followed ${esc(f.followed_at)} · checked ${esc(f.last_checked)}</span></p>`).join("")}</div>`);
+    $("#drawer").classList.add("open");
+  } catch (e) { alert(e.message); }
+  btn.disabled = false; updateBell();
+};
+
+// ---------- start ----------
+api("/api/presets").then((ps) => {
+  $("#preset").innerHTML = '<option value="">Jump to a neighborhood…</option>' + ps.map((p) => `<option value="${p.lat},${p.lon}">${esc(p.name)}</option>`).join("");
+});
+api("/api/follows").then((f) => { f.forEach((x) => state.followed.add(x.name)); updateBell(); });
+$("#preset").onchange = (e) => { if (e.target.value) { const [la, lo] = e.target.value.split(",").map(Number); load(la, lo); } };
+$("#locate").onclick = () => navigator.geolocation.getCurrentPosition(
+  (pos) => load(pos.coords.latitude, pos.coords.longitude),
+  () => alert("Couldn't get your location. Pick a neighborhood instead."));
+map.on("contextmenu", (e) => load(e.latlng.lat, e.latlng.lng)); // right-click map = start here
+</script>
+</body>
+</html>
