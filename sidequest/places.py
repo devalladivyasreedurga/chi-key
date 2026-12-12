@@ -58,7 +58,7 @@ def _fetch(query: str) -> dict:
             resp = httpx.post(
                 url,
                 data={"data": query},
-                headers={"User-Agent": "chicago-side-quest/0.1 (hackathon demo)"},
+                headers={"User-Agent": "chikey/0.1 (hackathon demo)"},
                 timeout=12,
             )
             resp.raise_for_status()

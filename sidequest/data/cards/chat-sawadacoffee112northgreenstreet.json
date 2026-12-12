@@ -1,0 +1,208 @@
+{
+  "hook": "Hiroshi Sawada's famous military latte, served in a Green Street barbecue hall with community benches.",
+  "story": [
+    {
+      "text": "Chicago restaurateur Brendan Sodikoff teamed up with Japanese latte artist Hiroshi Sawada to open this cafe inside Green Street Smoked Meats, in a corner of the building that wasn't being used.",
+      "source_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "Hiroshi Sawada is a World Latte Art Championship winner, and the cafe opened in 2014.",
+      "source_ids": [
+        14
+      ]
+    },
+    {
+      "text": "The cafe has community benches, a giant bar and a cobblestone courtyard, in an old building it shares with the barbecue restaurant.",
+      "source_ids": [
+        1,
+        5
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Military latte",
+    "why": "The signature drink: espresso and green tea with gentle white chocolate notes, strong and roasty. Pair it with a camouflage doughnut from Doughnut Vault.",
+    "source_ids": [
+      1,
+      2,
+      5
+    ]
+  },
+  "local_tip": {
+    "text": "Expect a line, especially on weekends. The cafe closes at 4pm and Green Street BBQ opens at 11am, so come for coffee first.",
+    "source_ids": [
+      2,
+      5,
+      7,
+      8
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "It's a Chicago original, but it also has a New York location, and specialty coffee isn't a Chicago-only style."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "like",
+    "summary": "Both praise the military latte and the vibe. Diners mention long lines; critics like it as a place to work."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Holiday posts say the Chicago location is open with regular hours, and Yelp was updated December 2026.",
+    "source_ids": [
+      6,
+      7,
+      10,
+      14
+    ]
+  },
+  "price_hint": {
+    "value": "$$",
+    "source_ids": [
+      1
+    ]
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "work-friendly",
+      "source_ids": [
+        3,
+        4,
+        13
+      ]
+    },
+    {
+      "tag": "lively",
+      "source_ids": [
+        1,
+        7
+      ]
+    }
+  ],
+  "coverage": "rich",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.timeout.com/chicago/restaurants/best-coffee-shops-in-chicago",
+      "title": "40 Best Coffee Shops in Chicago For A Pick Me Up In 2023",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.timeout.com/chicago/restaurants/sawada-coffee",
+      "title": "Sawada Coffee | Restaurants in West Loop, Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://www.theinfatuation.com/chicago/reviews/sawada-coffee",
+      "title": "Sawada Coffee - Review - West Loop - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://www.theinfatuation.com/chicago/guides/bars-restaurants-with-wifi-for-doing-work",
+      "title": "17 Places To Drink While You Get Work Done - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d12715112-Reviews-Sawada_Coffee-Chicago_Illinois.html",
+      "title": "SAWADA COFFEE, Chicago - West Side - Menu, Prices & Restaurant Reviews - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/sawada-coffee-chicago?start=45",
+      "title": "Sawada Coffee - Chicago - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.yelp.com/biz/sawada-coffee-chicago",
+      "title": "SAWADA COFFEE - Updated December 2026 - 1222 Reviews - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.yelp.com/biz/sawada-coffee-chicago?start=240",
+      "title": "SAWADA COFFEE - Updated December 2026 - 1222 Reviews - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://www.yelp.com/biz/sawada-coffee-chicago?start=40",
+      "title": "SAWADA COFFEE - Updated December 2026 - 1221 Reviews - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 10,
+      "url": "https://www.instagram.com/p/DSmq0A9kpyk",
+      "title": "Happy Holidays Sawada Coffee NYC and Chicago locations will be ...",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 13,
+      "url": "https://www.theinfatuation.com/chicago/guides/coffee-shops-chicago",
+      "title": "The Best Coffee Shops & Cafes In Chicago - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 14,
+      "url": "https://www.tourme.app/us/blog/best-coffee-chicago",
+      "title": "Best Coffee in Chicago (Ranked 2026)",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "chat-sawadacoffee112northgreenstreet",
+    "name": "Sawada Coffee",
+    "kind": "cafe",
+    "cuisine": "",
+    "address": "112 North Green Street",
+    "lat": 41.8836567,
+    "lon": -87.6487565,
+    "walk_min": 37,
+    "website": "",
+    "opening_hours": ""
+  },
+  "generated_at": "2026-12-12 14:11"
+}

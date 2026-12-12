@@ -1,14 +1,14 @@
 {
-  "hook": "A Pilsen breakfast and lunch spot on 18th Street, with vegetable hash and fresh juice.",
+  "hook": "Relaxed Pilsen breakfast and lunch spot on 18th Street with creative brunch plates and a BYOB setup.",
   "story": [
     {
-      "text": "Azul 18 is a BYOB breakfast and lunch spot in Pilsen, with dishes like s'mores Nutella French toast, breakfast burritos and burgers.",
+      "text": "Azul 18 is a BYOB spot in Pilsen serving breakfast and lunch, with dishes like s'mores Nutella French toast, breakfast burritos and burgers.",
       "source_ids": [
         3
       ]
     },
     {
-      "text": "The owner also ran a second Azul 18 on Taylor Street, which closed in early November 2026. The Pilsen restaurant is still open.",
+      "text": "The owner also ran a Taylor Street location, which closed in early November 2026. The Pilsen restaurant stayed open.",
       "source_ids": [
         1
       ]
@@ -16,34 +16,55 @@
   ],
   "must_order": {
     "dish": "Breakfast vegetable hash",
-    "why": "A local Pilsen guide recommends it for breakfast, along with a morning juice.",
+    "why": "A local Pilsen resident recommends it for breakfast, paired with a morning juice.",
     "source_ids": [
       2
     ]
   },
   "local_tip": {
-    "text": "It's BYOB, so bring your own drinks. Hours run daytime only, breakfast and lunch.",
+    "text": "Bring your own drinks, since it's BYOB. It serves breakfast and lunch, with posted hours running 8 am to 3 pm.",
     "source_ids": [
       3,
+      6,
       7
     ]
   },
   "chicago_only": {
     "value": false,
-    "why": "Mexican-leaning breakfast and brunch fare you could find in many cities."
+    "why": "Mexican-leaning brunch fare, not a dish tied specifically to Chicago."
   },
   "locals_vs_critics": {
     "locals": "like",
     "critics": "like",
-    "summary": "Diners rate it 4.1 stars and call it fun and relaxing; guides point to the breakfast hash and the BYOB brunch menu."
+    "summary": "Diners rate it well (4.1 on Yelp) and describe it as fun and relaxing; guides point to its breakfast."
   },
   "status": {
     "value": "open",
-    "evidence": "Owner said in December 2026 that the Pilsen location remains open; the Taylor Street branch closed.",
+    "evidence": "Block Club reported in December 2026 that the Pilsen location remains open.",
     "source_ids": [
       1
     ]
   },
+  "price_hint": {
+    "value": "$$",
+    "source_ids": [
+      6
+    ]
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "cozy",
+      "source_ids": [
+        8
+      ]
+    }
+  ],
   "coverage": "some",
   "relevant_source_ids": [
     1,
@@ -113,6 +134,7 @@
       "published": ""
     }
   ],
+  "under_the_radar": false,
   "place": {
     "id": "node-6263803114",
     "name": "Azul 18",
@@ -126,5 +148,5 @@
     "distance_m": 117,
     "walk_min": 1
   },
-  "generated_at": "2026-12-12 13:50"
+  "generated_at": "2026-12-12 14:05"
 }

@@ -1,0 +1,141 @@
+{
+  "hook": "A cluttered, old-school Chinatown shop for egg tarts, buns and traditional Chinese sweets.",
+  "story": [
+    {
+      "text": "Feida is a small, cluttered shop front on Wentworth Avenue with no-nonsense staff and a rough-around-the-edges charm.",
+      "source_ids": [
+        2
+      ]
+    },
+    {
+      "text": "The shop sells Western-style cakes and tarts alongside traditional Chinese treats.",
+      "source_ids": [
+        1
+      ]
+    },
+    {
+      "text": "A local post described it as an old-fashioned shop that has reopened in Chinatown.",
+      "source_ids": [
+        9
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Egg tarts",
+    "why": "Egg tarts, pastries and sesame balls are among the most-reviewed items on its Yelp menu, and critics steer you toward the traditional Chinese treats over the Western-style cakes.",
+    "source_ids": [
+      2,
+      6
+    ]
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Chinese bakery treats are found in Chinatowns everywhere, not a Chicago-specific style."
+  },
+  "locals_vs_critics": {
+    "locals": "unknown",
+    "critics": "like",
+    "summary": "Critics like the traditional Chinese treats and the shop's charm, but call the Western-leaning cakes ho-hum; the diner review text isn't available."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp listing updated November and December 2026 at 2228 S Wentworth Ave.",
+    "source_ids": [
+      6,
+      7
+    ]
+  },
+  "price_hint": {
+    "value": "$",
+    "source_ids": [
+      6
+    ]
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        2,
+        6
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    2,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.timeout.com/chicago/restaurants/feida-bakery",
+      "title": "Feida Bakery | Restaurants in Armour Square, Chicago - Time Out",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.timeout.com/chicago/restaurants/7-great-bakeries-in-chicagos-chinatown",
+      "title": "The Best Bakeries in Chicago's Chinatown - Time Out",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/feida-bakery-chicago?start=60",
+      "title": "FEIDA BAKERY - Updated December 2026 - 105 Reviews - 96 Photos - Affordability Rating ($) - 2228 S Wentworth Ave, Chicago, Illinois - Bakeries - Phone Number - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.yelp.com/biz/feida-bakery-chicago",
+      "title": "FEIDA BAKERY - Updated November 2026 - 105 Reviews - 96 Photos - 2228 S Wentworth Ave, Chicago, Illinois - Bakeries - Phone Number - Menu - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.yelp.com/biz/feida-bakery-chicago?start=40",
+      "title": "FEIDA BAKERY - Updated November 2026 - 105 Reviews - 96 Photos - 2228 S Wentworth Ave, Chicago, Illinois - Bakeries - Phone Number - Menu - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://www.facebook.com/tmahrep2/posts/im-in-springfield-this-week-but-i-have-to-make-a-24th-district-goodeats-post-to-/1374909291111974",
+      "title": "I'm in Springfield this week, but I have to make a 24th District #GoodEats post ...",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-10583112891",
+    "name": "Fei Da Bakery",
+    "lat": 41.8519948,
+    "lon": -87.6321563,
+    "kind": "bakery",
+    "cuisine": "",
+    "address": "2228 South Wentworth Avenue",
+    "website": "",
+    "opening_hours": "",
+    "distance_m": 58,
+    "walk_min": 1
+  },
+  "generated_at": "2026-12-12 14:32"
+}

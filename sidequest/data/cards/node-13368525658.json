@@ -1,0 +1,89 @@
+{
+  "hook": "Nepalese-Indian chai and snacks in the Loop, from a Chicago cafe known for its chai.",
+  "story": [
+    {
+      "text": "Chiya Chai is a Nepalese-Indian cafe known for 18 kinds of South Asian chai sourced from a family farm in Nepal.",
+      "source_ids": [
+        4
+      ]
+    },
+    {
+      "text": "The menu runs to momo dumplings, savory pies, curry bowls, parathas and chili-spiced wings.",
+      "source_ids": [
+        4
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "",
+    "why": "",
+    "source_ids": []
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Nepalese-Indian chai and chaat aren't a Chicago-specific style."
+  },
+  "locals_vs_critics": {
+    "locals": "unknown",
+    "critics": "unknown",
+    "summary": "Not enough coverage of this exact spot to compare critics and diners."
+  },
+  "status": {
+    "value": "unknown",
+    "evidence": "Its Loop location was reported open in May 2026, but nothing confirms this exact address.",
+    "source_ids": [
+      4
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [],
+  "coverage": "thin",
+  "relevant_source_ids": [
+    2,
+    4
+  ],
+  "sources": [
+    {
+      "id": 2,
+      "url": "https://blockclubchicago.org?p=1026132",
+      "title": "Chiya Chai Closes In Logan Square After A Decade, But Owners Promise NW Side Return",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://blockclubchicago.org/2026/05/18/chiya-chai-closes-in-logan-square-after-a-decade-but-owners-promise-nw-side-return",
+      "title": "Chiya Chai Closes In Logan Square After A Decade, But Owners Promise NW Side Return",
+      "kind": "critic",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-13368525658",
+    "name": "Chiya Chai",
+    "lat": 41.8834399,
+    "lon": -87.6300968,
+    "kind": "fast_food",
+    "cuisine": "",
+    "address": "50 West Washington Street",
+    "website": "",
+    "opening_hours": "Fr-Sa 11:00-22:00; Su-Th 11:00-21:00",
+    "distance_m": 192,
+    "walk_min": 2
+  },
+  "generated_at": "2026-12-12 14:20"
+}

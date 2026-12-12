@@ -1,0 +1,164 @@
+{
+  "hook": "Old-school counter diner in the lobby of the historic Pittsfield Building, with great lobby views.",
+  "story": [
+    {
+      "text": "It sits in the lobby of the historic Pittsfield Building at 55 E. Washington St. in the Loop, so even the 'outside' seating is indoors in the lobby.",
+      "source_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "A quick, endearing pitstop that is easy to miss, it was featured in the Chicago episode of 'Somebody Feed Phil'.",
+      "source_ids": [
+        3,
+        4
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Francheezie",
+    "why": "The cafe promotes it as a signature dish, a Chicago-style take on the hot dog.",
+    "source_ids": [
+      2
+    ]
+  },
+  "local_tip": {
+    "text": "Hours are posted as 7am to 3pm, so plan for breakfast or lunch.",
+    "source_ids": [
+      7,
+      8
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "It's a classic diner menu; the Francheezie is a local oddity but not the main draw."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "mixed",
+    "summary": "Diners praise quick, friendly service and big portions; Time Out calls the food unremarkable but loves the old-school feel."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp showed it with regular 7am\u20133pm hours and reviews updated December 2026.",
+    "source_ids": [
+      6,
+      7,
+      8
+    ]
+  },
+  "price_hint": {
+    "value": "$$",
+    "source_ids": [
+      7
+    ]
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        3,
+        6
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.timeout.com/chicago/restaurants/pittsfield-cafe",
+      "title": "Pittsfield Cafe | Restaurants in Loop, Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://blockclubchicago.org/2025/07/14/the-history-of-the-francheezie-chicagos-other-hot-dog",
+      "title": "The History Of The Francheezie, Chicago's Other Hot Dog",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://www.timeout.com/chicago/news/every-single-restaurant-featured-in-the-chicago-episode-of-somebody-feed-phil-061220?cid=chi~postrecirc~0615",
+      "title": "Every single restaurant featured in the Chicago episode of \u2018Somebody Feed Phil\u2019",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://www.timeout.com/chicago/news/every-single-restaurant-featured-in-the-chicago-episode-of-somebody-feed-phil-061220",
+      "title": "Every single restaurant featured in the Chicago episode of \u2018Somebody Feed Phil\u2019",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/pittsfield-cafe-chicago?start=240",
+      "title": "PITTSFIELD CAFE - Updated December 2026 - 935 Reviews - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.yelp.com/biz/pittsfield-cafe-chicago",
+      "title": "Pittsfield Cafe - Chicago, IL - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://m.yelp.com/biz/pittsfield-cafe-chicago?start=60",
+      "title": "Pittsfield Cafe",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://www.yelp.com/biz/pittsfield-cafe-chicago?start=20",
+      "title": "Pittsfield Cafe - Chicago",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 10,
+      "url": "https://www.yelp.com/biz/pittsfield-cafe-chicago?start=140",
+      "title": "Pittsfield Cafe - Chicago",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-2819241297",
+    "name": "Pittsfield Cafe",
+    "lat": 41.8830968,
+    "lon": -87.6255717,
+    "kind": "cafe",
+    "cuisine": "",
+    "address": "55 East Washington Street",
+    "website": "https://pittsfieldcafe.com/",
+    "opening_hours": "",
+    "distance_m": 196,
+    "walk_min": 2
+  },
+  "generated_at": "2026-12-12 14:21"
+}

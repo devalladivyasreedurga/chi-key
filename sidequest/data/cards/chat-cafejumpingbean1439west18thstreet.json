@@ -1,0 +1,209 @@
+{
+  "hook": "Pilsen's colorful 18th Street coffeehouse since 1994, with Mexican hot chocolate and art on the walls.",
+  "story": [
+    {
+      "text": "A neighborhood institution open since 1994, with colorful rooms and lots of local artwork.",
+      "source_ids": [
+        3,
+        5
+      ]
+    },
+    {
+      "text": "Owner Eleazar Delgado runs it as a community favorite and has been expanding with more Pilsen locations, including a new cafe with a full kitchen on Halsted.",
+      "source_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "It doubles as a community space, with art showings and occasional live music.",
+      "source_ids": [
+        11
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Mollete with Mexican hot chocolate",
+    "why": "A bolillo split and topped with refried beans, cheese, salsa and avocado, paired with the cafe's Mexican hot chocolate.",
+    "source_ids": [
+      3,
+      4
+    ]
+  },
+  "local_tip": {
+    "text": "It opens early, at 6 AM on weekdays, so it works for a grab-and-go breakfast before the train.",
+    "source_ids": [
+      11,
+      7
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "A great neighborhood cafe, but the style isn't unique to Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "love",
+    "summary": "Both praise the friendly staff, good coffee and sandwiches; one diner knocks the service."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp reviews updated November 2026 for this address, with posted hours of 6 AM to 7 PM.",
+    "source_ids": [
+      8,
+      11
+    ]
+  },
+  "price_hint": {
+    "value": "$",
+    "source_ids": [
+      5,
+      11
+    ]
+  },
+  "family_owned": {
+    "value": "true",
+    "evidence": "Founded and run by owner Eleazar Delgado, whose brother painted the mural at the new location.",
+    "source_ids": [
+      1,
+      2
+    ]
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "cozy",
+      "source_ids": [
+        11
+      ]
+    },
+    {
+      "tag": "work-friendly",
+      "source_ids": [
+        3,
+        5,
+        11
+      ]
+    },
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        3,
+        5
+      ]
+    },
+    {
+      "tag": "lively",
+      "source_ids": [
+        10
+      ]
+    }
+  ],
+  "coverage": "rich",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://blockclubchicago.org?p=939374",
+      "title": "Cafe Jumping Bean Is Brewing Up 3rd Location In Pilsen",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://blockclubchicago.org/2025/10/22/cafe-jumping-bean-is-brewing-up-3rd-location-in-pilsen",
+      "title": "Cafe Jumping Bean Is Brewing Up 3rd Location In Pilsen",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://www.theinfatuation.com/chicago/reviews/cafe-jumping-bean",
+      "title": "Cafe Jumping Bean - Review - Pilsen - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://www.theinfatuation.com/chicago/guides/coffee-shops-open-late-chicago",
+      "title": "15 Coffee Shops Open Late In Chicago - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.timeout.com/chicago/restaurants/best-coffee-shops-in-chicago",
+      "title": "40 Best Coffee Shops in Chicago For A Pick Me Up In 2023",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://m.yelp.com/biz/cafe-jumping-bean-chicago",
+      "title": "CAFE JUMPING BEAN - Updated August 2026 - 451 Photos & 501 Reviews - 1439 W 18th St, Chicago, Illinois - Cafes - Restaurant Reviews - Phone Number - Menu - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d840412-Reviews-Cafe_Jumping_Bean-Chicago_Illinois.html",
+      "title": "CAFE JUMPING BEAN, Chicago - Pilsen - Menu, Prices & Restaurant Reviews - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.yelp.com/biz/cafe-jumping-bean-chicago?start=320",
+      "title": "CAFE JUMPING BEAN - Updated November 2026 - 505 Reviews - 453 Photos - 1439 W 18th St, Chicago, Illinois - Cafes - Restaurant Reviews - Phone Number - Menu - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d840412-Reviews-or15-Cafe_Jumping_Bean-Chicago_Illinois.html",
+      "title": "CAFE JUMPING BEAN, Chicago - Menu, Prices & Restaurant Reviews",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 10,
+      "url": "https://m.yelp.com/biz/cafe-jumping-bean-chicago?start=60&ylist=pilsen-veg-chicago",
+      "title": "CAFE JUMPING BEAN - Updated September 2026 - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 11,
+      "url": "https://brewatlas.co/chicago/cafes/cafe-jumping-bean-lower-west-side",
+      "title": "Cafe Jumping Bean: Specialty Coffee in Lower West Side, Chicago | BrewAtlas",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "chat-cafejumpingbean1439west18thstreet",
+    "name": "Cafe Jumping Bean",
+    "kind": "cafe",
+    "cuisine": "",
+    "address": "1439 West 18th Street",
+    "lat": 41.8577238,
+    "lon": -87.6628124,
+    "walk_min": 4,
+    "website": "",
+    "opening_hours": ""
+  },
+  "generated_at": "2026-12-12 14:06"
+}

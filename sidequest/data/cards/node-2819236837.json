@@ -1,0 +1,69 @@
+{
+  "hook": "Acai bowls right on Wabash Avenue in the Loop.",
+  "story": [],
+  "must_order": {
+    "dish": "",
+    "why": "",
+    "source_ids": []
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Acai bowls are a common chain-style treat, not tied to Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "unknown",
+    "critics": "unknown",
+    "summary": "Not enough reviews for this location to compare diners and critics."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp page for the Wabash Ave location was updated December 2026 with daily hours.",
+    "source_ids": [
+      6
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [],
+  "coverage": "thin",
+  "relevant_source_ids": [
+    6,
+    11
+  ],
+  "sources": [
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/bliss-bowls-acai-chicago-4",
+      "title": "BLISS BOWLS ACAI - Updated December 2026 - 57 Reviews - Yelp",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-2819236837",
+    "name": "Bliss Bowls Acai",
+    "lat": 41.8837574,
+    "lon": -87.6259612,
+    "kind": "fast_food",
+    "cuisine": "",
+    "address": "115 North Wabash Avenue",
+    "website": "https://www.blissbowls.us/",
+    "opening_hours": "Mo-Su 09:00-20:00",
+    "distance_m": 152,
+    "walk_min": 2
+  },
+  "generated_at": "2026-12-12 14:20"
+}

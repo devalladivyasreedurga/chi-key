@@ -1,60 +1,91 @@
 {
-  "hook": "Cash-only Pilsen taqueria with a huge dining room and tacos until the early hours on weekends.",
+  "hook": "Cash-only Pilsen taqueria with a big dining room, open late for al pastor and steak tacos.",
   "story": [
     {
-      "text": "A counter-service taqueria on Blue Island Ave, open late: about 10pm on weeknights and into the early morning (2am to 4am) on weekends.",
+      "text": "The Pilsen counter-service taqueria stays open relatively late: until 10pm on weeknights and into the early morning hours on weekends.",
       "source_ids": [
         1,
         2
       ]
     },
     {
-      "text": "The space is large and high-ceilinged, with easy seating, which makes it a good fit for groups. You can also take your order to go.",
+      "text": "The spot describes itself as built by immigrants, for immigrants, and for a community that knows the value of hard work.",
+      "source_ids": [
+        8
+      ]
+    },
+    {
+      "text": "The dining room is large and high-ceilinged, which makes it easy to find seating and good for groups.",
       "source_ids": [
         1,
         5
       ]
-    },
-    {
-      "text": "The business describes itself as built by immigrants, for immigrants and for the community around it.",
-      "source_ids": [
-        8
-      ]
     }
   ],
   "must_order": {
-    "dish": "Atotonilco specialty taco (steak with crema, tomato and onion)",
-    "why": "It's flavorful enough that you don't need salsa. The spicy, crispy al pastor and the carne asada are also good.",
+    "dish": "Al pastor tacos",
+    "why": "Spicy, tender, well seasoned and crispy. The Atotonilco specialty (steak with crema, tomato and onion) is also flavorful enough to skip the salsa.",
     "source_ids": [
       1
     ]
   },
   "local_tip": {
-    "text": "Bring cash. Tacos run around $4 each, and street parking is available nearby.",
+    "text": "Bring cash. Weekend nights run very late, but hours vary, so check before a late run.",
     "source_ids": [
       1,
-      4,
-      7
+      2,
+      7,
+      9
     ]
   },
   "chicago_only": {
     "value": false,
-    "why": "Late-night Mexican tacos are found in many cities, though this one is a Pilsen staple."
+    "why": "Tacos are a staple across Chicago, not a style unique to the city."
   },
   "locals_vs_critics": {
-    "locals": "love",
+    "locals": "like",
     "critics": "like",
-    "summary": "Both like the tacos. Diners stress the low prices, quick service and roomy space; critics call it a good late-night pick."
+    "summary": "Both praise the tasty, affordable tacos and the roomy dining space."
   },
   "status": {
     "value": "open",
-    "evidence": "Yelp showed updated December 2026 reviews and posted hours for this address.",
+    "evidence": "Yelp listing updated December 2026 shows current hours and reviews for this address.",
     "source_ids": [
       4,
       5,
       6
     ]
   },
+  "price_hint": {
+    "value": "$",
+    "source_ids": [
+      4,
+      5,
+      7
+    ]
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        1,
+        4,
+        7
+      ]
+    },
+    {
+      "tag": "lively",
+      "source_ids": [
+        9
+      ]
+    }
+  ],
   "coverage": "rich",
   "relevant_source_ids": [
     1,
@@ -123,8 +154,16 @@
       "title": "Today is crucial as many businesses are choosing to close and stand with ...",
       "kind": "web",
       "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://www.instagram.com/p/DgLxBBNutfl",
+      "title": "Black Wednesday in Pilsen calls for tacos after hours at Atotonilco! \ud83c\udf2e We' ...",
+      "kind": "web",
+      "published": ""
     }
   ],
+  "under_the_radar": false,
   "place": {
     "id": "node-8508251818",
     "name": "Taquieria Atotonilco",
@@ -138,5 +177,5 @@
     "distance_m": 137,
     "walk_min": 2
   },
-  "generated_at": "2026-12-12 13:50"
+  "generated_at": "2026-12-12 14:05"
 }

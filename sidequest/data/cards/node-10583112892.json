@@ -1,0 +1,56 @@
+{
+  "hook": "",
+  "story": [],
+  "must_order": {
+    "dish": "",
+    "why": "",
+    "source_ids": []
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": ""
+  },
+  "locals_vs_critics": {
+    "locals": "unknown",
+    "critics": "unknown",
+    "summary": "Nothing written about this place turned up."
+  },
+  "status": {
+    "value": "unknown",
+    "evidence": "Not confirmed either way. Check before you go.",
+    "source_ids": []
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [],
+  "coverage": "none",
+  "relevant_source_ids": [],
+  "sources": [],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-10583112892",
+    "name": "Daiquan Noodles",
+    "lat": 41.8519483,
+    "lon": -87.6322068,
+    "kind": "restaurant",
+    "cuisine": "noodle",
+    "address": "2230 South Wentworth Avenue",
+    "website": "",
+    "opening_hours": "",
+    "distance_m": 64,
+    "walk_min": 1
+  },
+  "generated_at": "2026-12-12 14:32"
+}

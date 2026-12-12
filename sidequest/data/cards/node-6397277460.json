@@ -1,15 +1,16 @@
 {
-  "hook": "Garlicky tonkotsu and yakitori right across from Thalia Hall, handy before a show.",
+  "hook": "Garlic-sweet tonkotsu steps from Thalia Hall, with tableside buttons to order and ask for the check.",
   "story": [
     {
-      "text": "Takumi Ramen sits in Pilsen, directly across the street from Thalia Hall, which makes it a natural stop before a concert.",
+      "text": "Takumi Ramen is a laid-back Pilsen ramen spot across the street from Thalia Hall, with a concrete dining room.",
       "source_ids": [
         1,
+        2,
         4
       ]
     },
     {
-      "text": "Diners order food and ask for the check with buttons on the side of the table, so you won't miss the opening act. The concrete dining room is relaxed.",
+      "text": "Buttons on the side of each table let you order food and request the check, so it works well before a show.",
       "source_ids": [
         1,
         2
@@ -18,14 +19,14 @@
   ],
   "must_order": {
     "dish": "Tonkotsu ramen",
-    "why": "The namesake bowl has a garlic-sweet broth you'll want to finish, with pleasantly firm noodles.",
+    "why": "The namesake tonkotsu has a garlic-sweet broth you'll want to finish, with pleasantly firm noodles. The pork belly yakitori and shrimp shumai also get praise.",
     "source_ids": [
       1,
       2
     ]
   },
   "local_tip": {
-    "text": "BYOB friendly, and good for dining solo. Order with the table buttons if you're heading to a show.",
+    "text": "It's BYOB, and the table buttons mean you can get to a Thalia Hall show on time.",
     "source_ids": [
       1,
       2
@@ -38,16 +39,43 @@
   "locals_vs_critics": {
     "locals": "love",
     "critics": "love",
-    "summary": "Critics praise the tonkotsu and yakitori; diners call out friendly, quick service and enjoy the kimchi, spicy tonkotsu and miso bowls."
+    "summary": "Critics praise the tonkotsu and yakitori; diners mention friendly, quick service and enjoy the kimchi, spicy tonkotsu and miso bowls."
   },
   "status": {
     "value": "open",
-    "evidence": "Yelp lists regular daily hours at 1239 W 18th St, and a critic guide was updated in 2026.",
+    "evidence": "Yelp lists regular daily hours at this address, and a critic guide updated in 2026 still features it.",
     "source_ids": [
-      5,
-      4
+      1,
+      5
     ]
   },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "tag": "cozy",
+      "source_ids": [
+        1,
+        2
+      ]
+    }
+  ],
   "coverage": "some",
   "relevant_source_ids": [
     1,
@@ -101,6 +129,7 @@
       "published": ""
     }
   ],
+  "under_the_radar": false,
   "place": {
     "id": "node-6397277460",
     "name": "Takumi Ramen",
@@ -114,5 +143,5 @@
     "distance_m": 109,
     "walk_min": 1
   },
-  "generated_at": "2026-12-12 13:50"
+  "generated_at": "2026-12-12 14:05"
 }

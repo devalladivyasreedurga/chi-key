@@ -1,0 +1,172 @@
+{
+  "hook": "A cozy, holiday-dressed Loop standby that served shoppers and hotel guests for over two decades.",
+  "story": [
+    {
+      "text": "Atwood sat at 1 W Washington St in the Loop, at the base of the landmark building that houses the Staypineapple hotel, and welcomed neighbors, hotel guests and visitors for over two decades.",
+      "source_ids": [
+        6,
+        11,
+        13
+      ]
+    },
+    {
+      "text": "It was a downtown standby for tourists and locals recovering from a big shopping trip to Macy's.",
+      "source_ids": [
+        3
+      ]
+    },
+    {
+      "text": "The space has since been taken over by Mariela, a new seafood restaurant from the Mirra team, after sitting vacant for a while.",
+      "source_ids": [
+        4,
+        11
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Duck hash",
+    "why": "A winter warmer with sweet potato and a poached duck egg, served in 2014.",
+    "source_ids": [
+      2
+    ]
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "A hotel-based American restaurant, not tied to a Chicago-specific dish or style."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "like",
+    "summary": "Diners called it small, warm and elegant, and critics praised its cozy feel and holiday decor."
+  },
+  "status": {
+    "value": "unknown",
+    "evidence": "Not confirmed either way. Check before you go.",
+    "source_ids": []
+  },
+  "price_hint": {
+    "value": "$$",
+    "source_ids": [
+      2
+    ]
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "cozy",
+      "source_ids": [
+        1,
+        6
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    9,
+    10,
+    11,
+    13
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.timeout.com/chicago/restaurants/8-chicago-restaurants-decorated-for-the-holiday-season",
+      "title": "8 Chicago restaurants decorated for the holiday season",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.chicagobusiness.com/article/20140326/BLOGS09/140329896/getting-their-duck-eggs-in-a-row",
+      "title": "Getting their duck (eggs) in a row | Crain's Chicago Business",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://www.timeout.com/chicago/restaurants/atwood",
+      "title": "Atwood | Restaurants in Loop, Chicago - Time Out",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://www.timeout.com/chicago/news/a-new-restaurant-by-the-award-winning-mirra-team-just-opened-in-chicago-050826",
+      "title": "Seafood Restaurant Mariela is Now Open in Chicago's Loop",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.tripadvisor.com/LocationPhotoDirectLink-g35805-d427789-i41451023-Atwood-Chicago_Illinois.html",
+      "title": "Atwood Cafe exterior - Picture of Atwood, Chicago - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.tripadvisor.com/LocationPhotoDirectLink-g35805-d427789-i129252037-Atwood-Chicago_Illinois.html",
+      "title": "Picture of Atwood, Chicago - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://www.tripadvisor.com/LocationPhotoDirectLink-g35805-d427789-i426135665-Atwood-Chicago_Illinois.html",
+      "title": "Atwood Burger - Picture of Atwood, Chicago - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 10,
+      "url": "https://www.yelp.com/biz/atwood-chicago",
+      "title": "Atwood - Chicago, Illinois - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 11,
+      "url": "https://whatnow.com/chicago/restaurants/award-winning-chef-to-open-concept-in-former-atwood-space-downtown",
+      "title": "Award-Winning Chef to Open Concept in Former Atwood Space Downtown",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 13,
+      "url": "https://tavily.com/knowledge/company/cfdjWAhif5i3",
+      "title": "ATWOOD RESTAURANT",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-2819355816",
+    "name": "Atwood",
+    "lat": 41.8830549,
+    "lon": -87.6281296,
+    "kind": "restaurant",
+    "cuisine": "",
+    "address": "1 West Washington Street",
+    "website": "https://atwoodrestaurant.com/",
+    "opening_hours": "",
+    "distance_m": 77,
+    "walk_min": 1
+  },
+  "generated_at": "2026-12-12 14:20"
+}

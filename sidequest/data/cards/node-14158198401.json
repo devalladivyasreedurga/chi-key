@@ -1,0 +1,155 @@
+{
+  "hook": "Sichuan Chinatown spot famous for a giant bowl of sour, tingly pickled fish.",
+  "story": [
+    {
+      "text": "A Chinatown Sichuan restaurant on Cermak Road, about three years old as of late 2025, with cartoony bear-fish creatures painted on its light blue walls.",
+      "source_ids": [
+        1,
+        2,
+        10
+      ]
+    },
+    {
+      "text": "Known for the sour and fermented side of Sichuan cooking, with pickled fish and golden sour fatty beef soup as signatures.",
+      "source_ids": [
+        12
+      ]
+    },
+    {
+      "text": "Chicago magazine featured it, and a Tripadvisor review calls it a welcome Chinatown surprise with authentic Szechuan dishes.",
+      "source_ids": [
+        5
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Pickled fish",
+    "why": "Tender bass in a tangy, tingly broth with sour mustard greens, served in a hubcap-sized bowl. Ask for mild to taste the peppercorns and the nuance.",
+    "source_ids": [
+      1,
+      2,
+      10
+    ]
+  },
+  "local_tip": {
+    "text": "Come with a group: the small pickled fish bowl is huge, and split bowls let you pair it with a second broth dish like spicy boiled beef or fish in tomato broth.",
+    "source_ids": [
+      2,
+      10
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "It's regional Sichuan cooking, not a Chicago-born dish or style."
+  },
+  "locals_vs_critics": {
+    "locals": "unknown",
+    "critics": "love",
+    "summary": "Critics at the Sun-Times, WBEZ and The Infatuation rave about the pickled fish; diner review text isn't available."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Recent 2025 coverage lists it open daily from 11:30 a.m. at 230 W. Cermak Rd.",
+    "source_ids": [
+      1,
+      10
+    ]
+  },
+  "price_hint": {
+    "value": "$$$",
+    "source_ids": [
+      1,
+      10
+    ]
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "lively",
+      "source_ids": [
+        2
+      ]
+    }
+  ],
+  "coverage": "rich",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    12
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://chicago.suntimes.com/food-drink/2025/12/22/best-chicago-restaurants-2025-guide-meals-dinner-lunch-dessert",
+      "title": "The best things we ate around Chicago in 2025 - Chicago Sun-Times",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.theinfatuation.com/chicago/guides/the-best-chinese-restaurants-in-chicago",
+      "title": "The 23 Best Chinese Restaurants In Chicago - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://theinfatuation.com/chicago/reviews/yao-yao",
+      "title": "Yao Yao - Review - Chinatown - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://www.yelp.com/biz/yao-yao-chicago",
+      "title": "Yao Yao - Chicago, IL - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d25364711-Reviews-Yao_Yao-Chicago_Illinois.html",
+      "title": "YAO YAO, Chicago - Chinatown - Photos & Restaurant Reviews",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 10,
+      "url": "https://www.wbez.org/food-drink/2025/12/22/best-chicago-restaurants-2025-guide-meals-dinner-lunch-dessert",
+      "title": "The best things we ate around Chicago in 2025 - WBEZ Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 12,
+      "url": "https://www.wttw.com/playlist/2026/06/05/guide-regional-chinese-food-chicago",
+      "title": "A Guide to Regional Chinese Food in Chicago | WTTW Chicago",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-14158198401",
+    "name": "Yao Yao",
+    "lat": 41.8531137,
+    "lon": -87.6329043,
+    "kind": "restaurant",
+    "cuisine": "",
+    "address": "228-234 West Cermak Road",
+    "website": "",
+    "opening_hours": "",
+    "distance_m": 101,
+    "walk_min": 1
+  },
+  "generated_at": "2026-12-12 14:32"
+}

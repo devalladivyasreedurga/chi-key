@@ -1,0 +1,162 @@
+{
+  "hook": "Second-floor Chinatown dim sum hall with a dragon mural, lazy Susans and a weekend line.",
+  "story": [
+    {
+      "text": "A longtime Chinatown staple just past the Welcome to Chinatown gate, with a large second-floor dining room reached by a staircase.",
+      "source_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "Its menu centers on dim sum and Cantonese dishes, served under a replica of the Nine Dragon Wall.",
+      "source_ids": [
+        9,
+        11
+      ]
+    },
+    {
+      "text": "It opened in 1993.",
+      "source_ids": [
+        9
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Har gow (shrimp dumplings)",
+    "why": "Plump shrimp in a supple, chewy wrapper; best at lunch when the dim sum is freshest. Also try the piggy custard buns.",
+    "source_ids": [
+      2,
+      6
+    ]
+  },
+  "local_tip": {
+    "text": "Weekends bring a line up the stairs. Make a reservation, or come at lunchtime for the freshest dim sum.",
+    "source_ids": [
+      1,
+      2
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Cantonese dim sum is not specific to Chicago, though it is a Chinatown classic."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "like",
+    "summary": "Critics praise the har gow and buzzy energy; diners give it about 3.7 stars and mention busy weekends and some uneven dishes."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp updated December 2026 and the restaurant's own site lists current hours at this address.",
+    "source_ids": [
+      4,
+      11
+    ]
+  },
+  "price_hint": {
+    "value": "$$",
+    "source_ids": [
+      5
+    ]
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "lively",
+      "source_ids": [
+        2
+      ]
+    }
+  ],
+  "coverage": "rich",
+  "relevant_source_ids": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    8,
+    9,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.theinfatuation.com/chicago/guides/the-best-dim-sum-restaurants-in-chicago",
+      "title": "The Best Dim Sum Restaurants In Chicago - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://theinfatuation.com/chicago/reviews/triple-crown-restaurant",
+      "title": "Triple Crown is a buzzy, dim sum feast - Review - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://www.yelp.com/biz/triple-crown-restaurant-chicago?start=660",
+      "title": "TRIPLE CROWN RESTAURANT - Updated December 2026 - 1130 Reviews - 2172 Photos - 2217 S Wentworth Ave, Chicago, Illinois - Dim Sum - Restaurant Reviews - Phone Number - Menu - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.yelp.com/biz/triple-crown-restaurant-chicago?start=320",
+      "title": "Triple Crown Restaurant - Chicago - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d1593305-Reviews-Triple_Crown_Restaurant-Chicago_Illinois.html",
+      "title": "TRIPLE CROWN RESTAURANT, Chicago - Chinatown - Menu, Prices & Restaurant Reviews - Order Online Food Delivery - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.yelp.com/biz/triple-crown-restaurant-chicago",
+      "title": "Triple Crown Restaurant - Chicago, IL - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://tavily.com/knowledge/company/JYXvLIJY3S14",
+      "title": "Triple Crown Restaurant",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 11,
+      "url": "https://triplecrownchicago.com/menu/landing",
+      "title": "\u2014 Triple Crown Chicago",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-5419560721",
+    "name": "Triple Crown Restaurant",
+    "lat": 41.8524362,
+    "lon": -87.6318723,
+    "kind": "restaurant",
+    "cuisine": "chinese",
+    "address": "2217 South Wentworth Avenue",
+    "website": "http://m.triplecrownchicago.com/",
+    "opening_hours": "Mo-Su 09:00-02:00",
+    "distance_m": 13,
+    "walk_min": 1
+  },
+  "generated_at": "2026-12-12 14:32"
+}

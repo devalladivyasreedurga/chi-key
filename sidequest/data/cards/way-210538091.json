@@ -1,0 +1,160 @@
+{
+  "hook": "Watch your rolled ice cream get made to order, with the music turned up, in the heart of Chinatown.",
+  "story": [
+    {
+      "text": "This Chinatown shop specializes in rolled ice cream, a style that began in Thailand. Staff pour a milk-based mix onto a frozen pan, then work it into thin rolls.",
+      "source_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "text": "It feels more like a club than an ice cream shop, with thumping bass and blue LED lights. Families and teenagers crowd in, and the menu also has milk teas and fresh fruit smoothies.",
+      "source_ids": [
+        2
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Mango Tango rolled ice cream",
+    "why": "A best seller, topped with mango chunks and whipped cream.",
+    "source_ids": [
+      3
+    ]
+  },
+  "local_tip": {
+    "text": "Nearby parking is scarce, so plan to walk a bit. Lines have formed out the door and down the block, though diners say the wait was worth it.",
+    "source_ids": [
+      1,
+      5,
+      6
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Rolled ice cream comes from Thailand and isn't a Chicago specialty."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "like",
+    "summary": "Both praise the made-to-order rolled ice cream and the show. Diners rave about the creamy texture and fresh mango."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp lists current hours and a 'Try Our New Menu' banner for this address.",
+    "source_ids": [
+      7,
+      8
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "lively",
+      "source_ids": [
+        2,
+        6
+      ]
+    },
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        5
+      ]
+    }
+  ],
+  "coverage": "rich",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    12
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.timeout.com/chicago/restaurants/best-ice-cream-in-chicago",
+      "title": "20 Best Ice Cream Shops in Chicago for a Frozen Treat",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.theinfatuation.com/chicago/reviews/legend-tasty-house",
+      "title": "Legend Tasty House - Review - Chinatown - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://www.wbez.org/food-drink/2024/06/20/best-food-chicago-summer-restaurants-outdoors",
+      "title": "Chicago's 20 best summer foods, from ice cream to vegan treats to street food - WBEZ Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://www.theinfatuation.com/chicago/cuisines/ice-cream",
+      "title": "Ice Cream - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d12667353-Reviews-Legend_Tasty_House-Chicago_Illinois.html",
+      "title": "LEGEND TASTY HOUSE, Chicago - Chinatown - Menu, Prices & Restaurant Reviews - Order Online Food Delivery - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d12667353-Reviews-or15-Legend_Tasty_House-Chicago_Illinois.html",
+      "title": "LEGEND TASTY HOUSE, Chicago - Chinatown - Menu, Prices & Restaurant Reviews - Order Online Food Delivery - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.yelp.com/biz/legend-tasty-house-chicago?start=40",
+      "title": "Legend Tasty House - Ice Cream & Frozen Yogurt - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.yelp.com/biz/legend-tasty-house-chicago",
+      "title": "Legend Tasty House - Yelp",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "way-210538091",
+    "name": "Legend Tasty House",
+    "lat": 41.8516116,
+    "lon": -87.6322643,
+    "kind": "restaurant",
+    "cuisine": "chinese",
+    "address": "2242 South Wentworth Avenue",
+    "website": "https://www.legendtastyhouse.com/",
+    "opening_hours": "",
+    "distance_m": 101,
+    "walk_min": 1
+  },
+  "generated_at": "2026-12-12 14:32"
+}

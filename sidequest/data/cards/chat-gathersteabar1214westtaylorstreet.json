@@ -1,0 +1,172 @@
+{
+  "hook": "Tea-forward, less-sweet boba and matcha made from scratch, with a fine-dining touch.",
+  "story": [
+    {
+      "text": "Peter Li opened Gathers in Little Italy in 2019. His partner Victor Lei, who worked at the two-Michelin-star Acadia, joined full-time later and brings a fine-dining eye to each drink.",
+      "source_ids": [
+        1
+      ]
+    },
+    {
+      "text": "The shop uses teas from Rare Tea Cellar and sources matcha and hojicha directly from farmers in Kyoto. It makes as much as it can from scratch rather than from powders and syrups.",
+      "source_ids": [
+        1
+      ]
+    },
+    {
+      "text": "It's popular with UIC students and has signed a lease to expand into the new Roosevelt Square building, expected to open next year.",
+      "source_ids": [
+        3
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Mango Matcha Latte",
+    "why": "A signature pick among the shop's fruit-and-matcha drinks. Matcha supply can run short, so go early.",
+    "source_ids": [
+      2
+    ]
+  },
+  "local_tip": {
+    "text": "Matcha supply is limited, so stop by early to get your cup. The menu changes often, with limited-time specials.",
+    "source_ids": [
+      2,
+      1
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Boba and matcha are found in many cities, though this shop's from-scratch approach stands out."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "love",
+    "summary": "Critics praise the from-scratch boba and matcha. Diners like the milk tea, fast service and bright space, though one foodie found the mango matcha a letdown."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp showed posted hours and fresh reviews in December 2026, and a December 2026 news story calls it popular.",
+    "source_ids": [
+      7,
+      3
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        6
+      ]
+    },
+    {
+      "tag": "lively",
+      "source_ids": [
+        6
+      ]
+    }
+  ],
+  "coverage": "rich",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://chicagoreader.com/best-of-chicago/best-boba-from-fine-dining-chefs",
+      "title": "Best boba from fine-dining chefs - Chicago Reader",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.timeout.com/chicago/news/heres-where-gen-z-is-going-for-functional-health-drinks-in-chicago-081825",
+      "title": "5 Viral Functional Health Drink Spots in Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://blockclubchicago.org/2026/12/03/new-grocery-store-restaurants-bring-change-to-taylor-street",
+      "title": "New Grocery Store, Restaurants Bring Change To Taylor Street",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://blockclubchicago.org/2026/11/11/3-hour-waits-for-matcha-heres-the-tea-on-chicagos-obsession",
+      "title": "3-Hour Waits For Matcha? Here\u2019s The Tea On Chicago\u2019s Obsession",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.timeout.com/chicago/news/where-to-eat-and-drink-along-the-chicago-marathon-route-this-weekend-100825",
+      "title": "Where to Eat Along the Chicago Marathon 2025 Route - Time Out",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://m.yelp.com/biz/gathers-tea-bar-chicago?start=40&hrid=JN7NpEoY975KVMrUwET7zA&rh_type=phrase&rh_ident=golden_boba",
+      "title": "GATHERS TEA BAR - Updated December 2026 - 363 Reviews - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.yelp.com/biz/gathers-tea-bar-chicago",
+      "title": "GATHERS TEA BAR - Updated December 2026 - 365 Reviews - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.yelp.com/biz/gathers-tea-bar-chicago?start=5",
+      "title": "GATHERS TEA BAR - Updated December 2026 - 365 Reviews - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://www.yelp.com/questions/gathers-tea-bar-how-many-grams-of-matcha-do-you-use-for-the-lattes-does-the-larger-size-have-the/JlaEc2LrSJW1LifbztOqug",
+      "title": "How many grams of matcha do you use for the lattes? Does the larger size have the same amount of matcha and just more milk? \u2014 Gathers Tea Bar",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "chat-gathersteabar1214westtaylorstreet",
+    "name": "Gathers Tea Bar",
+    "kind": "cafe",
+    "cuisine": "",
+    "address": "1214 West Taylor Street",
+    "lat": 41.8695234,
+    "lon": -87.6574292,
+    "walk_min": 0,
+    "website": "",
+    "opening_hours": ""
+  },
+  "generated_at": "2026-12-12 14:29"
+}

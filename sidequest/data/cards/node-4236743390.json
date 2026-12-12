@@ -1,0 +1,176 @@
+{
+  "hook": "Irish-hospitality tavern in the Loop, handy for a meal before or after the theater.",
+  "story": [
+    {
+      "text": "Irish immigrant sisters Amy and Clodagh Lawless opened The Dearborn in 2016 at 145 N. Dearborn St.",
+      "source_ids": [
+        2,
+        11
+      ]
+    },
+    {
+      "text": "They built it around Irish hospitality, elevated tavern fare and a sense of community downtown. It marked 10 years in 2026.",
+      "source_ids": [
+        11
+      ]
+    },
+    {
+      "text": "The sisters' brother, Billy Lawless Jr., owns the Loop restaurants Gage and Acanto. In 2023 the Dearborn announced a pared-down sibling at O'Hare Terminal 5.",
+      "source_ids": [
+        2
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Cheeseburger",
+    "why": "A critic called it \"really good\". Pair it with the pork belly appetizer and a salad.",
+    "source_ids": [
+      1
+    ]
+  },
+  "local_tip": {
+    "text": "Pre-theater dinner and business lunches are popular here. Monday has happy hour and Sunday has a jazz brunch with live music.",
+    "source_ids": [
+      4
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "It is an American tavern with Midwestern dishes, not a dish tied only to Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "like",
+    "summary": "Diners rate it very high (about 4.4 on Yelp), while a critic gave it a solid 6.9 and called it easy to like."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp updated December 2026 and a June 2026 10-year anniversary feature show it operating.",
+    "source_ids": [
+      6,
+      11
+    ]
+  },
+  "price_hint": {
+    "value": "$$$",
+    "source_ids": [
+      6
+    ]
+  },
+  "family_owned": {
+    "value": "true",
+    "evidence": "Founded and run by sisters Amy and Clodagh Lawless, described as a local, female-owned tavern.",
+    "source_ids": [
+      2,
+      11
+    ]
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "date night",
+      "source_ids": [
+        1
+      ]
+    },
+    {
+      "tag": "lively",
+      "source_ids": [
+        10
+      ]
+    }
+  ],
+  "coverage": "rich",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.theinfatuation.com/chicago/reviews/the-dearborn",
+      "title": "The Dearborn - Review - Loop - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://chicago.suntimes.com/news/2023/7/17/23797761/dearborn-ohare-restaurant-terminal-5-international-expansion",
+      "title": "The Dearborn to open restaurant at O\u2019Hare - Chicago Sun-Times",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://www.theinfatuation.com/chicago/guides/theater-district-chicago-restaurants",
+      "title": "The 17 Best Restaurants In Chicago's Theater District - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://www.yelp.com/biz/the-dearborn-chicago-2?start=500",
+      "title": "THE DEARBORN - Updated November 2026 - 2841 Reviews - 4640 Photos - 145 N Dearborn St, Chicago, Illinois - New American - Restaurant Reviews - Phone Number - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d10483208-Reviews-The_Dearborn-Chicago_Illinois.html",
+      "title": "THE DEARBORN, Chicago - Menu, Prices & Restaurant Reviews",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/the-dearborn-chicago-2?start=40",
+      "title": "Affordability Rating ($$$) - 145 N Dearborn St, Chicago, Illinois - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.yelp.com/biz/the-dearborn-chicago-2?start=120",
+      "title": "The Dearborn - Chicago, Illinois - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 10,
+      "url": "https://menurates.com/menu/the-dearborn-chicago",
+      "title": "The Dearborn Menu & Prices in Chicago, IL (2026)",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 11,
+      "url": "https://www.youtube.com/watch?v=gtWvlTevfuY",
+      "title": "The Dearborn Celebrates 10 Years in the Loop I Daytime Chicago",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-4236743390",
+    "name": "The Dearborn",
+    "lat": 41.8842027,
+    "lon": -87.6292577,
+    "kind": "restaurant",
+    "cuisine": "american",
+    "address": "145 North Dearborn Street",
+    "website": "https://www.thedearborntavern.com/",
+    "opening_hours": "Mo 11:00-22:00; Tu-Th 11:00-23:00; Fr 11:00-00:00; Sa 10:00-00:00; Su 10:00-22:00",
+    "distance_m": 133,
+    "walk_min": 2
+  },
+  "generated_at": "2026-12-12 14:20"
+}

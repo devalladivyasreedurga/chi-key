@@ -3,124 +3,320 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Chicago Side Quest</title>
+<title>ChiKey · Unlock Your Chicago</title>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <style>
-  :root {
-    --blue: #41b6e6; --red: #e4002b; --ink: #15202b; --muted: #5b6875;
-    --bg: #f6f8fa; --card: #fff; --line: #e3e8ee; --radius: 14px;
-  }
+  /* Chicago flag: sky blue, red, white */
+  :root { --navy: #0b2240; --sky: #41b6e6; --ice: #b3ddf2; --tint: #f1f9fd; --red: #e4002b; --ink: #13233a; --muted: #62748a; --line: #ddeef8; }
   * { box-sizing: border-box; }
-  body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); }
-  header { background: #fff; border-bottom: 1px solid var(--line); padding: 12px 20px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
-  .brand { display: flex; align-items: center; gap: 10px; margin-right: auto; }
-  .flag { width: 44px; height: 28px; border-radius: 4px; background:
-      linear-gradient(#fff 0 16%, var(--blue) 16% 33%, #fff 33% 67%, var(--blue) 67% 84%, #fff 84%);
-      display: grid; place-items: center; color: var(--red); font-size: 9px; letter-spacing: 1px; border: 1px solid var(--line); }
-  .brand h1 { font-size: 20px; margin: 0; letter-spacing: -.3px; }
-  .brand p { margin: 0; font-size: 12px; color: var(--muted); }
-  select, input, button { font: inherit; font-size: 14px; border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; background: #fff; }
+  [hidden] { display: none !important; }
+  body { margin: 0; font-family: ui-rounded, "SF Pro Rounded", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: #fff; height: 100vh; height: 100dvh; display: flex; flex-direction: column; overflow: hidden; }
+  select, input, button { font: inherit; font-size: 14px; border: 1px solid var(--line); border-radius: 12px; padding: 8px 12px; background: #fff; color: inherit; }
   button { cursor: pointer; }
-  button.primary { background: var(--ink); color: #fff; border-color: var(--ink); }
-  button.red { background: var(--red); color: #fff; border-color: var(--red); }
   button:disabled { opacity: .5; cursor: wait; }
-  main { display: grid; grid-template-columns: 420px 1fr; height: calc(100vh - 62px); }
-  #list { overflow-y: auto; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
-  #map { height: 100%; }
-  .spot { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; cursor: pointer; transition: box-shadow .15s, transform .15s; }
-  .spot:hover { box-shadow: 0 4px 16px rgba(0,0,0,.07); transform: translateY(-1px); }
+  button.primary, a.button { background: var(--red); color: #fff; border: 1px solid var(--red); border-radius: 999px; font-weight: 700; }
+  a.button { padding: 10px 18px; text-decoration: none; font-size: 14px; }
+  :focus-visible { outline: 3px solid var(--sky); outline-offset: 2px; }
+
+  #top { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; padding: 8px 16px; gap: 10px; position: relative; z-index: 20; border-bottom: 3px solid var(--ice); }
+  #area { justify-self: start; border: none; font-weight: 700; color: var(--navy); max-width: min(250px, 100%); }
+  #brandSmall { border: none; display: flex; align-items: center; gap: 6px; padding: 0; justify-self: center; font-size: 20px; font-weight: 800; color: var(--navy); }
+  #brandSmall em { color: var(--red); font-style: normal; }
+  #right { justify-self: end; display: flex; align-items: center; gap: 8px; }
+  #homeBtn { border: 2px solid var(--ice); border-radius: 999px; font-weight: 700; color: var(--navy); white-space: nowrap; padding: 5px 14px; }
+  body.on-home #homeBtn { display: none; }
+  #menuBtn { border: none; font-size: 24px; line-height: 1; color: var(--navy); }
+  #menu { position: absolute; right: 14px; top: 52px; background: #fff; border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 18px 40px rgba(11,34,64,.18); padding: 6px; display: flex; flex-direction: column; width: 220px; }
+  #menu button { border: none; text-align: left; }
+  #menu button:hover { background: var(--tint); }
+  #menu small { color: var(--muted); font-size: 11px; padding: 8px 12px 4px; border-top: 1px solid var(--line); }
+  #profile { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; align-items: center; padding: 8px 18px; border-bottom: 1px solid var(--line); font-size: 13px; }
+  .label { color: var(--muted); text-transform: uppercase; font-size: 11px; letter-spacing: .8px; margin-right: 6px; }
+  .chip { border-radius: 999px; padding: 5px 12px; font-size: 13px; margin: 2px; }
+  .chip:hover { border-color: var(--sky); }
+  .chip.on { background: var(--red); color: #fff; border-color: var(--red); }
+
+  .view { flex: 1; min-height: 0; }
+  /* ---------- home: fills the screen ---------- */
+  #home { display: flex; flex-direction: column; overflow-x: hidden; overflow-y: auto; }
+  .home { flex: 1 0 auto; width: calc(100% - clamp(24px, 5vw, 96px)); margin: 0 auto; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: clamp(10px, 2.4vh, 26px); padding: 10px 0; }
+  .home > * { animation: rise .6s cubic-bezier(.2,.8,.2,1) both; }
+  .home > :nth-child(2) { animation-delay: .06s; } .home > :nth-child(3) { animation-delay: .12s; } .home > :nth-child(4) { animation-delay: .18s; } .home > :nth-child(5) { animation-delay: .24s; }
+  @keyframes rise { from { transform: translateY(16px); } }
+  .home .logo { height: clamp(62px, 12vh, 140px); max-width: 80%; object-fit: contain; }
+  .home h2 { font-size: clamp(30px, 6vh, 62px); margin: 0; color: var(--navy); letter-spacing: -1.5px; line-height: 1.05; text-align: center; }
+  .home h2 span { color: var(--red); white-space: nowrap; }
+  .search { display: flex; align-items: center; gap: 10px; background: #fff; border: 2px solid var(--ice); border-radius: 999px; box-shadow: 0 14px 34px -14px rgba(11,34,64,.35); padding: 6px 6px 6px 22px; }
+  .search:focus-within { border-color: var(--sky); }
+  .search input { flex: 1; border: none; font-size: 17px; outline: none; min-width: 0; padding-left: 0; }
+  .go { flex: none; width: 46px; height: 46px; border-radius: 50%; border: none; background: var(--red); color: #fff; font-size: 22px; line-height: 1; padding: 0; transition: transform .2s; }
+  .go:hover { transform: scale(1.08) rotate(-8deg); }
+  #homeSearch { width: min(900px, 100%); }
+  .tiles { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+  .tile { display: flex; align-items: center; gap: 7px; border-radius: 999px; font-weight: 650; color: var(--navy); font-size: 13px; padding: 7px 14px; transition: transform .15s, background .15s; }
+  .tile:hover { background: var(--tint); border-color: var(--sky); transform: translateY(-2px); }
+  .tile svg { width: 18px; height: 18px; fill: none; stroke: var(--red); stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+  .modes { flex: 1 1 0; min-height: 150px; width: 100%; display: grid; grid-auto-rows: 100%; grid-template-columns: repeat(3, 1fr); gap: clamp(8px, 2vw, 22px); perspective: 900px; }
+  .mode { position: relative; border: none; border-radius: 24px; background: #fff; color: var(--navy); height: 100%; min-height: 150px; padding: 30px 8px 28px; display: flex; flex-direction: column; align-items: center; overflow: hidden;
+          box-shadow: 0 24px 40px -22px rgba(11,34,64,.5), 0 2px 10px rgba(11,34,64,.08); transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(var(--up, 0px)); transition: transform .18s ease-out, box-shadow .18s; }
+  .mode::before, .mode::after { content: ""; position: absolute; left: 0; right: 0; height: 14px; background: var(--sky); }
+  .mode::before { top: 14px; } .mode::after { bottom: 12px; }
+  .mode:hover { --up: -8px; box-shadow: 0 34px 50px -22px rgba(11,34,64,.55), 0 2px 10px rgba(11,34,64,.08); }
+  .mode svg { flex: 1; min-height: 0; width: 100%; color: var(--navy); }
+  .mode b { font-size: clamp(13px, 2.4vh, 22px); line-height: 1.15; margin-top: 4px; }
+  .mode b::before { content: "✶ "; color: var(--red); }
+  .skyline { flex: none; height: clamp(84px, 17vh, 190px); background: linear-gradient(#fff, var(--tint) 40%, #dcf0fa); overflow: hidden; }
+  .skyline svg { display: block; width: 100%; height: 100%; overflow: visible; }
+  .train { animation: ride 16s linear infinite; }
+  @keyframes ride { from { transform: translateX(-1100px); } to { transform: translateX(1800px); } }
+  .cloud { animation: drift 40s ease-in-out infinite alternate; }
+  @keyframes drift { to { transform: translateX(150px); } }
+  .motto { flex: none; margin: 0; padding: 7px; background: var(--red); color: #fff; text-align: center; letter-spacing: 3px; font-weight: 700; font-size: 11px; }
+  @media (max-width: 600px) { body.on-home #brandSmall { visibility: hidden; width: 0; overflow: hidden; } .mode b::before { content: none; } .skyline { height: 70px; } .tile { font-size: 12px; padding: 6px 11px; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+  /* ---------- chat ---------- */
+  #chat { display: flex; flex-direction: column; width: 100%; }
+  #thread { flex: 1; overflow-y: auto; padding: 16px clamp(14px, 4vw, 72px); display: flex; flex-direction: column; gap: 10px; }
+  .msg { max-width: 85%; padding: 10px 15px; border-radius: 20px; font-size: 15px; line-height: 1.4; white-space: pre-wrap; }
+  .msg.bot { background: var(--tint); border-bottom-left-radius: 4px; align-self: flex-start; }
+  .msg.user { background: var(--ice); color: var(--navy); font-weight: 600; border-bottom-right-radius: 4px; align-self: flex-end; }
+  .msg.typing { color: var(--muted); font-style: italic; }
+  .msg.action { background: none; padding: 0; }
+  #suggest { padding: 0 clamp(14px, 4vw, 72px) 4px; }
+  #ask { margin: 8px clamp(14px, 4vw, 72px) 16px; }
+
+  /* ---------- map ---------- */
+  #mapview { display: grid; grid-template-columns: minmax(260px, 30%) 1fr; }
+  #panel { display: flex; flex-direction: column; min-height: 0; border-right: 3px solid var(--ice); }
+  .panelHead { display: flex; gap: 8px; align-items: center; justify-content: space-between; padding: 10px 12px 0; }
+  .panelHead b { color: var(--navy); }
+  #list { flex: 1; overflow-y: auto; padding: 12px; display: flex; flex-direction: column; gap: 8px; }
+  #map { height: 100%; min-height: 0; background: #f4f9fc; }
+  .leaflet-tile-pane { filter: grayscale(1) brightness(1.1) contrast(.82) sepia(.18) hue-rotate(165deg); }
+  @media (max-width: 700px) { #mapview { grid-template-columns: 1fr; grid-template-rows: 240px 1fr; } #map { grid-row: 1; } }
+
+  /* ---------- compact cards ---------- */
+  .spot { flex: none; display: flex; gap: 12px; align-items: flex-start; background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 12px 14px; cursor: pointer; transition: box-shadow .15s, transform .15s; box-shadow: 0 8px 20px -16px rgba(11,34,64,.45); }
+  .spot:hover { box-shadow: 0 14px 28px -16px rgba(11,34,64,.5); transform: translateY(-2px); border-color: var(--sky); }
   .spot.closed { opacity: .55; }
-  .spot .top { display: flex; justify-content: space-between; gap: 8px; }
-  .spot h3 { margin: 0; font-size: 16px; }
+  .spot .grow { flex: 1; min-width: 0; }
+  .spot h3 { margin: 0; font-size: 15px; color: var(--navy); }
+  .spot .arrow { color: var(--red); font-weight: 800; align-self: center; }
+  .num { flex: none; width: 24px; height: 24px; border-radius: 50%; background: var(--red); color: #fff; font-size: 13px; font-weight: 700; display: grid; place-items: center; }
   .meta { font-size: 12px; color: var(--muted); margin-top: 2px; }
-  .hook { margin: 8px 0 0; font-size: 14px; line-height: 1.4; }
-  .hook.loading { color: var(--muted); font-style: italic; }
+  .why { margin: 6px 0 0; font-size: 13px; line-height: 1.4; }
   .badges { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
-  .badge { font-size: 11px; padding: 3px 8px; border-radius: 999px; background: #eef2f6; color: var(--ink); }
-  .badge.chi { background: #e6f6fc; color: #0b6e94; }
-  .badge.open { background: #e8f7ee; color: #1f7a45; }
-  .badge.closed { background: #fde8eb; color: var(--red); }
-  .badge.thin { background: #fff4e0; color: #8a5a00; }
-  .section-title { font-size: 12px; text-transform: uppercase; letter-spacing: .8px; color: var(--muted); margin: 6px 2px 0; }
-  /* drawer */
-  #drawer { position: fixed; top: 0; right: 0; width: min(520px, 100%); height: 100vh; background: #fff; box-shadow: -8px 0 30px rgba(0,0,0,.12);
-            transform: translateX(105%); transition: transform .25s; z-index: 1000; overflow-y: auto; padding: 22px 24px 40px; }
+  .badge { font-size: 11px; padding: 3px 9px; border-radius: 999px; background: var(--tint); color: var(--navy); }
+  .badge.open { background: var(--ice); }
+  .badge.closed { background: var(--red); color: #fff; }
+  .badge.radar, .badge.family { background: #fff; border: 1px solid var(--red); color: var(--red); }
+  .match { margin-top: 8px; font-size: 12px; font-weight: 600; color: var(--red); }
+
+  /* ---------- story panel: tap a row to read ---------- */
+  #drawer { position: fixed; top: 0; right: 0; width: clamp(340px, 34%, 440px); max-width: 100%; height: 100vh; height: 100dvh; background: #fff; box-shadow: -12px 0 40px rgba(11,34,64,.16);
+            transform: translateX(105%); transition: transform .25s; z-index: 1000; overflow-y: auto; padding: 22px 20px 0; display: flex; flex-direction: column; }
   #drawer.open { transform: none; }
-  #drawer .close { position: absolute; top: 14px; right: 14px; border: none; font-size: 22px; background: none; }
-  #drawer h2 { margin: 0 30px 4px 0; font-size: 24px; letter-spacing: -.4px; }
-  .block { margin-top: 18px; }
-  .block h4 { margin: 0 0 6px; font-size: 12px; text-transform: uppercase; letter-spacing: .8px; color: var(--muted); }
-  .must { background: #fff7f8; border: 1px solid #f8d2d8; border-radius: 12px; padding: 12px 14px; }
-  .must .dish { font-size: 18px; font-weight: 650; }
-  .cite { display: inline-block; font: 600 11px/1.6 ui-sans-serif, system-ui, sans-serif; color: #0b6e94; background: #e6f6fc; border-radius: 999px; padding: 0 8px; margin-left: 4px; text-decoration: none; white-space: nowrap; vertical-align: 2px; }
-  .cite:hover { background: #cdeefb; }
-  .drawer-hook { font: italic 19px/1.4 Georgia, "Times New Roman", serif; margin: 14px 0 0; }
-  .lore { margin-top: 18px; background: #fffaf0; border: 1px solid #f0e2c0; border-left: 5px solid var(--red); border-radius: 12px; padding: 16px 18px 6px; }
-  .lore h4 { margin: 0 0 10px; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--red); }
-  .lore p { font: 18px/1.6 Georgia, "Times New Roman", serif; margin: 0 0 14px; }
-  .lore p.none { font-size: 15px; color: var(--muted); }
-  .teaser { margin: 6px 0 0; font: 13px/1.45 Georgia, serif; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-  .meter a { display: inline-block; margin-top: 4px; }
-  .actions { position: sticky; bottom: -40px; background: #fff; border-top: 1px solid var(--line); margin: 20px -24px -40px; padding: 12px 24px 16px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
-  .num-pin { width: 26px; height: 26px; border-radius: 50%; background: var(--red); color: #fff; display: grid; place-items: center; font-weight: 700; border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,.35); }
-  .quest-stop { cursor: pointer; }
-  .progress { font-size: 12px; color: var(--muted); padding: 0 2px; }
-  .meter { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-  .meter div { background: #f3f6f9; border-radius: 10px; padding: 10px; text-align: center; }
-  .meter b { display: block; font-size: 16px; margin-top: 2px; }
+  #drawer .close { position: absolute; top: 14px; right: 12px; border: none; font-size: 22px; background: none; }
+  #drawerBody { display: flex; flex-direction: column; min-height: 100%; }
+  #drawer h2 { margin: 0 34px 2px 0; font-size: 22px; color: var(--navy); }
+  .drawer-hook { font-size: 15px; line-height: 1.45; margin: 12px 0 4px; }
+  details { border-bottom: 1px solid var(--line); }
+  details > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 10px; padding: 14px 2px; font-weight: 700; color: var(--navy); font-size: 14px; }
+  details > summary::-webkit-details-marker { display: none; }
+  details > summary em { flex: 1; min-width: 0; font-style: normal; font-weight: 500; color: var(--muted); font-size: 13px; text-align: right; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  details > summary::after { content: "+"; margin-left: auto; color: var(--red); font-size: 20px; line-height: 1; }
+  details[open] > summary em { display: none; }
+  details[open] > summary::after { content: "−"; }
+  details .in { padding: 0 2px 14px; font-size: 14px; line-height: 1.5; animation: rise .25s both; }
+  details .in p { margin: 0 0 10px; }
+  details.lore > summary { color: var(--red); }
+  details.lore .in p { font: 16px/1.55 Georgia, "Times New Roman", serif; }
+  .cite { display: inline-block; font: 600 11px/1.6 ui-sans-serif, system-ui, sans-serif; color: #0b6e94; background: var(--tint); border-radius: 999px; padding: 0 8px; margin-left: 4px; text-decoration: none; white-space: nowrap; vertical-align: 1px; }
+  .cite:hover { background: var(--ice); }
   .sources a { display: block; font-size: 13px; color: var(--ink); margin: 6px 0; text-decoration: none; }
   .sources a span { color: var(--muted); }
-  .sources a:hover { text-decoration: underline; }
-  .panel { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; }
-  .panel h3 { margin: 0 0 6px; font-size: 15px; }
-  .quest-stop { display: flex; gap: 10px; margin: 8px 0; }
-  .quest-stop .n { width: 24px; height: 24px; border-radius: 50%; background: var(--red); color: #fff; display: grid; place-items: center; font-size: 13px; flex: none; }
-  .alert { border-left: 4px solid var(--blue); padding: 6px 10px; margin: 8px 0; background: #f6fbfe; border-radius: 6px; font-size: 14px; }
-  .alert.urgent { border-color: var(--red); background: #fff6f7; }
-  .passport label { display: flex; gap: 8px; align-items: center; font-size: 14px; margin: 4px 0; }
+  .actions { position: sticky; bottom: 0; background: #fff; margin-top: auto; padding: 14px 0 16px; display: flex; gap: 8px; align-items: center; }
+  .actions a.button { flex: 1; text-align: center; }
+  .actions button { border-radius: 999px; }
+  .passport { flex: none; border: 1px solid var(--line); border-radius: 18px; padding: 0 14px; }
+  .passport details { border: none; }
+  .passport label { display: flex; gap: 8px; align-items: center; font-size: 13px; margin: 5px 0; }
   .empty { color: var(--muted); font-size: 14px; padding: 20px 4px; }
+  .progress { font-size: 12px; color: var(--muted); }
   .star-pin { color: var(--red); font-size: 22px; text-shadow: 0 1px 2px #fff; }
-  @media (max-width: 860px) { main { grid-template-columns: 1fr; grid-template-rows: 300px auto; height: auto; } #map { grid-row: 1; } }
+  .num-pin { width: 28px; height: 28px; border-radius: 50%; background: var(--red); color: #fff; display: grid; place-items: center; font-weight: 700; border: 2px solid #fff; box-shadow: 0 1px 5px rgba(0,0,0,.4); }
+  /* larger, easier-to-read text */
+  select, input, button { font-size: 17px; }
+  #mapview { grid-template-columns: minmax(320px, 32%) 1fr; }
+  .leaflet-tile-pane { filter: brightness(.94) sepia(.45) hue-rotate(165deg) saturate(1.5); }
+  .leaflet-tile-pane .leaflet-layer:last-child { filter: contrast(1.6) brightness(.8); }
+  #map { background: #e8f3f9; }
+  .panelHead b { font-size: 22px; }
+  .spot { padding: 16px 18px; align-items: center; }
+  .spot h3 { font-size: 20px; line-height: 1.25; }
+  .meta { font-size: 16px; margin-top: 4px; }
+  .why { font-size: 17px; }
+  .badge { font-size: 14px; padding: 4px 12px; }
+  .match, .progress { font-size: 15px; }
+  .cite { font-size: 13px; }
+  .msg { font-size: 18px; }
+  #suggest .chip { font-size: 17px; padding: 9px 16px; }
+  .passport summary, .passport label { font-size: 17px; }
+  #drawer { width: clamp(380px, 36%, 520px); top: 57px; height: calc(100vh - 57px); height: calc(100dvh - 57px); }
+  #drawer h2 { font-size: 28px; }
+  .drawer-hook { font-size: 19px; }
+  details > summary { font-size: 19px; padding: 18px 2px; }
+  details > summary em { font-size: 16px; }
+  details .in, .sources a { font-size: 17px; }
+  details.lore .in p { font-size: 19px; }
+  a.button { font-size: 18px; padding: 14px 18px; }
+  .tile { font-size: 18px; padding: 12px 20px; gap: 9px; }
+  .tile svg { width: 23px; height: 23px; }
+  .mode b { font-size: clamp(18px, 3vh, 28px); }
+  #homeSearch input { font-size: 20px; }
+  .motto { font-size: 13px; }
+  @media (max-width: 700px) { #mapview { grid-template-columns: 1fr; } }
+  @media (max-width: 600px) { .tile { font-size: 15px; padding: 9px 13px; } .mode b { font-size: 15px; } #homeSearch input { font-size: 17px; } }
 </style>
 </head>
-<body>
-<header>
-  <div class="brand">
-    <div class="flag">★★★★</div>
-    <div><h1>Chicago Side Quest</h1><p>The local friend you don't have yet</p></div>
-  </div>
-  <select id="preset"></select>
-  <button id="locate">📍 Use my location</button>
-  <input id="minutes" type="number" value="45" min="10" max="240" style="width:80px" title="Minutes you have" />
-  <input id="prefs" placeholder="e.g. vegetarian, want something only Chicago has" style="width:300px" />
-  <button id="questBtn" class="red">Plan my side quest</button>
-  <button id="checkBtn" title="Re-check followed spots">🔔</button>
+<body class="on-home">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="ink" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1420c8"/><stop offset="1" stop-color="#c2107a"/></linearGradient>
+    <filter id="sketch" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="3.5"/></filter>
+    <linearGradient id="sunset" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#ffdbe8"/><stop offset="1" stop-color="#d8ecff"/></linearGradient>
+  </defs>
+</svg>
+
+<header id="top">
+  <select id="area" aria-label="Location"></select>
+  <button id="brandSmall" aria-label="Home"><span>Chi<em>Key</em></span></button>
+  <div id="right"><button id="homeBtn">⌂ Home</button><button id="menuBtn" aria-label="Menu">☰</button></div>
+  <nav id="menu" hidden>
+    <button data-go="home">Home</button><button data-go="chat">Ask ChiKey</button><button data-go="near">Discover near me</button><button data-go="profile">Your profile</button><small>Healthier People. Thriving Family Businesses. Stronger Communities.</small>
+  </nav>
 </header>
-<main>
-  <div id="list"><div class="empty">Pick a neighborhood or use your location.</div></div>
+<div id="profile" hidden></div>
+
+<section id="home" class="view">
+  <div class="home">
+    <img class="logo" src="/static/logo.png?v=2" alt="ChiKey logo: a key with the Chicago star and skyline" />
+    <h2>Unlock Your <span>Chicago.</span></h2>
+    <form class="search" id="homeSearch">
+      <input id="homeQuestion" maxlength="300" autocomplete="off" placeholder="What are you in the mood for?" aria-label="What are you in the mood for in Chicago?" />
+      <button class="go" aria-label="Ask ChiKey">→</button>
+    </form>
+    <div class="tiles" id="tiles">
+      <button class="tile" data-ask="Somewhere great to eat or drink"><svg viewBox="0 0 24 24"><path d="M6 3v6a2 2 0 0 0 4 0V3M8 3v18M17 21V3c-3 2-4 6-3 10h3"/></svg>Eat &amp; Drink</button>
+      <button class="tile" data-ask="Independent local shops worth visiting"><svg viewBox="0 0 24 24"><path d="M5 8h14l1 13H4zM9 10V6a3 3 0 0 1 6 0v4"/></svg>Shop Local</button>
+      <button class="tile" data-ask="Small independent arts and culture spots"><svg viewBox="0 0 24 24"><path d="M3 4c3 1 6 1 9 0v6a4.500 5 0 0 1-9 0zM6 8h.1M9 8h.1M6 11c1 1 2 1 3 0M13 9c3 1 5 1 8 0v6a4 5 0 0 1-8 1M15.500 13h.1M18.500 13h.1"/></svg>Arts &amp; Culture</button>
+      <button class="tile" data-ask="Lesser-known parks and outdoor spots"><svg viewBox="0 0 24 24"><path d="M5 19C3 9 10 4 20 4c0 10-5 17-15 15zM4 21c3-6 7-9 11-11"/></svg>Outdoors &amp; Parks</button>
+      <button class="tile" data-ask="Hidden gems that locals love"><svg viewBox="0 0 24 24"><path d="M12 2c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10z"/></svg>Hidden Gems</button>
+      <button class="tile" data-ask="Events happening today or this weekend"><svg viewBox="0 0 24 24"><path d="M4 5h16v16H4zM4 10h16M8 3v4M16 3v4"/></svg>Events Today</button>
+    </div>
+    <div class="modes">
+      <button class="mode near" data-mode="near">
+        <svg viewBox="0 0 200 118" aria-hidden="true"><g filter="url(#sketch)" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 108V22h150v86M22 40h150M16 108h170"/><path fill="#b3ddf2" d="M30 46h134l8 18H22z"/>
+          <path d="M22 64q9 9 19 0q9 9 19 0q9 9 19 0q9 9 19 0q9 9 19 0q9 9 19 0q9 9 19 0q9 9 17 0"/>
+          <path d="M40 108V76h34v32M57 76v32M96 108V74h24v34M113 92h.1"/><path d="M134 90h26M147 90v18M138 108l4-10M156 108l-4-10M128 96v12M128 100h8M166 96v12M166 100h-8"/>
+          <path d="M34 30h20M66 30h20M98 30h20M130 30h20"/><path d="M178 20q-12 12 0 22t0 24q-10 10 0 20"/><path d="M178 30q10-4 10 6M178 56q-12-2-10-10M178 76q12-2 10-10"/>
+        </g></svg>
+        <b>Near Me</b>
+      </button>
+      <button class="mode surprise" data-mode="surprise">
+        <svg viewBox="0 0 200 118" aria-hidden="true"><g filter="url(#sketch)" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="126" cy="54" r="44"/><circle cx="126" cy="54" r="34"/><circle cx="126" cy="54" r="5"/>
+          <path d="M126 10v88M82 54h88M95 23l62 62M157 23L95 85M109 13l34 82M143 13l-34 82M85 37l82 34M167 37L85 71"/>
+          <g fill="#e4002b"><circle cx="126" cy="10" r="4"/><circle cx="157" cy="23" r="4"/><circle cx="170" cy="54" r="4"/><circle cx="157" cy="85" r="4"/><circle cx="95" cy="85" r="4"/><circle cx="82" cy="54" r="4"/><circle cx="95" cy="23" r="4"/></g>
+          <path d="M126 56l-26 50M126 56l26 50M92 106h70M8 106q12-7 24 0t24 0t24 0M112 114q12-7 24 0t24 0t24 0M14 98V58h14v40M32 98V44h12v54M38 44V32M48 98V70h16v28"/>
+          <path d="M30 8l3 9 9 3-9 3-3 9-3-9-9-3 9-3zM60 26l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
+        </g></svg>
+        <b>Surprise Me</b>
+      </button>
+      <button class="mode adventure" data-mode="adventure">
+        <svg viewBox="0 0 200 118" aria-hidden="true"><g filter="url(#sketch)" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M8 78V34h16v44M28 78V18h20v60M38 18V6M52 78V46h14v32M140 78V40h16v38M160 78V22h18v56M182 78V52h14v26"/>
+          <path d="M13 44h6M13 56h6M33 30h10M33 44h10M33 58h10M165 34h8M165 48h8M165 62h8"/>
+          <path d="M2 82h196M40 82q60-44 120 0M60 72v10M80 64v18M100 61v21M120 64v18M140 72v10"/>
+          <path fill="#b3ddf2" d="M62 98h82l-12 12H74zM80 98v-9h44v9M90 89v9M104 89v9"/>
+          <path d="M10 98q10-6 20 0t20 0M150 104q10-6 20 0t20 0M20 114q10-6 20 0t20 0t20 0t20 0t20 0t20 0"/>
+          <path stroke-dasharray="3 5" d="M82 34q16 16 34-10"/><path d="M82 34c-9-10-7-20 0-20s9 10 0 20zM116 24c-9-10-7-20 0-20s9 10 0 20z"/>
+        </g></svg>
+        <b>My Adventure</b>
+      </button>
+    </div>
+  </div>
+  <div class="skyline">
+    <svg viewBox="0 10 720 208" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Sketch of the Chicago skyline, Cloud Gate and the L train">
+      <path class="cloud" fill="#fff" stroke="#b3ddf2" stroke-width="2" d="M40 62q4-22 28-18 10-20 34-8 24-4 24 18 14 4 10 8z"/>
+      <g filter="url(#sketch)" stroke="#0b2240" stroke-width="1.6" fill="#fff" stroke-linejoin="round" stroke-linecap="round">
+        <g id="town">
+        <path d="M108 190V92h34v98M146 190V70h28v120M178 190V108h40v82M222 190V86h26v-12h10v12h8v104"/>
+        <path d="M452 190V96h36v94M492 190V118h30v72M526 190V80h18V68h20v12h14v110"/>
+        <path d="M588 190V112h10V78h10V52h34v26h10v34h8v78"/>
+        <path d="M616 52V16M634 52V22" fill="none"/>
+        <path d="M664 190V104h32v86"/>
+        <path fill="none" stroke-width=".9" opacity=".65" d="M114 106h22M114 120h22M114 134h22M114 148h22M114 162h22M152 84h16M152 98h16M152 112h16M152 126h16M152 140h16M152 154h16M186 122h24M186 138h24M186 154h24M230 100h28M230 116h28M230 132h28M460 110h20M460 126h20M460 142h20M534 94h36M534 110h36M534 126h36M534 142h36M606 68v122M624 58v132M642 82v108M596 120h60M596 144h60M672 120h16M672 140h16M672 160h16"/>
+        <!-- trees -->
+        <path fill="#dff0d8" d="M14 150c-12-20 4-40 20-36 0-22 34-28 42-8 22-4 34 24 16 38 8 20-20 34-34 22-14 14-40 4-44-16z"/>
+        <path fill="none" d="M52 166v34M52 180l14-14M52 174l-12-12"/>
+        <path fill="#e6f3dc" d="M676 168c-8-14 4-26 14-22 4-16 28-12 26 4v30c-16 10-36 4-40-12z"/>
+        <path fill="none" d="M692 178v22"/>
+        <!-- lamps and ground -->
+        <path fill="none" d="M96 200v-44M262 200v-36M470 200v-36M574 200v-42M0 202c120-6 240 4 360 0s240-6 360 0M40 214c80-4 150 2 220 0M420 214c90-3 170 3 260 0"/>
+      </g>
+        <!-- Cloud Gate -->
+        <path fill="#eef4ff" stroke-width="2.2" d="M278 176C270 118 322 96 366 96c56 0 96 34 88 82-4 26-40 30-58 10-18-24-48-24-64 0-16 24-50 18-54-12z"/>
+        <path fill="none" stroke="#7c8fc4" d="M292 156c6-30 38-46 76-46 40 0 68 18 74 46M304 170c10-22 34-30 62-30s52 10 64 28M330 142v-20h8v20M346 140v-28h10v28M372 138v-22h8v22M390 140v-30h9v30"/>
+        
+        <use href="#town" x="-720"/><use href="#town" x="720"/><use href="#town" x="-1440"/><use href="#town" x="1440"/>
+        <path id="gap" d="M290 200v-70h30v70M326 200V104h26v96M360 200v-56h44v56M410 200v-84h30v84" transform="translate(-720)"/>
+        <use href="#gap" x="1440"/>
+      </g>
+      <g class="train" stroke="#0b2240" stroke-width="1.4" fill="#fff">
+        <rect x="0" y="188" width="70" height="20" rx="7"/><rect x="74" y="188" width="70" height="20" rx="4"/><rect x="148" y="188" width="70" height="20" rx="7"/>
+        <path stroke="#e4002b" stroke-width="3" d="M4 202h62M78 202h62M152 202h62"/>
+        <path stroke="#41b6e6" stroke-width="6" d="M8 195h12M28 195h12M48 195h12M82 195h12M102 195h12M122 195h12M156 195h12M176 195h12M196 195h12"/>
+      </g>
+    </svg>
+  </div>
+  <p class="motto">✶ DISCOVER LOCAL. SUPPORT LOCAL. ✶</p>
+</section>
+
+<section id="chat" class="view" hidden>
+  <div id="thread"></div>
+  <div id="suggest"></div>
+  <form class="search" id="ask">
+    <input id="question" maxlength="300" autocomplete="off" placeholder="Ask ChiKey…" aria-label="Ask ChiKey" />
+    <button class="go" id="send" aria-label="Send">→</button>
+  </form>
+</section>
+
+<section id="mapview" class="view" hidden>
+  <div id="panel">
+    <div class="panelHead"><b id="panelTitle">Near you</b><button id="toChat">💬 Ask ChiKey</button></div>
+    <div id="list"></div>
+  </div>
   <div id="map"></div>
-</main>
+</section>
 <aside id="drawer"><button class="close" onclick="closeDrawer()">×</button><div id="drawerBody"></div></aside>
 
 <script>
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const state = { places: [], cards: {}, markers: {}, here: null, hereMarker: null, route: null, stops: [], extra: "", open: null, run: 0, followed: new Set() };
-
-const PASSPORT = ["Italian beef (dipped, with giardiniera)", "Chicago-style hot dog (no ketchup!)", "Tavern-style thin crust", "Deep dish",
-                  "Jibarito", "Maxwell Street Polish", "Rainbow Cone", "Garrett-style caramel + cheese popcorn", "A shot of Malört (brave)"];
 const store = {
   get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
 };
-
-// ---------- map ----------
-const map = L.map("map").setView([41.8837, -87.6278], 15);
-L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>', maxZoom: 19,
-}).addTo(map);
-const starIcon = L.divIcon({ className: "", html: '<div class="star-pin">✶</div>', iconSize: [22, 22], iconAnchor: [11, 11] });
+const state = { presets: [], area: "Chicago", here: null, places: [], byId: {}, cards: {}, stars: [], pins: [], route: null, hereMarker: null,
+                loaded: false, run: 0, open: null, history: [], mode: "discover", picks: {}, results: [], list: "nearby" };
+const profile = Object.assign({ dietary: [], budget: "", experience: [] }, store.get("profile", {}));
+const FOOD = ["cafe", "restaurant", "bakery", "bar"];
+const PASSPORT = ["Italian beef (dipped, with giardiniera)", "Chicago-style hot dog (no ketchup!)", "Tavern-style thin crust", "Deep dish",
+                  "Jibarito", "Maxwell Street Polish", "Rainbow Cone", "Garrett-style caramel + cheese popcorn", "A shot of Malört (brave)"];
 
 async function api(path, body) {
   const res = await fetch(path, body ? { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) } : {});
@@ -128,199 +324,430 @@ async function api(path, body) {
   return res.json();
 }
 
-// ---------- load spots ----------
-function clearRoute() {
-  if (state.route) { state.route.remove(); state.route = null; }
-  state.stops.forEach((m) => m.remove()); state.stops = [];
+// ---------- screens ----------
+function show(view) {
+  for (const id of ["home", "chat", "mapview"]) $("#" + id).hidden = id !== view;
+  document.body.classList.toggle("on-home", view === "home");
+  $("#menu").hidden = true;
+  closeDrawer();
+  if (view === "mapview") ensureMap();
 }
-async function load(lat, lon) {
-  const run = ++state.run;  // a newer load() makes this one stop
-  state.here = [lat, lon]; state.extra = ""; closeDrawer();
-  Object.values(state.markers).forEach((m) => m.remove());
-  state.markers = {}; state.cards = {};
-  clearRoute();
-  map.setView([lat, lon], 16);
-  if (state.hereMarker) state.hereMarker.remove();
-  state.hereMarker = L.circleMarker([lat, lon], { radius: 8, color: "#41b6e6", fillOpacity: 1 }).addTo(map).bindTooltip("You are here");
+
+// ---------- map (created the first time it is shown) ----------
+let map = null;
+const starIcon = () => L.divIcon({ className: "", html: '<div class="star-pin">✶</div>', iconSize: [22, 22], iconAnchor: [11, 11] });
+const numIcon = (n) => L.divIcon({ className: "", html: `<div class="num-pin">${n}</div>`, iconSize: [28, 28], iconAnchor: [14, 14] });
+function ensureMap() {
+  if (map) { map.invalidateSize(); return; }
+  map = L.map("map", { zoomControl: false }).setView(state.here || [41.8781, -87.6298], state.here ? 16 : 12);
+  // Esri's light gray canvas: streets and labels, no building outlines.
+  const esri = (layer) => `https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/${layer}/MapServer/tile/{z}/{y}/{x}`;
+  const opts = { maxZoom: 19, maxNativeZoom: 16, attribution: "Tiles &copy; Esri" };
+  L.tileLayer(esri("World_Light_Gray_Base"), opts).addTo(map);
+  L.tileLayer(esri("World_Light_Gray_Reference"), opts).addTo(map);
+  map.on("contextmenu", (e) => { setArea(nearest(e.latlng.lat, e.latlng.lng), e.latlng.lat, e.latlng.lng); showNearby(); });
+}
+function clearMarks() {
+  state.stars.concat(state.pins).forEach((m) => m.remove()); state.stars = []; state.pins = [];
+  if (state.route) { state.route.remove(); state.route = null; }
+}
+function markHere() {
+  if (state.hereMarker) { state.hereMarker.remove(); state.hereMarker = null; }
+  if (state.here) state.hereMarker = L.circleMarker(state.here, { radius: 8, color: "#41b6e6", fillOpacity: 1 }).addTo(map).bindTooltip("Search center");
+}
+
+// ---------- location ----------
+function setArea(name, lat, lon) {
+  state.run++; state.loaded = false; state.places = [];
+  state.area = name; state.here = lat == null ? null : [lat, lon];
+  const preset = state.presets.find((p) => p.name === name);
+  $("#area").value = preset ? preset.key : "chicago";
+}
+const nearest = (lat, lon) => {
+  const km = (p) => Math.hypot((p.lat - lat) * 111, (p.lon - lon) * 83);
+  const best = [...state.presets].sort((a, b) => km(a) - km(b))[0];
+  return best && km(best) < 2.5 ? best.name : "Chicago";
+};
+const inChicago = (lat, lon) => lat > 41.4 && lat < 42.3 && lon > -88.4 && lon < -87.4;
+// Use the visitor's location, snapped to a known neighborhood when close. With fallback, start in Pilsen if unavailable.
+function locate(fallback = true) {
+  const run = state.run;  // a manual choice made meanwhile wins
+  return new Promise((done) => {
+    let settled = false, timer = null;
+    const finish = (apply) => { if (settled) return; settled = true; clearTimeout(timer); if (run === state.run) apply(); done(); };
+    const fail = () => finish(() => { if (fallback) { const p = state.presets.find((x) => x.key === "pilsen"); setArea(p.name, p.lat, p.lon); } });
+    if (!navigator.geolocation) return fail();
+    if (fallback) timer = setTimeout(fail, 4000);
+    navigator.geolocation.getCurrentPosition((pos) => {
+      const { latitude: lat, longitude: lon } = pos.coords;
+      if (!inChicago(lat, lon)) return fail();
+      finish(() => {
+        const name = nearest(lat, lon), p = state.presets.find((x) => x.name === name);
+        if (p) setArea(p.name, p.lat, p.lon); else setArea("Chicago", lat, lon);
+        $("#area").value = "locate";
+        $("#area").selectedOptions[0].textContent = p ? `📍 My location · ${p.name}` : "📍 My location";
+      });
+    }, fail, { timeout: 10000 });
+  });
+}
+
+// ---------- nearby ----------
+async function showNearby() {
+  state.list = "nearby";
+  if (!state.here) await locate();
+  show("mapview");
+  clearMarks(); markHere();
+  map.setView(state.here, 16, { animate: false });
+  $("#panelTitle").textContent = state.area === "Chicago" ? "Near you" : `Near you · ${state.area}`;
+  if (state.loaded) { state.places.forEach(addStar); renderList(); return; }
+  state.loaded = true;
+  const run = state.run;  // a new area makes this load stop
   $("#list").innerHTML = '<div class="empty">Finding independent spots nearby…</div>';
-  try {
-    const found = await api(`/api/nearby?lat=${lat}&lon=${lon}`);
-    if (run !== state.run) return;
-    state.places = found;
-  } catch (e) {
-    $("#list").innerHTML = `<div class="empty">Couldn't load places: ${esc(e.message)}</div>`; return;
-  }
-  if (!state.places.length) { $("#list").innerHTML = '<div class="empty">No independent spots found here. Try another area.</div>'; return; }
-  for (const p of state.places) {
-    state.markers[p.id] = L.marker([p.lat, p.lon], { icon: starIcon }).addTo(map).bindTooltip(p.name).on("click", () => openCard(p.id));
-  }
+  let found;
+  try { found = await api(`/api/nearby?lat=${state.here[0]}&lon=${state.here[1]}`); }
+  catch (e) { if (run === state.run) { state.loaded = false; $("#list").innerHTML = `<div class="empty">Couldn't load places: ${esc(e.message)}</div>`; } return; }
+  if (run !== state.run) return;
+  state.places = found;
+  found.forEach((p) => { state.byId[p.id] = p; });
+  if (state.list === "nearby") found.forEach(addStar);
   renderList();
-  // fetch lore cards, 3 at a time
-  const queue = [...state.places];
+  const queue = [...found];
   await Promise.all([0, 1, 2].map(async () => {
-    while (queue.length && run === state.run) {
-      const p = queue.shift();
-      let card;
-      try { card = await api("/api/card", { place: p }); }
-      catch (e) { card = { error: e.message }; }
-      if (run !== state.run) return;
-      state.cards[p.id] = card;
-      renderList();
-      if (state.open === p.id) openCard(p.id);
-    }
+    while (queue.length && run === state.run) await fetchCard(queue.shift());
   }));
 }
+function addStar(p) { state.stars.push(L.marker([p.lat, p.lon], { icon: starIcon() }).addTo(map).bindTooltip(p.name).on("click", () => openCard(p.id))); }
 
-function badges(c) {
-  if (!c || c.error) return "";
-  const b = [];
-  if (c.chicago_only?.value) b.push('<span class="badge chi">★ Chicago-only</span>');
-  if (c.status?.value === "open") b.push('<span class="badge open">✓ Appears open</span>');
-  if (c.status?.value === "closed") b.push('<span class="badge closed">Closed</span>');
-  if (c.coverage === "thin" || c.coverage === "none") b.push('<span class="badge thin">Hidden gem: little written yet</span>');
-  if (c.must_order?.dish) b.push(`<span class="badge">Get: ${esc(c.must_order.dish)}</span>`);
-  return `<div class="badges">${b.join("")}</div>`;
+async function fetchCard(p, refresh = false) {
+  if (!refresh && state.cards[p.id] && !state.cards[p.id].error) return;
+  let card;
+  try { card = await api("/api/card", { place: p, refresh }); }
+  catch (e) { card = { error: e.message }; }
+  state.cards[p.id] = card;
+  renderList(); renderPick(p.id);
+  if (state.open === p.id) openCard(p.id);
 }
 
-function renderList() {
-  const passport = store.get("passport", {});
-  const done = PASSPORT.filter((d) => passport[d]).length;
-  const ready = Object.keys(state.cards).length;
-  const progress = ready < state.places.length ? `<div class="progress">Reading up on the neighborhood… ${ready}/${state.places.length}</div>` : "";
-  $("#list").innerHTML = state.extra + progress + state.places.map((p) => {
-    const c = state.cards[p.id];
-    const hook = !c ? '<p class="hook loading">Asking the locals…</p>'
-      : c.error ? `<p class="hook loading">Couldn't build lore: ${esc(c.error)}</p>`
-      : `<p class="hook">${esc(c.hook || "Not much written about this one yet.")}</p>`;
-    return `<div class="spot ${c?.status?.value === "closed" ? "closed" : ""}" onclick="openCard('${p.id}')">
-      <div class="top"><h3>${esc(p.name)}</h3><span class="meta">${p.walk_min} min walk</span></div>
-      <div class="meta">${esc([p.cuisine || p.kind, p.address].filter(Boolean).join(" · "))}</div>
-      ${hook}${c?.story?.length ? `<p class="teaser">${esc(c.story[0].text)}</p>` : ""}${badges(c)}</div>`;
-  }).join("") + `
-    <div class="section-title">Dish passport · ${done}/${PASSPORT.length}</div>
-    <div class="panel passport">${PASSPORT.map((d) =>
-      `<label><input type="checkbox" ${passport[d] ? "checked" : ""} onchange="stamp('${esc(d)}', this.checked)"> ${esc(d)}</label>`).join("")}</div>`;
+// ---------- profile ----------
+const CHOICES = {
+  dietary: ["vegetarian", "vegan", "halal", "gluten-free"],
+  budget: ["$", "$$", "$$$"],
+  experience: ["cozy", "date night", "quick bite", "work-friendly", "lively"],
+};
+function renderProfile() {
+  const group = (key, label) => `<div><span class="label">${label}</span>${CHOICES[key].map((v) => {
+    const on = key === "budget" ? profile.budget === v : profile[key].includes(v);
+    return `<button class="chip ${on ? "on" : ""}" data-key="${key}" data-value="${v}" aria-pressed="${on}">${v}</button>`;
+  }).join("")}</div>`;
+  $("#profile").innerHTML = group("dietary", "Dietary") + group("budget", "Budget") + group("experience", "Experience") + '<button class="chip" data-close="1">Done</button>';
 }
-function stamp(d, on) { const p = store.get("passport", {}); p[d] = on; store.set("passport", p); renderList(); }
+$("#profile").onclick = (e) => {
+  if (e.target.dataset.close) { $("#profile").hidden = true; map?.invalidateSize(); return; }
+  const { key, value } = e.target.dataset;
+  if (!key) return;
+  if (key === "budget") profile.budget = profile.budget === value ? "" : value;
+  else profile[key] = profile[key].includes(value) ? profile[key].filter((v) => v !== value) : [...profile[key], value];
+  store.set("profile", profile);
+  renderProfile(); renderList(); Object.keys(state.picks).forEach(renderPick);
+};
+// Why a card fits the profile: only from facts the card has sources for.
+function matches(c) {
+  if (!c || c.error) return [];
+  const has = (c.dietary || []).map((d) => d.label);
+  const why = profile.dietary.filter((d) => has.includes(d === "vegetarian" ? "vegetarian options" : d) || (d === "vegetarian" && has.includes("vegan")));
+  const price = c.price_hint?.value;
+  if (profile.budget && price && price.length <= profile.budget.length) why.push(`${price} fits your budget`);
+  const tags = (c.experience || []).map((e) => e.tag);
+  return why.concat(profile.experience.filter((e) => tags.includes(e)));
+}
+function score(p) {
+  const c = state.cards[p.id];
+  if (!c || c.error) return 0;
+  if (c.status?.value === "closed") return -1;
+  return matches(c).length * 3 + (c.under_the_radar ? 1 : 0) + (c.family_owned?.value === "true" ? 1 : 0);
+}
 
-// ---------- lore card drawer ----------
+// ---------- badges + citations ----------
 const PUBS = { "chicago.eater.com": "Eater Chicago", "eater.com": "Eater", "chicagoreader.com": "Chicago Reader", "blockclubchicago.org": "Block Club",
   "chicagotribune.com": "Tribune", "theinfatuation.com": "The Infatuation", "chicagomag.com": "Chicago Mag", "timeout.com": "Time Out",
-  "suntimes.com": "Sun-Times", "wbez.org": "WBEZ", "chicagobusiness.com": "Crain's", "reddit.com": "Reddit", "yelp.com": "Yelp", "tripadvisor.com": "Tripadvisor",
-  "m.yelp.com": "Yelp", "texasmonthly.com": "Texas Monthly", "instagram.com": "Instagram", "facebook.com": "Facebook" };
+  "chicago.suntimes.com": "Sun-Times", "suntimes.com": "Sun-Times", "wbez.org": "WBEZ", "chicagobusiness.com": "Crain's", "reddit.com": "Reddit",
+  "yelp.com": "Yelp", "m.yelp.com": "Yelp", "tripadvisor.com": "Tripadvisor", "texasmonthly.com": "Texas Monthly", "instagram.com": "Instagram", "facebook.com": "Facebook" };
 const href = (u) => (/^https?:\/\//i.test(u || "") ? esc(u) : "#");
 function pub(url) {
   try { const h = new URL(url).hostname.replace(/^(www|old)\./, ""); return PUBS[h] || h; } catch { return "source"; }
 }
-function chip(s) { return `<a class="cite" href="${href(s.url)}" target="_blank" rel="noopener" title="${esc(s.title)}">${esc(pub(s.url))} ↗</a>`; }
-function cite(ids, c) {
-  const found = (ids || []).map((id) => c.sources.find((x) => x.id === id)).filter(Boolean);
-  return [...new Map(found.map((s) => [pub(s.url), s])).values()].map(chip).join("");  // one chip per publication
+const chip = (s) => `<a class="cite" href="${href(s.url)}" target="_blank" rel="noopener" title="${esc(s.title)}" onclick="event.stopPropagation()">${esc(pub(s.url))} ↗</a>`;
+const chips = (sources) => [...new Map(sources.map((s) => [pub(s.url), s])).values()].map(chip).join("");  // one per publication
+const cite = (ids, c) => chips((ids || []).map((id) => c.sources.find((s) => s.id === id)).filter(Boolean));
+
+function badges(c) {
+  if (!c || c.error) return "";
+  const b = [];
+  if (c.under_the_radar) b.push('<span class="badge radar">Under the radar</span>');
+  else if (c.coverage === "thin" || c.coverage === "none") b.push('<span class="badge">Little written yet</span>');
+  if (c.family_owned?.value === "true") b.push('<span class="badge family">Family-owned</span>');
+  if (c.price_hint?.value) b.push(`<span class="badge">${esc(c.price_hint.value)}</span>`);
+  (c.dietary || []).forEach((d) => b.push(`<span class="badge open">${esc(d.label)}</span>`));
+  if (c.chicago_only?.value) b.push('<span class="badge chi">★ Chicago-only</span>');
+  if (c.status?.value === "open") b.push('<span class="badge open">✓ Appears open</span>');
+  if (c.status?.value === "closed") b.push('<span class="badge closed">Closed</span>');
+  if (c.status?.value === "unknown") b.push('<span class="badge">Hours unconfirmed</span>');
+  const why = matches(c);
+  return `<div class="badges">${b.join("")}</div>${why.length ? `<div class="match">Matches you: ${esc(why.join(" · "))}</div>` : ""}`;
 }
+// Cards in lists carry only what helps you choose.
+function shortBadges(c) {
+  if (!c || c.error) return "";
+  const b = [];
+  if (c.status?.value === "closed") b.push('<span class="badge closed">Closed</span>');
+  if (c.family_owned?.value === "true") b.push('<span class="badge family">Family-owned</span>');
+  else if (c.under_the_radar) b.push('<span class="badge radar">Under the radar</span>');
+  if (c.price_hint?.value) b.push(`<span class="badge">${esc(c.price_hint.value)}</span>`);
+  const why = matches(c);
+  return (b.length ? `<div class="badges">${b.join("")}</div>` : "") + (why.length ? `<div class="match">✶ Matches ${esc(why.join(" · "))}</div>` : "");
+}
+const distance = (p) => p.distance_m > 2000 ? `${(p.distance_m / 1609).toFixed(1)} mi` : p.walk_min ? `${p.walk_min} min walk` : (p.neighborhood || "");
+
+// ---------- the map's side list ----------
+function renderList() {
+  if ($("#mapview").hidden || state.list === "results") { if (state.list === "results") renderResults(); return; }
+  if (!state.places.length) return;
+  const passport = store.get("passport", {});
+  const done = PASSPORT.filter((d) => passport[d]).length;
+  const ready = state.places.filter((p) => state.cards[p.id]).length;
+  const progress = ready < state.places.length ? `<div class="progress">Reading up on the neighborhood… ${ready}/${state.places.length}</div>` : "";
+  const ranked = [...state.places].sort((a, b) => score(b) - score(a) || a.distance_m - b.distance_m);
+  const open = $("#list .passport details")?.open ? "open" : "";
+  $("#list").innerHTML = progress + ranked.map((p) => {
+    const c = state.cards[p.id];
+    return `<div class="spot ${c?.status?.value === "closed" ? "closed" : ""}" onclick="openCard('${esc(p.id)}')"><div class="grow">
+      <h3>${esc(p.name)}</h3><div class="meta">${esc([distance(p), p.cuisine || p.kind].filter(Boolean).join(" · "))}</div>${shortBadges(c)}</div><span class="arrow">→</span></div>`;
+  }).join("") + `<div class="passport"><details ${open}><summary>Dish passport<em>${done}/${PASSPORT.length}</em></summary><div class="in">${PASSPORT.map((d, i) =>
+      `<label><input type="checkbox" ${passport[d] ? "checked" : ""} onchange="stamp(${i}, this.checked)"> ${esc(d)}</label>`).join("")}</div></details></div>`;
+}
+function stamp(i, on) { const p = store.get("passport", {}); p[PASSPORT[i]] = on; store.set("passport", p); renderList(); }
+
+// ---------- chat picks ----------
+function pickHTML(id, n) {
+  const p = state.byId[id];
+  return `<span class="num">${n}</span><div class="grow"><h3>${esc(p.name)}</h3>
+    <div class="meta">${esc([p.when, distance(p)].filter(Boolean).join(" · "))}</div>
+    <p class="why">${esc(p.why)}${chips(p.sources.slice(0, 1))}</p>${shortBadges(state.cards[id])}</div><span class="arrow">→</span>`;
+}
+function renderPick(id) {
+  const el = state.picks[id];
+  if (el) el.innerHTML = pickHTML(id, el.dataset.n);
+}
+function renderResults() {
+  if ($("#mapview").hidden) return;
+  $("#list").innerHTML = state.results.map((p, i) => `<div class="spot" onclick="openCard('${esc(p.id)}')">${pickHTML(p.id, i + 1)}</div>`).join("");
+}
+// The map only appears once the visitor chooses a place.
+function showResults(openId) {
+  state.list = "results";
+  show("mapview");
+  clearMarks(); markHere();
+  $("#panelTitle").textContent = state.mode === "adventure" ? "Your adventure" : "Your picks";
+  const pinned = state.results.filter((p) => p.lat != null);
+  state.results.forEach((p, i) => {
+    if (p.lat == null) return;
+    state.pins.push(L.marker([p.lat, p.lon], { icon: numIcon(i + 1), zIndexOffset: 500 }).addTo(map).bindTooltip(p.name).on("click", () => openCard(p.id)));
+  });
+  if (state.mode === "adventure" && pinned.length > 1) state.route = L.polyline(pinned.map((p) => [p.lat, p.lon]), { color: "#e4002b", weight: 4, dashArray: "6 8" }).addTo(map);
+  const target = state.byId[openId];
+  if (target?.lat != null) map.setView([target.lat, target.lon], 16, { animate: false });
+  else if (pinned.length) map.fitBounds(L.latLngBounds(pinned.map((p) => [p.lat, p.lon])), { padding: [50, 50], maxZoom: 16, animate: false });
+  renderResults();
+  if (openId) openCard(openId);
+}
+
+// ---------- chat ----------
+const SUGGEST = {
+  discover: ["Matcha", "Cozy café", "Cheap tacos", "Vegan date night"],
+  adventure: ["Art + tacos in Pilsen", "Books + coffee in Logan Square", "Cheap date in Andersonville"],
+};
+function say(role, text) {
+  const el = document.createElement("div");
+  el.className = `msg ${role}`; el.textContent = text;
+  $("#thread").appendChild(el); $("#thread").scrollTop = $("#thread").scrollHeight;
+  return el;
+}
+function suggest(mode) {
+  $("#suggest").innerHTML = SUGGEST[mode].map((s) => `<button type="button" class="chip">${esc(s)}</button>`).join("");
+}
+$("#suggest").onclick = (e) => { if (e.target.classList.contains("chip")) ask(e.target.textContent); };
+
+function openChat(mode) {
+  if (mode !== state.mode) state.history = [];
+  state.mode = mode;
+  show("chat");
+  if (!$("#thread").childElementCount) say("bot", "Hi, I'm ChiKey. What are you in the mood for?");
+  suggest(mode === "adventure" ? "adventure" : "discover");
+}
+
+async function ask(text) {
+  text = text.trim();
+  if (!text || $("#send").disabled) return;
+  $("#send").disabled = true; $("#question").value = ""; $("#suggest").innerHTML = "";
+  say("user", text);
+  state.history.push({ role: "user", text });
+  const mode = state.mode;
+  const typing = say("bot typing", mode === "adventure" ? "Planning your route…" : "Asking around the neighborhood…");
+  try {
+    const r = await api("/api/chat", { messages: state.history.slice(-8), area: state.area, lat: state.here?.[0], lon: state.here?.[1], profile, mode });
+    typing.remove();
+    const reply = say("bot", r.reply);
+    state.history.push({ role: "assistant", text: (r.reply + (r.picks.length ? ` [suggested: ${r.picks.map((p) => p.name).join(", ")}]` : "")).slice(0, 590) });
+    if (r.picks.length) {
+      state.picks = {};
+      state.results = r.picks.map((p) => ({ ...p, food: FOOD.includes(p.kind) }));
+      state.results.forEach((p, i) => {
+        state.byId[p.id] = p;
+        const el = document.createElement("div");
+        el.className = "spot"; el.dataset.n = i + 1; el.onclick = () => showResults(p.id);
+        $("#thread").appendChild(el);
+        state.picks[p.id] = el; renderPick(p.id);
+      });
+      const all = say("bot action", "");
+      all.innerHTML = `<button class="primary">${mode === "adventure" ? "See your route on the map" : "Show these on the map"} →</button>`;
+      all.firstChild.onclick = () => showResults();
+      reply.scrollIntoView({ behavior: "smooth", block: "start" });
+      state.results.filter((p) => p.food).forEach((p) => fetchCard({ id: p.id, name: p.name, kind: p.kind, cuisine: "", address: p.address,
+        lat: p.lat, lon: p.lon, walk_min: p.walk_min || 0, website: "", opening_hours: "" }));
+    }
+  } catch (e) {
+    typing.remove();
+    say("bot", `Sorry, that didn't work: ${e.message}`);
+    state.history.pop();
+  }
+  $("#send").disabled = false;
+}
+$("#ask").onsubmit = (e) => { e.preventDefault(); ask($("#question").value); };
+
+// ---------- home actions ----------
+function start(text, mode = "discover") { state.history = []; openChat(mode); ask(text); }
+$("#homeSearch").onsubmit = (e) => {
+  e.preventDefault();
+  const text = $("#homeQuestion").value.trim();
+  $("#homeQuestion").value = "";
+  if (text) start(text); else openChat("discover");
+};
+$("#tiles").onclick = (e) => { const t = e.target.closest("[data-ask]"); if (t) start(t.dataset.ask); };
+document.querySelectorAll(".mode").forEach((b) => b.onclick = () => {
+  if (b.dataset.mode === "near") showNearby();
+  else if (b.dataset.mode === "surprise") start("Surprise me with something I wouldn't find on my own", "surprise");
+  else {
+    openChat("adventure"); state.history = [];
+    say("bot", "Where, what vibe, and how long?");
+  }
+});
+$("#brandSmall").onclick = $("#homeBtn").onclick = () => show("home");
+$("#toChat").onclick = () => openChat(state.mode);
+$("#menuBtn").onclick = () => { $("#menu").hidden = !$("#menu").hidden; };
+$("#menu").onclick = (e) => {
+  const go = e.target.dataset.go;
+  if (!go) return;
+  $("#menu").hidden = true;
+  if (go === "home") show("home");
+  else if (go === "chat") openChat(state.mode);
+  else if (go === "near") showNearby();
+  else { $("#profile").hidden = false; map?.invalidateSize(); }
+};
+
+// Cards lean toward the pointer.
+document.querySelectorAll(".mode").forEach((el) => {
+  el.onpointermove = (e) => {
+    const r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+    el.style.setProperty("--ry", `${x * 10}deg`); el.style.setProperty("--rx", `${-y * 10}deg`);
+  };
+  el.onpointerleave = () => { el.style.removeProperty("--rx"); el.style.removeProperty("--ry"); };
+});
+
+// ---------- lore card drawer ----------
 const FACE = { love: "😍 Love it", like: "🙂 Like it", mixed: "😐 Mixed", dislike: "🙁 Not fans", unknown: "🤷 No word yet" };
 
+// A row you tap to read. Rows with nothing to say are left out.
+const fold = (title, peek, body, cls = "") => body
+  ? `<details class="${cls}"><summary>${title}${peek ? `<em>${esc(peek)}</em>` : ""}</summary><div class="in">${body}</div></details>` : "";
+
+function goodToKnow(c) {
+  const rows = [];
+  if (c.price_hint?.value) rows.push(`<p><b>Price:</b> ${esc(c.price_hint.value)}${cite(c.price_hint.source_ids, c)}</p>`);
+  if (c.family_owned?.value === "true") rows.push(`<p><b>Family-owned:</b> ${esc(c.family_owned.evidence)}${cite(c.family_owned.source_ids, c)}</p>`);
+  if (c.dietary?.length) rows.push(`<p><b>Dietary:</b> ${c.dietary.map((d) => esc(d.label) + cite(d.source_ids, c)).join(" ")}</p>`);
+  if (c.experience?.length) rows.push(`<p><b>Vibe:</b> ${c.experience.map((e) => esc(e.tag) + cite(e.source_ids, c)).join(" ")}</p>`);
+  return rows.join("");
+}
+
 function openCard(id) {
-  const p = state.places.find((x) => x.id === id);
-  const c = state.cards[id];
+  const p = state.byId[id];
+  if (!p) return;
+  const c = p.food === false ? null : state.cards[id];
   const sameCard = state.open === id;
   state.open = id;
-  if (!sameCard) map.panInside([p.lat, p.lon], { paddingTopLeft: [60, 60], paddingBottomRight: [Math.min(560, map.getSize().x - 120), 60] });  // keep the pin clear of the drawer
-  let body = `<h2>${esc(p.name)}</h2><div class="meta">${esc([p.cuisine || p.kind, p.address, p.walk_min + " min walk"].filter(Boolean).join(" · "))}</div>`;
-  if (!c) body += '<p class="hook loading">Still asking the locals… try again in a few seconds.</p>';
-  else if (c.error) body += `<p>${esc(c.error)}</p>`;
+  if (!sameCard && p.lat != null && map) map.panInside([p.lat, p.lon], { paddingTopLeft: [60, 60], paddingBottomRight: [Math.min($("#drawer").offsetWidth + 40, map.getSize().x - 120), 60] });
+  const why = p.why ? fold("Why ChiKey picked it", "", `<p>${esc(p.why)}${chips(p.sources)}</p>`) : "";
+  const tryIt = p.try_this ? fold("Try", p.try_this, `<p>${esc(p.try_this)}${chips(p.sources)}</p>`) : "";
+  let body = `<h2>${esc(p.name)}</h2><div class="meta">${esc([p.when, distance(p), p.cuisine || p.kind, p.address].filter(Boolean).join(" · "))}</div>`;
+  if (p.food === false) body += why + tryIt;
+  else if (!c) body += '<p class="meta">Reading up on this one…</p>' + why;
+  else if (c.error) body += `<p class="meta">${esc(c.error)}</p>` + why;
   else {
     body += badges(c);
     if (c.hook) body += `<p class="drawer-hook">${esc(c.hook)}</p>`;
-    body += `<section class="lore"><h4>✶ The lore</h4>${c.story?.length
-      ? c.story.map((s) => `<p>${esc(s.text)}${cite(s.source_ids, c)}</p>`).join("")
-      : '<p class="none">No one has written this one\'s story yet. We only tell what a source says, so ask at the counter.</p>'}</section>`;
-    if (c.must_order?.dish) body += `<div class="block must"><h4>Must order</h4><div class="dish">${esc(c.must_order.dish)}${cite(c.must_order.source_ids, c)}</div><div>${esc(c.must_order.why)}</div></div>`;
-    if (c.local_tip?.text) body += `<div class="block"><h4>Local tip</h4><p>${esc(c.local_tip.text)}${cite(c.local_tip.source_ids, c)}</p></div>`;
+    if (c.story?.length) body += fold("✶ The lore", "", c.story.map((s) => `<p>${esc(s.text)}${cite(s.source_ids, c)}</p>`).join(""), "lore");
+    const dish = c.must_order?.dish;
+    if (dish) body += fold("Must order", dish, `<p><b>${esc(dish)}</b>${cite(c.must_order.source_ids, c)}<br>${esc(c.must_order.why)}</p>`);
+    body += fold("Good to know", "", goodToKnow(c)) + why;
+    if (c.local_tip?.text) body += fold("Local tip", "", `<p>${esc(c.local_tip.text)}${cite(c.local_tip.source_ids, c)}</p>`);
     const m = c.locals_vs_critics || {};
-    const side = (label, value, kind) => `<div>${label}<b>${FACE[value] || "?"}</b>${[...new Map(c.sources.filter((s) => s.kind === kind).map((s) => [pub(s.url), s])).values()].slice(0, 2).map(chip).join("")}</div>`;
-    body += `<div class="block"><h4>Diners vs. critics</h4><div class="meter">${side("Diners (Yelp, Tripadvisor)", m.locals, "local")}${side("Critics (press)", m.critics, "critic")}</div><p>${esc(m.summary)}</p></div>`;
-    body += `<div class="block"><h4>Still open?</h4><p>${esc(c.status?.evidence || "")}${cite(c.status?.source_ids, c)}</p></div>`;
-    if (c.chicago_only?.value) body += `<div class="block"><h4>Why it's Chicago-only</h4><p>${esc(c.chicago_only.why)}</p></div>`;
-    if (c.sources?.length) body += `<div class="block sources"><h4>Sources</h4>${c.sources.map((s) =>
-      `<a href="${href(s.url)}" target="_blank" rel="noopener">${esc(s.title || s.url)} <span>· ${esc(pub(s.url))}${s.published ? " · " + esc(s.published.slice(0, 16)) : ""}</span></a>`).join("")}</div>`;
-    const following = state.followed.has(p.name);
-    body += `<div class="actions"><button class="primary" ${following ? "disabled style='cursor:default'" : ""} onclick="follow('${id}', this)">${following ? "✓ Following" : "🔔 Follow this spot"}</button>
-             <button onclick="refreshCard('${id}', this)">↻ Refresh lore</button><span class="meta">Lore built ${esc(c.generated_at || "")}</span></div>`;
+    const side = (label, value, kind) => `<p><b>${label}:</b> ${FACE[value] || "?"} ${chips(c.sources.filter((s) => s.kind === kind).slice(0, 3))}</p>`;
+    const face = (v) => (FACE[v] || "").split(" ")[0];
+    if ([m.locals, m.critics].some((v) => v && v !== "unknown"))
+      body += fold("Diners vs. critics", `${face(m.locals)} vs ${face(m.critics)}`, side("Diners", m.locals, "local") + side("Critics", m.critics, "critic") + `<p>${esc(m.summary)}</p>`);
+    const status = { open: "Appears open", closed: "Closed" }[c.status?.value] || "Unconfirmed";
+    if (c.status?.evidence) body += fold("Still open?", status, `<p>${esc(c.status.evidence)}${cite(c.status.source_ids, c)}</p>`);
+    if (c.chicago_only?.value) body += fold("Why it's Chicago-only", "", `<p>${esc(c.chicago_only.why)}</p>`);
+    if (c.sources?.length) body += fold("Sources", String(c.sources.length), `<div class="sources">${c.sources.map((s) =>
+      `<a href="${href(s.url)}" target="_blank" rel="noopener">${esc(s.title || s.url)} <span>· ${esc(pub(s.url))}</span></a>`).join("")}</div>`);
   }
+  const dest = p.lat != null ? `${p.lat},${p.lon}` : `${p.name}, ${p.address || ""} Chicago IL`;
+  body += `<div class="actions"><a class="button" href="https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(dest)}" target="_blank" rel="noopener">Take me there ↗</a>
+    ${c ? `<button id="refresh" title="Refresh lore, built ${esc(c.generated_at || "")}" aria-label="Refresh lore">↻</button>` : ""}</div>`;
   $("#drawerBody").innerHTML = body;
+  if ($("#refresh")) $("#refresh").onclick = async (e) => {
+    e.target.disabled = true; e.target.textContent = "…";
+    await fetchCard({ ...p, cuisine: p.cuisine || "", walk_min: p.walk_min || 0 }, true);
+  };
   if (!sameCard) $("#drawer").scrollTop = 0;
   $("#drawer").classList.add("open");
 }
 function closeDrawer() { state.open = null; $("#drawer").classList.remove("open"); }
-document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeDrawer(); });
-
-async function refreshCard(id, btn) {
-  btn.disabled = true; btn.textContent = "Re-asking the locals…";
-  const p = state.places.find((x) => x.id === id);
-  try { state.cards[id] = await api("/api/card", { place: p, refresh: true }); } catch (e) { alert(e.message); }
-  renderList(); openCard(id);
-}
-async function follow(id, btn) {
-  btn.disabled = true; btn.textContent = "Saving baseline…";
-  try {
-    const p = state.places.find((x) => x.id === id);
-    const r = await api("/api/follow", { place: p });
-    state.followed.add(p.name); updateBell();
-    btn.textContent = `✓ Following (${r.baseline_urls} pages baselined)`;
-  }
-  catch (e) { btn.textContent = "Failed: " + e.message; }
-}
-
-// ---------- quest ----------
-$("#questBtn").onclick = async () => {
-  const ready = state.places.filter((p) => state.cards[p.id] && !state.cards[p.id].error);
-  if (!ready.length) return alert("Load a neighborhood first.");
-  const btn = $("#questBtn"); btn.disabled = true; btn.textContent = "Planning…";
-  try {
-    const q = await api("/api/quest", { place_ids: ready.map((p) => p.id), places: ready, minutes: +$("#minutes").value, prefs: $("#prefs").value });
-    const stops = q.stops.map((s) => ({ ...s, p: state.places.find((x) => x.id === s.place_id) })).filter((s) => s.p);
-    clearRoute();
-    state.stops = stops.map((s, i) => L.marker([s.p.lat, s.p.lon], { zIndexOffset: 500, icon: L.divIcon({ className: "", html: `<div class="num-pin">${i + 1}</div>`, iconSize: [26, 26], iconAnchor: [13, 13] }) }).addTo(map).bindTooltip(s.p.name).on("click", () => openCard(s.p.id)));
-    state.route = L.polyline([state.here, ...stops.map((s) => [s.p.lat, s.p.lon])], { color: "#e4002b", weight: 4, dashArray: "6 8" }).addTo(map);
-    map.fitBounds(state.route.getBounds(), { padding: [40, 40] });
-    state.extra = `<div class="panel"><h3>🗺️ ${esc(q.title)}</h3>${stops.map((s, i) =>
-      `<div class="quest-stop" onclick="openCard('${s.p.id}')"><div class="n">${i + 1}</div><div><b>${esc(s.p.name)}</b> <span class="meta">${s.p.walk_min} min from start</span><br>Get: ${esc(s.order)}<div class="meta">${esc(s.why)}</div></div></div>`).join("")}
-      ${q.note ? `<p class="meta">${esc(q.note)}</p>` : ""}</div><div class="section-title">All nearby</div>`;
-    renderList(); $("#list").scrollTop = 0;
-  } catch (e) { alert(e.message); }
-  btn.disabled = false; btn.textContent = "Plan my side quest";
-};
-
-// ---------- monitor ----------
-function updateBell() { $("#checkBtn").textContent = state.followed.size ? `🔔 ${state.followed.size}` : "🔔"; }
-$("#checkBtn").onclick = async () => {
-  const btn = $("#checkBtn"); btn.disabled = true; btn.textContent = "Checking the web…";
-  try {
-    const alerts = await api("/api/monitor/check", {});
-    const follows = await api("/api/follows");
-    state.open = null;
-    $("#drawerBody").innerHTML = `<h2>🔔 Followed spots</h2>` + (!follows.length
-      ? '<p class="empty">You are not following anything yet. Open a spot and press “Follow this spot”.</p>'
-      : (alerts.length
-        ? alerts.map((a) => `<div class="alert ${a.level === "urgent" ? "urgent" : ""}"><b>${esc(a.place)}</b>: ${esc(a.message)}
-            ${a.links.map((l) => `<a class="meta" style="display:block" href="${href(l.url)}" target="_blank" rel="noopener">${esc(l.title || l.url)}</a>`).join("")}</div>`).join("")
-        : '<p class="empty">Nothing new since your last check.</p>')
-      + `<div class="block"><h4>Watching</h4>${follows.map((f) => `<p><b>${esc(f.name)}</b><br><span class="meta">followed ${esc(f.followed_at)} · checked ${esc(f.last_checked)}</span></p>`).join("")}</div>`);
-    $("#drawer").classList.add("open");
-  } catch (e) { alert(e.message); }
-  btn.disabled = false; updateBell();
-};
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") { closeDrawer(); $("#menu").hidden = true; } });
 
 // ---------- start ----------
+renderProfile();
 api("/api/presets").then((ps) => {
-  $("#preset").innerHTML = '<option value="">Jump to a neighborhood…</option>' + ps.map((p) => `<option value="${p.lat},${p.lon}">${esc(p.name)}</option>`).join("");
+  state.presets = ps;
+  $("#area").innerHTML = '<option value="locate">📍 My location</option><option value="chicago">📍 Chicago, IL</option>' +
+    ps.map((p) => `<option value="${esc(p.key)}">📍 ${esc(p.name)}</option>`).join("");
+  const mine = $("#area").options[0];
+  mine.textContent = "📍 Locating…";
+  $("#area").value = "locate";
+  locate(false).then(() => {
+    if (mine.textContent !== "📍 Locating…") return;
+    mine.textContent = "📍 My location (off)";
+    if ($("#area").value === "locate") $("#area").value = "chicago";
+  });
 });
-api("/api/follows").then((f) => { f.forEach((x) => state.followed.add(x.name)); updateBell(); });
-$("#preset").onchange = (e) => { if (e.target.value) { const [la, lo] = e.target.value.split(",").map(Number); load(la, lo); } };
-$("#locate").onclick = () => navigator.geolocation.getCurrentPosition(
-  (pos) => load(pos.coords.latitude, pos.coords.longitude),
-  () => alert("Couldn't get your location. Pick a neighborhood instead."));
-map.on("contextmenu", (e) => load(e.latlng.lat, e.latlng.lng)); // right-click map = start here
+$("#area").onchange = async (e) => {
+  const value = e.target.value;
+  if (value === "locate") await locate();
+  else if (value === "chicago") setArea("Chicago");
+  else { const p = state.presets.find((x) => x.key === value); setArea(p.name, p.lat, p.lon); }
+  if (!$("#mapview").hidden) { if (state.here) showNearby(); else show("home"); }
+  else if (!$("#chat").hidden) say("bot", `Now searching ${state.area === "Chicago" ? "all of Chicago" : "around " + state.area}.`);
+};
 </script>
 </body>
 </html>

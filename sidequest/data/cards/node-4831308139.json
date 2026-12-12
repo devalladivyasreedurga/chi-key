@@ -1,0 +1,137 @@
+{
+  "hook": "Hand-pulled biang biang noodles and Shaanxi flatbread sandwiches in the heart of Chinatown.",
+  "story": [
+    {
+      "text": "Xi'an Cuisine serves the food of Xi'an, in China's Shaanxi region, including wide hand-stretched biang biang noodles and rou jia mo flatbread sandwiches.",
+      "source_ids": [
+        5,
+        6
+      ]
+    },
+    {
+      "text": "The Infatuation calls it a casual Chinatown restaurant with great hand-pulled noodles.",
+      "source_ids": [
+        3
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Biang biang noodles",
+    "why": "Wide, silky hand-stretched noodles, so long the server brings scissors to cut them. Diners also praise the crunchy flatbread sandwiches and cumin lamb skewers.",
+    "source_ids": [
+      5,
+      6,
+      7
+    ]
+  },
+  "local_tip": {
+    "text": "The menu is on a QR code, but staff will bring a paper menu if you ask. Dishes arrive fast, so order in rounds. Skewers come one per order.",
+    "source_ids": [
+      5
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Xi'an-style noodles and flatbread sandwiches come from Shaanxi, China, not from Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "like",
+    "summary": "Critics praise the hand-pulled noodles, and diners agree, with a few mixed notes on menu layout and some dishes."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Diner reviews dated through 2026 and a December 2026 listing show this Cermak Road location operating.",
+    "source_ids": [
+      4,
+      7
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        5,
+        7
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "sources": [
+    {
+      "id": 2,
+      "url": "https://theinfatuation.com/chicago/reviews/xian-cuisine",
+      "title": "Xi\u2019an Cuisine - Review - Chinatown - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://theinfatuation.com/chicago/cuisines/chinese",
+      "title": "Chinese - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://www.yelp.com/biz/xian-cuisine-chicago",
+      "title": "XI'AN CUISINE - Updated December 2026 - 337 Reviews - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d25481514-Reviews-Xi_an_Cuisine-Chicago_Illinois.html?m=66525",
+      "title": "XI'AN CUISINE, Chicago - West Side - Photos & Restaurant Reviews - Order Online Food Delivery - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/xi-an-cuisine-chicago",
+      "title": "XI\u2019AN CUISINE - Updated December 2026 - 186 Reviews - 462 Photos - 769 W Jackson Blvd, Chicago, Illinois - Noodles - Restaurant Reviews - Phone Number - Menu - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.yelp.com/biz/xian-cuisine-chicago?start=40",
+      "title": "XI'AN CUISINE - Updated November 2026 - 337 Reviews - Yelp",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-4831308139",
+    "name": "Xi'an Cuisine",
+    "lat": 41.8526469,
+    "lon": -87.6330884,
+    "kind": "restaurant",
+    "cuisine": "chinese",
+    "address": "225 West Cermak Road",
+    "website": "https://www.xiancuisinechicago.com/",
+    "opening_hours": "",
+    "distance_m": 92,
+    "walk_min": 1
+  },
+  "generated_at": "2026-12-12 14:32"
+}

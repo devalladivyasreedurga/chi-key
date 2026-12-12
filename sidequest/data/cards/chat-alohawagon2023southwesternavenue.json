@@ -1,0 +1,141 @@
+{
+  "hook": "Hawaiian plate lunches and a famous BBQ chicken sandwich, tucked beside the Pink Line's Western stop.",
+  "story": [
+    {
+      "text": "Aloha Wagon began as a food truck and settled into a spot on South Western Avenue, the vision of Rebecca Romo and Richard.",
+      "source_ids": [
+        1
+      ]
+    },
+    {
+      "text": "It made its Taste of Chicago debut in 2018 and has been a Yelp Top 50 pick as a hidden gem near the Pink Line's Western stop.",
+      "source_ids": [
+        2,
+        8
+      ]
+    },
+    {
+      "text": "The menu mixes local Hawaiian, Mexican and Filipino food, plus catering.",
+      "source_ids": [
+        7
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Hawaiian BBQ Chicken Sandwich",
+    "why": "Reviewers rave about the juicy, teriyaki-marinated chicken; the plate version is also a popular order.",
+    "source_ids": [
+      6,
+      7
+    ]
+  },
+  "local_tip": {
+    "text": "Cash was the rule at one point, but online ordering is now possible; plates were ready in about 15 minutes. Seating is limited, so takeout works well.",
+    "source_ids": [
+      6,
+      8
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Hawaiian plate lunches are not a Chicago-specific style."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "mixed",
+    "summary": "Diners praise the chicken and the home-cooked feel, while Time Out's Taste of Chicago review gave the spam musubi a flat 'meh'."
+  },
+  "status": {
+    "value": "unknown",
+    "evidence": "Diners say it is reopening at 2025 S Western with no date given.",
+    "source_ids": [
+      6,
+      7
+    ]
+  },
+  "price_hint": {
+    "value": "$",
+    "source_ids": [
+      6
+    ]
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "cozy",
+      "source_ids": [
+        6
+      ]
+    },
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        6
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    2,
+    6,
+    7,
+    8
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://chicagoreader.com/food/aloha-wagon-rolls-out-hawaiian-plate-lunches",
+      "title": "Aloha Wagon rolls out Hawaiian plate lunches - Chicago Reader",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.timeout.com/chicago/news/10-new-dishes-to-eat-at-taste-of-chicago-2018-ranked-from-worst-to-best-071118",
+      "title": "10 new dishes to eat at Taste of Chicago 2018, ranked from worst to best",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/aloha-wagon-chicago",
+      "title": "ALOHA WAGON - Updated December 2026 - 314 Reviews - 458 Photos - 2023 S Western Ave, Chicago, Illinois - Filipino - Restaurant Reviews - Phone Number - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.yelp.com/biz/aloha-wagon-chicago?start=40",
+      "title": "ALOHA WAGON - Updated February 2026 - 415 Photos & 293 Reviews - 2023 S Western Ave, Chicago, Illinois - Filipino - Restaurant Reviews - Phone Number - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://blog.yelp.com/community/top-places-to-eat-in-chicago",
+      "title": "Top Places to Eat in Chicago | Yelp - Official Blog",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "chat-alohawagon2023southwesternavenue",
+    "name": "Aloha Wagon",
+    "kind": "restaurant",
+    "cuisine": "",
+    "address": "2023 South Western Avenue",
+    "lat": 41.8540454,
+    "lon": -87.6854991,
+    "walk_min": 0,
+    "website": "",
+    "opening_hours": ""
+  },
+  "generated_at": "2026-12-12 14:17"
+}

@@ -1,0 +1,108 @@
+{
+  "hook": "Quick, no-fuss Chinese food on Wentworth in Chinatown, open late most days.",
+  "story": [],
+  "must_order": {
+    "dish": "",
+    "why": "",
+    "source_ids": []
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Classic Chinese-American restaurant fare, not a dish tied to Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "unknown",
+    "summary": "Diners mention good food, ample portions, quick service and friendly staff, with one calling it mediocre. No critic coverage found."
+  },
+  "status": {
+    "value": "unknown",
+    "evidence": "Hours are posted for this address, but nothing confirms recent operation.",
+    "source_ids": [
+      5,
+      6
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        8
+      ]
+    }
+  ],
+  "coverage": "thin",
+  "relevant_source_ids": [
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "sources": [
+    {
+      "id": 4,
+      "url": "https://www.tripadvisor.com/LocationPhotoDirectLink-g35805-d4199814-i126087221-Mayflower_Chinese_Restaurant-Chicago_Illinois.html",
+      "title": "May Flower - - Fresh and Delicious!!! - Picture of Mayflower Chinese ...",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://m.yelp.com/biz/mayflower-restaurant-chicago?start=20",
+      "title": "Mayflower Restaurant",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://m.yelp.com/biz/mayflower-restaurant-chicago",
+      "title": "Mayflower Restaurant - Chicago, IL",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d8834629-Reviews-May_Flower-Chicago_Illinois.html",
+      "title": "MAY FLOWER, Chicago - North Park - Restaurant Reviews, Photos ...",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.yelp.com/biz/mayflower-chinese-restaurant-chicago?start=20",
+      "title": "Mayflower Chinese Restaurant - Chicago - Yelp",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "under_the_radar": true,
+  "place": {
+    "id": "node-11365170353",
+    "name": "May Flower",
+    "lat": 41.8521374,
+    "lon": -87.6318572,
+    "kind": "restaurant",
+    "cuisine": "chinese",
+    "address": "2225 South Wentworth Avenue",
+    "website": "",
+    "opening_hours": "",
+    "distance_m": 42,
+    "walk_min": 1
+  },
+  "generated_at": "2026-12-12 14:32"
+}

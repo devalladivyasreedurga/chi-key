@@ -1,0 +1,158 @@
+{
+  "hook": "Brazilian-style a\u00e7a\u00ed bowls, smoothies and empanadas in a downtown Chicago chain that started in 2020.",
+  "story": [
+    {
+      "text": "Deep Purpl was started by Gabriel Fleury, who grew up in Brazil and based the a\u00e7a\u00ed bowls on the ones he ate there.",
+      "source_ids": [
+        12,
+        1
+      ]
+    },
+    {
+      "text": "The first shop opened in January 2020 inside Ogilvie Transportation Center, then closed soon after because of the pandemic. It reopened and grew into a chain with about a dozen locations.",
+      "source_ids": [
+        11,
+        12,
+        1
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Empanadas",
+    "why": "One Yelp reviewer came for the bowls and smoothies but ordered only the empanadas, and found them very tasty.",
+    "source_ids": [
+      7
+    ]
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "A\u00e7a\u00ed bowls and empanadas are not tied to Chicago food tradition."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "unknown",
+    "summary": "Diners call the food fresh, tasty, consistent and reasonably priced, with one finding the a\u00e7a\u00ed itself a bit underwhelming. Critics have not reviewed this location."
+  },
+  "status": {
+    "value": "unknown",
+    "evidence": "Not confirmed either way. Check before you go.",
+    "source_ids": []
+  },
+  "price_hint": {
+    "value": "$",
+    "source_ids": [
+      9
+    ]
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        8,
+        10
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://blockclubchicago.org/2025/02/17/lizzano-focacceria-and-spritzeria-brings-taste-of-italy-to-river-north",
+      "title": "Lizzano Focacceria And Spritzeria Brings Taste Of Italy To River North",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://chicago.suntimes.com/2021/7/14/22575479/food-waste-surplus-chicago-restaurants-new-app-too-good-to-go-launch",
+      "title": "Too Good To Go app targets food waste, launches in Chicago on Wednesday - Chicago Sun-Times",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://chicago.suntimes.com/taste/2023/3/14/23634739/chicago-smoothie-juice-bars-in-season-citrus-fruits",
+      "title": "Harness the power of in-season citrus at Chicago smoothie, juice bars",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.yelp.com/biz/deep-purpl-chicago-9",
+      "title": "Deep Purpl menu photos - Acai Bowls - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d20327654-Reviews-Deep_Purpl_Acai_Bowls-Chicago_Illinois.html",
+      "title": "DEEP PURPL - ACAI BOWLS, Chicago - West Side - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://www.yelp.com/biz/deep-purpl-chicago-3?start=40",
+      "title": "Deep Purpl - Chicago, Illinois - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 10,
+      "url": "https://tavily.com/knowledge/company/4oaAiwNXx5Vn",
+      "title": "Deep Purpl - Acai Bowls",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 11,
+      "url": "https://evanstonnow.com/two-sides-of-the-same-street",
+      "title": "Two sides of the same street - Evanston Now",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 12,
+      "url": "https://evanstonroundtable.com/2026/02/09/happy-lemon-lizzano-evanston",
+      "title": "Lizzano's to open new location in Evanston soon - Evanston RoundTable",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-13978486601",
+    "name": "Deep Purpl - Acai Bowls",
+    "lat": 41.884629,
+    "lon": -87.626506,
+    "kind": "fast_food",
+    "cuisine": "brazilian",
+    "address": "152 North Wabash Avenue",
+    "website": "http://deeppurplchicago.com",
+    "opening_hours": "Mo-Su 08:00-23:00",
+    "distance_m": 149,
+    "walk_min": 2
+  },
+  "generated_at": "2026-12-12 14:20"
+}

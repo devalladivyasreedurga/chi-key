@@ -1,0 +1,168 @@
+{
+  "hook": "A bright Pilsen cafe for caf\u00e9 de olla, chilaquiles and a laptop day, with wifi and outlets.",
+  "story": [
+    {
+      "text": "The Aguirre family took over the cafe after the original owner, Marlene Torres, fell ill and the place was about to close. Today they own the building it operates in.",
+      "source_ids": [
+        9
+      ]
+    },
+    {
+      "text": "Walls are bright, there is a vibrant mural and local artwork, and the menu includes artisanal fruit teas made from dehydrated fruits and flowers.",
+      "source_ids": [
+        2
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Caf\u00e9 de olla",
+    "why": "It comes in terracotta mugs and is the drink reviewers keep pointing to; chilaquiles are the food order to pair with it.",
+    "source_ids": [
+      1,
+      2,
+      8
+    ]
+  },
+  "local_tip": {
+    "text": "It has wifi, plenty of outlets and a printer, and closes around 5-6pm, so plan your work session for earlier in the day.",
+    "source_ids": [
+      1,
+      8
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "A Mexican-inspired coffee and tea house, not a dish tied specifically to Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "love",
+    "summary": "Both praise the coffee, food and welcoming, relaxed space; one diner found drinks a bit sweet."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp updated December 2026 with recent reviews for this address.",
+    "source_ids": [
+      4
+    ]
+  },
+  "price_hint": {
+    "value": "$",
+    "source_ids": [
+      2
+    ]
+  },
+  "family_owned": {
+    "value": "true",
+    "evidence": "The Aguirre family runs the cafe and owns the building.",
+    "source_ids": [
+      9
+    ]
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "work-friendly",
+      "source_ids": [
+        1,
+        8
+      ]
+    },
+    {
+      "tag": "cozy",
+      "source_ids": [
+        1,
+        6
+      ]
+    },
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        2
+      ]
+    }
+  ],
+  "coverage": "rich",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.theinfatuation.com/chicago/reviews/la-malinche-coffee",
+      "title": "La Malinche Coffee & Tea House - Review - Pilsen - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.timeout.com/chicago/restaurants/la-malinche-coffee-tea-house",
+      "title": "La Malinche Coffee & Tea House | Restaurants in Lower West Side, Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://theinfatuation.com/chicago/reviews/chocolat-uzma",
+      "title": "Chocolat Uzma - Review - Pilsen - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://www.yelp.com/biz/la-malinche-coffee-and-tea-house-chicago",
+      "title": "LA MALINCHE COFFEE & TEA HOUSE - Updated December 2026 - 127 Reviews - 257 Photos - 2110 S Halsted St, Chicago, Illinois - Coffee & Tea - Restaurant Reviews - Phone Number - Menu - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d26879022-Reviews-La_Malinche_Coffee_Tea_House-Chicago_Illinois.html",
+      "title": "La Malinche Coffee & Tea House - Chicago Restaurants",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/la-malinche-coffee-and-tea-house-chicago?start=80",
+      "title": "La Malinche Coffee & Tea House - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.theinfatuation.com/chicago/guides/coffee-shops-chicago",
+      "title": "The Best Coffee Shops & Cafes In Chicago - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://resurrectionproject.org/community-story/celebrating-hispanic-heritage-at-la-malinche-coffee-and-tea-house",
+      "title": "Celebrating Hispanic Heritage in Pilsen at La Malinche Coffee and Tea House\u00a0 - The Resurrection Project",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "chat-lamalinchecoffeeteahouse2110southhalstedstreet",
+    "name": "La Malinche Coffee & Tea House",
+    "kind": "cafe",
+    "cuisine": "",
+    "address": "2110 South Halsted Street",
+    "lat": 41.8537584,
+    "lon": -87.6468464,
+    "walk_min": 0,
+    "website": "",
+    "opening_hours": ""
+  },
+  "generated_at": "2026-12-12 14:14"
+}

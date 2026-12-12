@@ -1,0 +1,147 @@
+{
+  "hook": "The only Korean spot in Chinatown, with big portions and classic dishes.",
+  "story": [
+    {
+      "text": "It is billed as the only Korean restaurant in Chicago's Chinatown, which makes it a rare find in the neighborhood.",
+      "source_ids": [
+        3,
+        11
+      ]
+    },
+    {
+      "text": "The menu covers the Korean basics: bibimbop, jopchae and bulgogi. The Chicago Reader called it starter-kit Korean, the basics done pretty well.",
+      "source_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Bibimbop",
+    "why": "A staple on the menu, and a diner also recommends it alongside the Boodae Chigae soup and Seafood Pancake. The dolsot version is also pictured.",
+    "source_ids": [
+      1,
+      8,
+      9
+    ]
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Korean cooking that isn't tied to Chicago, though finding it in Chinatown is unusual."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "like",
+    "summary": "Diners praise good food and huge portions; the Reader calls it the basics done pretty well."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Diners posted reviews in September 2026, and the restaurant lists hours at this address.",
+    "source_ids": [
+      8,
+      6
+    ]
+  },
+  "price_hint": {
+    "value": "$",
+    "source_ids": [
+      1
+    ]
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.timeout.com/chicago/food-drink/new-restaurants",
+      "title": "New restaurants in Chicago - Time Out",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://chicagoreader.com/tag/korean-food/feed",
+      "title": "Korean food Archives",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://chicagoreader.com/blogs/starter-kit-korean-at-chinatowns-ahjoomahs-apron",
+      "title": "Starter-kit Korean at Chinatown's Ahjoomah's Apron",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/ahjoomahs-apron-chicago",
+      "title": "Ahjoomah's Apron - Restaurant Reviews - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.yelp.com/biz/ahjoomahs-apron-chicago?start=240",
+      "title": "Ahjoomah's Apron - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.tripadvisor.com/LocationPhotoDirectLink-g35805-d4503920-i89398196-Ahjoomah_s_Apron-Chicago_Illinois.html",
+      "title": "Dolsot Bibim Bop - Picture of Ahjoomah's Apron, Chicago - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d4503920-Reviews-Ahjoomah_s_Apron-Chicago_Illinois.html",
+      "title": "AHJOOMAH'S APRON, Chicago - Menu, Prices & Restaurant Reviews",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 11,
+      "url": "https://www.facebook.com/LittleLillySushi/posts/army-we-are-excited-to-host-bts-and-sushi-lovers-for-a-fun-week-of-special-menu-/1713864646797145",
+      "title": "BTS-Themed Menu and Freebies at Little Lilly Sushi",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-12737670243",
+    "name": "Ahjoomah's Apron",
+    "lat": 41.8530324,
+    "lon": -87.6326395,
+    "kind": "restaurant",
+    "cuisine": "korean",
+    "address": "218 West Cermak Road",
+    "website": "https://www.ahjoomahchicago.com/",
+    "opening_hours": "Su-Th 11:00-21:30; Fr-Sa 11:00-22:00",
+    "distance_m": 79,
+    "walk_min": 1
+  },
+  "generated_at": "2026-12-12 14:32"
+}

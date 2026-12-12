@@ -1,0 +1,143 @@
+{
+  "hook": "Chinatown dining room where fresh seafood, not chop suey, is the real draw.",
+  "story": [
+    {
+      "text": "For about two decades this simple dining room has been the safe bet for Americanized favorites like chop suey and egg foo yong, though seafood is the real draw.",
+      "source_ids": [
+        1
+      ]
+    },
+    {
+      "text": "It sits on the Chinatown strip on Wentworth Avenue, one of the spiffier restaurants there. The Moy Family Association, Chinatown's oldest, has its main hall a few floors above.",
+      "source_ids": [
+        2,
+        3
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Whole steamed fish of the day with ginger and onion",
+    "why": "The fish is fresh, and steaming it whole is the way to go. Add the crispy spicy salt-and-pepper prawns with garlicky pea shoots.",
+    "source_ids": [
+      1
+    ]
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Chinatown Chinese cooking, not a Chicago-specific dish or style."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "like",
+    "summary": "Critics praise the seafood and solid classics; diners like the friendly staff, quick service and fair prices, with one complaint about reaching a manager."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Diner reviews and a Yelp listing updated November 2026 show the Wentworth Avenue location operating.",
+    "source_ids": [
+      7
+    ]
+  },
+  "price_hint": {
+    "value": "$",
+    "source_ids": [
+      8,
+      10
+    ]
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        10
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    8,
+    10,
+    12
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.timeout.com/chicago/restaurants/emperors-choice",
+      "title": "Emperor\u2019s Choice | Restaurants in Armour Square, Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.wbez.org/interactive/curiouscity/2025/chicago-family-associations",
+      "title": "What happened to Chinatown's family associations?",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://chicagoreader.com/food/in-the-neighborhood-6",
+      "title": "In The Neighborhood",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.tripadvisor.com/ShowUserReviews-g35805-d431621-r822988396-Emperor_s_Choice-Chicago_Illinois.html",
+      "title": "The Wonderful Chinese restaurant - Review of Emperor's Choice, Chicago, IL - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.yelp.com/biz/emperors-choice-restaurant-chicago?start=270",
+      "title": "EMPEROR\u2019S CHOICE RESTAURANT - Updated November 2026 - 372 Reviews - 346 Photos - 2238 S Wentworth Ave, Chicago, Illinois - Chinese - Restaurant Reviews - Phone Number - Menu - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d431621-Reviews-Emperor_s_Choice-Chicago_Illinois.html",
+      "title": "EMPEROR'S CHOICE, Chicago - Menu, Prices & Restaurant Reviews",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 10,
+      "url": "https://www.yelp.com/biz/emperors-choice-restaurant-chicago?start=180",
+      "title": "Emperor's Choice Restaurant - Chicago - Yelp",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "way-210538066",
+    "name": "Emperor's Choice",
+    "lat": 41.8517414,
+    "lon": -87.6322653,
+    "kind": "restaurant",
+    "cuisine": "chinese",
+    "address": "2238 South Wentworth Avenue",
+    "website": "https://www.emperorschoicerestaurant.com/",
+    "opening_hours": "",
+    "distance_m": 87,
+    "walk_min": 1
+  },
+  "generated_at": "2026-12-12 14:32"
+}

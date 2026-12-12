@@ -12,12 +12,12 @@
   },
   "chicago_only": {
     "value": false,
-    "why": "A neighborhood burger spot; nothing ties it to a Chicago-only style."
+    "why": ""
   },
   "locals_vs_critics": {
-    "locals": "like",
+    "locals": "unknown",
     "critics": "unknown",
-    "summary": "Only a Yelp listing mentions it, with a note that the staff is very friendly; no critic coverage."
+    "summary": ""
   },
   "status": {
     "value": "open",
@@ -26,6 +26,17 @@
       6
     ]
   },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [],
   "coverage": "thin",
   "relevant_source_ids": [
     6
@@ -39,6 +50,7 @@
       "published": ""
     }
   ],
+  "under_the_radar": false,
   "place": {
     "id": "node-13259714001",
     "name": "Craft Burger",
@@ -52,5 +64,5 @@
     "distance_m": 15,
     "walk_min": 1
   },
-  "generated_at": "2026-12-12 13:50"
+  "generated_at": "2026-12-12 14:05"
 }

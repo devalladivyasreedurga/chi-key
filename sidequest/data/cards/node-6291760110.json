@@ -1,0 +1,173 @@
+{
+  "hook": "Farmers' market favorite grilled cheese, now served underground in the Block 37 Pedway.",
+  "story": [
+    {
+      "text": "Gayle Voss built a following selling grilled cheese at Chicago farmers' markets like Logan Square, Green City, SOAR and Daley Plaza before opening a brick-and-mortar shop in the Pedway at Block 37.",
+      "source_ids": [
+        1,
+        11
+      ]
+    },
+    {
+      "text": "The classic uses Prairie Pure Butterk\u00e4se cheese and crispy sourdough from Bennison's Bakery. The rotating menu takes cues from the markets' local bounty.",
+      "source_ids": [
+        1,
+        5
+      ]
+    },
+    {
+      "text": "Diners report it was voted among the top 20 grilled cheese in America by the New York Post.",
+      "source_ids": [
+        7
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "The Southport grilled cheese",
+    "why": "Time Out's pick: Prairie Pure butterk\u00e4se with smoked onion marmalade from Southport Grocery and Cafe. The classic with a side of tomato pesto soup is also praised.",
+    "source_ids": [
+      2,
+      1
+    ]
+  },
+  "local_tip": {
+    "text": "It's tucked on Lower Level B1 inside Block 37, toward the Red Line station, so head underground to find it. It's also near Daley Plaza and Christkindlmarket, handy for skipping long food lines.",
+    "source_ids": [
+      12,
+      14
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Grilled cheese is a classic American sandwich, not a Chicago-specific style."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "love",
+    "summary": "Both praise the melty, well-made sandwiches and the tomato soup."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Posted about its Block 37 location on Instagram on December 1, 2026.",
+    "source_ids": [
+      14
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        10
+      ]
+    },
+    {
+      "tag": "cozy",
+      "source_ids": [
+        10
+      ]
+    }
+  ],
+  "coverage": "rich",
+  "relevant_source_ids": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.timeout.com/chicago/restaurants/gayle-vs-best-ever-grilled-cheese",
+      "title": "Gayle V\u2019s Best Ever Grilled Cheese | Restaurants in Loop, Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.timeout.com/chicago/restaurants/best-restaurants-in-the-loop",
+      "title": "27 Best Chicago Loop Restaurants Right Now",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.timeout.com/chicago/restaurants/the-best-grilled-cheese-sandwiches-in-chicago",
+      "title": "Best grilled cheese sandwiches at Chicago restaurants",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/gayle-vs-best-ever-grilled-cheese-chicago",
+      "title": "Gayle V's Best Ever Grilled Cheese - Sandwiches - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d10121586-Reviews-Gayle_V_s_Best_Ever_Grilled_Cheese-Chicago_Illinois.html",
+      "title": "GAYLE V'S BEST EVER GRILLED CHEESE, Chicago - Theater District - Photos & Restaurant Reviews - Order Online Food Delivery - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 10,
+      "url": "https://www.oreateai.com/blog/gayle-vs-best-ever-grilled-cheese-menu/794af0dfa59c3f2a70182ba4284f2af9",
+      "title": "Gayle V's Best Ever Grilled Cheese Menu - Oreate AI Blog",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 11,
+      "url": "https://www.chicagoparent.com/guides/grilled-cheese-spots-chicagoland",
+      "title": "Celebrate National Grilled Cheese Day at one of these Chicagoland spots",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 12,
+      "url": "https://menuweb.menu/search/restaurants/city/us_chicago&41.85003:-87.65005/terms/grilled-cheese",
+      "title": "Restaurants of category: Grilled Cheese, in Chicago | Menu",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 14,
+      "url": "https://www.instagram.com/p/Dga09zmGKZl",
+      "title": "Gayle V\u2019s Best Ever Grilled Cheese on Instagram: \"Skip the Lines, Enjoy the Cheese! \ud83c\udf84\ud83e\uddc0 Heading downtown to experience the magic of Christkindlmarket C\u2026\"",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-6291760110",
+    "name": "Gayle V\u2019s Best Ever Grilled Cheese",
+    "lat": 41.8839588,
+    "lon": -87.6284134,
+    "kind": "bakery",
+    "cuisine": "",
+    "address": "108 North State Street",
+    "website": "https://www.gaylevsbestevergrilledcheese.com/",
+    "opening_hours": "",
+    "distance_m": 58,
+    "walk_min": 1
+  },
+  "generated_at": "2026-12-12 14:20"
+}

@@ -1,0 +1,192 @@
+{
+  "hook": "All-vegan Mexican tacos in Pilsen, from Chicago's first vegan taqueria.",
+  "story": [
+    {
+      "text": "Chicago's first vegan taqueria, started by husband-and-wife team Juan Lisandro Ramirez and Paloma Pi\u00f1a-Ramirez, who began with food-festival pop-ups in 2018.",
+      "source_ids": [
+        4,
+        11
+      ]
+    },
+    {
+      "text": "The Pilsen spot on 18th Street is one of the family's locations, alongside Andersonville and a River North original that has announced it is closing.",
+      "source_ids": [
+        3,
+        4,
+        10
+      ]
+    },
+    {
+      "text": "The couple grew up in Back of the Yards and Little Village, and named the restaurant after their daughter.",
+      "source_ids": [
+        4
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Beyond Meat asada tacos",
+    "why": "A favorite at the River North original, along with the potato-stuffed enchiladas with spicy red salsa and vegan sour cream.",
+    "source_ids": [
+      1,
+      2
+    ]
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Vegan Mexican food is not a style unique to Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "like",
+    "summary": "Diners rave about the food and service; critics praise the tacos and enchiladas at the River North original."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp lists daily hours at 1165 W 18th St, and a November 2025 article names this address.",
+    "source_ids": [
+      8,
+      3
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "true",
+    "evidence": "Described as family-owned and operated by the husband-and-wife owners.",
+    "source_ids": [
+      11,
+      4
+    ]
+  },
+  "dietary": [
+    {
+      "label": "vegan",
+      "source_ids": [
+        1,
+        2,
+        5
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "tag": "lively",
+      "source_ids": [
+        6
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.theinfatuation.com/chicago/guides/vegan-food-restaurants-chicago",
+      "title": "The 24 Best Places To Eat Vegan Food In Chicago - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.theinfatuation.com/chicago/reviews/penelopes-vegan-taqueria",
+      "title": "Penelope's Vegan Taqueria - Review - River North - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://blockclubchicago.org/2025/11/03/these-chicago-restaurants-are-offering-free-discounted-meals-during-snap-pause",
+      "title": "Chicago Restaurants Offering Free, Discounted Meals During SNAP Freeze",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://blockclubchicago.org/2023/03/22/penelopes-vegan-taqueria-opens-second-location-in-andersonville",
+      "title": "Penelope\u2019s Vegan Taqueria Opens Second Location In Andersonville",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.theinfatuation.com/chicago/reviews/penelopes-vegan-taqueria-pilsen",
+      "title": "Penelope's Vegan Taqueria - Review - Pilsen - Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d23890255-Reviews-Penelope_s_Vegan_Taqueria-Chicago_Illinois.html",
+      "title": "PENELOPE'S VEGAN TAQUERIA, Chicago - 230 W Chicago Ave, Near North Side - Restaurant Reviews - Order Online Food Delivery - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.yelp.com/collection/RtlD8JaPCAPH29u0fbBUtQ",
+      "title": "Chicago's Best Vegan Spot - Chicago, IL - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.yelp.com/biz/penelope-s-vegan-taqueria-chicago",
+      "title": "Penelope's Vegan Taqueria Photos - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://m.yelp.com/biz/penelopes-vegan-taqueria-chicago",
+      "title": "Penelope's Vegan Taqueria",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 10,
+      "url": "https://www.instagram.com/reel/Dc1gO2CIbKd",
+      "title": "Penelope\u2019s Vegan Taqueria on Instagram: \"\ud83d\udea8Our 230 W. Chicago Ave. location is closing in just a couple of weeks! That being said, this locati\u2026\"",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 11,
+      "url": "https://vegnews.com/restaurants/chicago-first-vegan-taqueria",
+      "title": "Chicago\u2019s First Vegan Taqueria Is Mexican Mom-Approved | VegNews",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "chat-penelopesvegantaqueria1165west18thstreet",
+    "name": "Penelope's Vegan Taqueria",
+    "kind": "restaurant",
+    "cuisine": "",
+    "address": "1165 West 18th Street",
+    "lat": 41.8578629,
+    "lon": -87.6557248,
+    "walk_min": 4,
+    "website": "",
+    "opening_hours": ""
+  },
+  "generated_at": "2026-12-12 14:07"
+}

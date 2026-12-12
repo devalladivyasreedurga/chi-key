@@ -1,0 +1,191 @@
+{
+  "hook": "Classic Italian steps from the Goodman, with theater-wall caricatures and a kitchen that gets you to curtain on time.",
+  "story": [
+    {
+      "text": "Opened in February 2001 next to the newly built Goodman Theatre space, originally as a Lettuce Entertain You steak and seafood restaurant named for Arthur Petterino, longtime maitre d' at The Pump Room.",
+      "source_ids": [
+        11
+      ]
+    },
+    {
+      "text": "The Good Plate Hospitality Group took over in 2021 and kept the kitschy look, with playbills, autographed photos and caricatures on the walls.",
+      "source_ids": [
+        11,
+        3
+      ]
+    },
+    {
+      "text": "The anniversary brought a 2001 throwback menu at $25 per person, with live jazz and a game to name the faces in the caricatures.",
+      "source_ids": [
+        11
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Chicken parm with housemade spaghetti",
+    "why": "Cheesy and satisfying, a red-sauce classic. The meatballs topped with parmesan slivers are also tender.",
+    "source_ids": [
+      3
+    ]
+  },
+  "local_tip": {
+    "text": "Show your theater ticket at the bar for a discount. Happy hour runs Monday to Friday, 2-5pm and again from 8pm to close, in the bar and on the patio.",
+    "source_ids": [
+      1,
+      3,
+      13
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Red-sauce Italian and theater-district dining, not a dish or style unique to Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "like",
+    "summary": "Both say it is convenient and satisfying for pre-theater, though one diner found the food just good, not great."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Happy hour posted June 2026 and a 25th anniversary celebration in May 2026 at this address.",
+    "source_ids": [
+      13,
+      11
+    ]
+  },
+  "price_hint": {
+    "value": "$$",
+    "source_ids": [
+      5
+    ]
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "lively",
+      "source_ids": [
+        1,
+        11
+      ]
+    },
+    {
+      "tag": "date night",
+      "source_ids": [
+        5
+      ]
+    }
+  ],
+  "coverage": "rich",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    13
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.theinfatuation.com/chicago/reviews/petterinos",
+      "title": "Petterino's - Review - Loop - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.theinfatuation.com/chicago/perfect-for/pretheater",
+      "title": "Pre-Theater - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://www.theinfatuation.com/chicago/guides/theater-district-chicago-restaurants",
+      "title": "The 17 Best Restaurants In Chicago's Theater District - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://blockclubchicago.org/2025/11/25/34-heated-patios-and-rooftops-in-chicago-where-you-can-eat-drink-and-be-merry-this-winter",
+      "title": "34 Heated Patios and Rooftops In Chicago Where You Can Eat, Drink And Be Merry This Winter",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.tripadvisor.com/ShowUserReviews-g35805-d427818-r240713596-Petterino_s-Chicago_Illinois.html",
+      "title": "The Sardi's of Chicago - Review of Petterino's, Chicago, IL - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.tripadvisor.com/LocationPhotoDirectLink-g35805-d427818-i199608391-Petterino_s-Chicago_Illinois.html",
+      "title": "Interior - Picture of Petterino's, Chicago - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.tripadvisor.com/ShowTopic-g35805-i32-k2190025-Petterinos_or_Italian_Village-Chicago_Illinois.html",
+      "title": "Petterinos or Italian Village - Chicago Forum - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://m.yelp.com/biz/petterinos-chicago",
+      "title": "Petterinos - Chicago, IL",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://www.yelp.com/biz/goodman-theatre-chicago",
+      "title": "GOODMAN THEATRE - Updated December 2026 - 237 Reviews - 311 Photos - 170 N Dearborn St, Chicago, Illinois - Performing Arts - Phone Number - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 11,
+      "url": "https://www.axios.com/local/chicago/2026/05/14/chicago-petterinos-25th-anniversary-throwback-menu-theater-district",
+      "title": "Petterino's celebrates 25 years in Chicago with 2001 prices - Axios Chicago",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 13,
+      "url": "https://www.instagram.com/reel/DZIebNxvcaX",
+      "title": "Petterino's Restaurant on Instagram: \"Happy hour tastes better outside \u2600\ufe0f\ud83c\udf77 Grab a cocktail, order a few bites, and stay awhile. Happy Hour\u2026\"",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-2578978130",
+    "name": "Petterino's",
+    "lat": 41.8846009,
+    "lon": -87.6296591,
+    "kind": "restaurant",
+    "cuisine": "italian",
+    "address": "150 North Dearborn Street",
+    "website": "https://www.petterinos.com/",
+    "opening_hours": "",
+    "distance_m": 184,
+    "walk_min": 2
+  },
+  "generated_at": "2026-12-12 14:20"
+}

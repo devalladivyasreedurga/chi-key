@@ -148,7 +148,7 @@ def gather_sources(place: dict) -> list[dict]:
 
 # ---------- 2. Build the card (Claude) ----------
 
-SYSTEM = """You are Side Quest: a friendly Chicago local helping visitors and newcomers.
+SYSTEM = """You are ChiKey: a friendly Chicago local helping visitors and newcomers.
 Write a lore card for ONE place, using ONLY the numbered sources you are given.
 
 Rules:
@@ -171,6 +171,12 @@ Rules:
   shows the location at THIS address operating. Otherwise "unknown".
 - chicago_only = true only for dishes/styles strongly tied to Chicago (Italian beef, Chicago-style
   hot dog, tavern-style or deep-dish pizza, jibarito, Maxwell Street Polish, Rainbow Cone, etc.).
+- price_hint, family_owned, dietary and experience: only what a source actually says, with source ids.
+  Leave price_hint "" if no prices are mentioned. family_owned is "true" only if a source says it is
+  family-run, owner-operated or multi-generation; "false" only if a source shows it is not; else
+  "unknown". A dietary tag needs a source naming it ("vegetarian options", "vegan", "halal",
+  "gluten-free"); one meatless dish is not enough unless the source calls it vegetarian or vegan.
+  Experience tags must match how sources describe the place.
 - Voice: warm, specific, short. Plain words. No hype."""
 
 CARD_TOOL = {
@@ -232,11 +238,39 @@ CARD_TOOL = {
                 },
                 "required": ["value", "evidence", "source_ids"],
             },
+            "price_hint": {
+                "type": "object",
+                "properties": {"value": {"type": "string", "enum": ["", "$", "$$", "$$$"]},
+                               "source_ids": {"type": "array", "items": {"type": "integer"}}},
+                "required": ["value", "source_ids"],
+            },
+            "family_owned": {
+                "type": "object",
+                "properties": {"value": {"type": "string", "enum": ["true", "false", "unknown"]},
+                               "evidence": {"type": "string", "description": "One short sentence, or empty."},
+                               "source_ids": {"type": "array", "items": {"type": "integer"}}},
+                "required": ["value", "evidence", "source_ids"],
+            },
+            "dietary": {
+                "type": "array",
+                "items": {"type": "object",
+                          "properties": {"label": {"type": "string", "enum": ["vegetarian options", "vegan", "halal", "gluten-free"]},
+                                         "source_ids": {"type": "array", "items": {"type": "integer"}}},
+                          "required": ["label", "source_ids"]},
+            },
+            "experience": {
+                "type": "array",
+                "items": {"type": "object",
+                          "properties": {"tag": {"type": "string", "enum": ["cozy", "date night", "quick bite", "work-friendly", "lively"]},
+                                         "source_ids": {"type": "array", "items": {"type": "integer"}}},
+                          "required": ["tag", "source_ids"]},
+            },
             "coverage": {"type": "string", "enum": ["rich", "some", "thin", "none"]},
             "relevant_source_ids": {"type": "array", "items": {"type": "integer"}},
         },
         "required": ["hook", "story", "must_order", "local_tip", "chicago_only",
-                     "locals_vs_critics", "status", "coverage", "relevant_source_ids"],
+                     "locals_vs_critics", "status", "price_hint", "family_owned", "dietary", "experience",
+                     "coverage", "relevant_source_ids"],
     },
 }
 
@@ -274,8 +308,16 @@ def ground(card: dict, sources: list[dict]) -> dict:
     if not ids or unproven_closure:
         card["status"].update(value="unknown", evidence="Not confirmed either way. Check before you go.", source_ids=[])
 
+    if not valid(card["price_hint"]):
+        card["price_hint"]["value"] = ""
+    if not valid(card["family_owned"]):
+        card["family_owned"].update(value="unknown", evidence="")
+    card["dietary"] = [d for d in card.get("dietary", []) if valid(d)]
+    card["experience"] = [e for e in card.get("experience", []) if valid(e)]
+
     used = {i for i in card.get("relevant_source_ids", []) if i in by_id and by_id[i]["kind"] != "web"}
-    for section in [card["must_order"], card["local_tip"], card["status"], *card["story"]]:
+    for section in [card["must_order"], card["local_tip"], card["status"], card["price_hint"],
+                    card["family_owned"], *card["story"], *card["dietary"], *card["experience"]]:
         used.update(section["source_ids"])
     meter = card["locals_vs_critics"]
     for side, kind in (("locals", "local"), ("critics", "critic")):
@@ -286,6 +328,10 @@ def ground(card: dict, sources: list[dict]) -> dict:
         card["chicago_only"] = {"value": False, "why": ""}
         meter["summary"] = "Nothing written about this place turned up."
     card["sources"] = [{k: by_id[i][k] for k in ["id", "url", "title", "kind", "published"]} for i in sorted(used)]
+    # Computed here, not by the model: liked by diners, at most one press page about it.
+    press = sum(1 for x in card["sources"] if x["kind"] == "critic")
+    card["under_the_radar"] = (press <= 1 and meter["locals"] in ("love", "like")
+                               and card["status"]["value"] != "closed")
     return card
 
 
@@ -306,62 +352,3 @@ def get_card(place: dict, refresh: bool = False) -> dict:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(card, indent=2))
     return card
-
-
-# ---------- 4. Quest mode ----------
-
-QUEST_TOOL = {
-    "name": "quest",
-    "description": "Return the chosen stops in walking order.",
-    "input_schema": {
-        "type": "object",
-        "properties": {
-            "title": {"type": "string", "description": "Fun short quest name."},
-            "stops": {
-                "type": "array",
-                "items": {
-                    "type": "object",
-                    "properties": {
-                        "place_id": {"type": "string"},
-                        "order": {"type": "string", "description": "What to get here."},
-                        "why": {"type": "string", "description": "One line."},
-                    },
-                    "required": ["place_id", "order", "why"],
-                },
-            },
-            "note": {"type": "string", "description": "One short sentence (max 30 words) the visitor needs, e.g. what to confirm when ordering."},
-        },
-        "required": ["title", "stops", "note"],
-    },
-}
-
-
-def plan_quest(cards: list[dict], minutes: int, prefs: str) -> dict:
-    options = [
-        {
-            "place_id": c["place"]["id"],
-            "name": c["place"]["name"],
-            "walk_min_from_start": c["place"]["walk_min"],
-            "hook": c.get("hook"),
-            "must_order": c.get("must_order", {}).get("dish"),
-            "about": [c.get("must_order", {}).get("why")] + [f["text"] for f in c.get("story", [])],
-            "chicago_only": c.get("chicago_only", {}).get("value"),
-            "status": c.get("status", {}).get("value"),
-            "kind": c["place"].get("kind"),
-            "cuisine": c["place"].get("cuisine"),
-        }
-        for c in cards
-        if c.get("status", {}).get("value") != "closed"
-    ]
-    quest = ask_json(
-        "You plan short food side quests in Chicago for visitors. Pick 2-3 stops from the options "
-        "that fit the time budget (walking + ~15 min per stop) and the visitor's preferences, in "
-        "walking order. Prefer Chicago-only dishes and well-covered spots. Only use the given "
-        "place_ids and dishes. If a stop has no known dish, say to ask at the counter. If the options "
-        "don't confirm a dietary preference for a stop, say so in the note instead of assuming.",
-        f"Time: {minutes} minutes. Preferences: {prefs or 'none'}.\nOptions:\n{json.dumps(options, indent=2)}",
-        QUEST_TOOL["input_schema"],
-    )
-    ids = {o["place_id"] for o in options}
-    quest["stops"] = [s for s in quest["stops"] if s["place_id"] in ids][:3]
-    return quest

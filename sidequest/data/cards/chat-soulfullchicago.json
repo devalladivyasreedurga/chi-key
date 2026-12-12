@@ -1,0 +1,119 @@
+{
+  "hook": "A Pilsen coffee shop, bookstore and yoga space in one, with a secret drink menu.",
+  "story": [
+    {
+      "text": "Soul Full Cafe in Pilsen combines a coffee shop, a bookstore and an event space, with yoga on offer.",
+      "source_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "The drink menu is short: traditional coffee drinks, tea and a couple of fruit smoothies. Ask about the secret menu and they'll make you something creative.",
+      "source_ids": [
+        1
+      ]
+    },
+    {
+      "text": "The cafe is now membership-only.",
+      "source_ids": [
+        2
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "",
+    "why": "",
+    "source_ids": []
+  },
+  "local_tip": {
+    "text": "It's membership-only now, so check on access before you go. Ask about the secret drink menu.",
+    "source_ids": [
+      1,
+      2
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "A neighborhood cafe, bookstore and event space; not a style tied to Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "like",
+    "summary": "Critics flag it as a spot worth knowing; one diner calls it a cozy spot with good pastries."
+  },
+  "status": {
+    "value": "unknown",
+    "evidence": "Latest word says membership-only, with no clear confirmation it is open to visitors now.",
+    "source_ids": [
+      2
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "cozy",
+      "source_ids": [
+        5
+      ]
+    },
+    {
+      "tag": "work-friendly",
+      "source_ids": [
+        2
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    2,
+    5
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.theinfatuation.com/chicago/reviews/soul-full",
+      "title": "Soul Full - Review -  Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.theinfatuation.com/chicago/guides/black-owned-coffee-shops-in-chicago",
+      "title": "19 Black-Owned Coffee Shops In Chicago - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://m.yelp.com/biz/soul-full-chicago-chicago",
+      "title": "SOUL FULL CHICAGO - Updated December 2026 - 11 Reviews - Yelp",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "chat-soulfullchicago",
+    "name": "Soul Full Chicago",
+    "kind": "cafe",
+    "cuisine": "",
+    "address": "",
+    "lat": null,
+    "lon": null,
+    "walk_min": 0,
+    "website": "",
+    "opening_hours": ""
+  },
+  "generated_at": "2026-12-12 14:06"
+}

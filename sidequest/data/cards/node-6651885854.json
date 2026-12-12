@@ -1,0 +1,117 @@
+{
+  "hook": "Rick Bayless's quick-service Mexican counter, once a Loop lunch stop with tortas and huaraches.",
+  "story": [
+    {
+      "text": "It was a food-court counter inside the Marshall Field's-turned-Macy's on State Street, bringing chef Rick Bayless into a fast, casual setting.",
+      "source_ids": [
+        1
+      ]
+    },
+    {
+      "text": "The menu ran to tortas, huaraches, quesadillas, tamales, salad and soup. Time Out's favorite was the torta Cubana, with smoked pork loin and applewood bacon.",
+      "source_ids": [
+        1
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Torta Cubana",
+    "why": "Smoked pork loin and applewood bacon made it the critic favorite, at about $7 for lunch.",
+    "source_ids": [
+      1
+    ]
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Mexican street-food fare from a Chicago chef, but not a Chicago-specific style."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "like",
+    "summary": "Diners call the food bold and tasty, with a few cold-tortilla complaints; Time Out praised the tortas and the value."
+  },
+  "status": {
+    "value": "unknown",
+    "evidence": "Listings are marked closed, but that may reflect viewing hours; no clear word on a permanent shutdown at this address.",
+    "source_ids": [
+      1,
+      8
+    ]
+  },
+  "price_hint": {
+    "value": "$",
+    "source_ids": [
+      1
+    ]
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        1
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    6,
+    7,
+    8
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.timeout.com/chicago/restaurants/frontera-fresco",
+      "title": "Frontera Fresco | Restaurants in Loop, Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/frontera-fresco-chicago?start=100",
+      "title": "Frontera Fresco - Chicago, Illinois - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.yelp.com/biz/frontera-fresco-chicago?start=40",
+      "title": "Frontera Fresco - Chicago, Illinois - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://m.yelp.com/biz/frontera-fresco-chicago",
+      "title": "Frontera Fresco",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "under_the_radar": true,
+  "place": {
+    "id": "node-6651885854",
+    "name": "Frontera Fresco",
+    "lat": 41.8839064,
+    "lon": -87.6274973,
+    "kind": "restaurant",
+    "cuisine": "mexican",
+    "address": "111 North State Street",
+    "website": "https://www.rickbayless.com/restaurants/frontera-fresco/",
+    "opening_hours": "",
+    "distance_m": 34,
+    "walk_min": 1
+  },
+  "generated_at": "2026-12-12 14:20"
+}

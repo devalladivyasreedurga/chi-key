@@ -1,43 +1,59 @@
-# Chicago Side Quest ✶
+# ChiKey ✶ Your key to Chicago's hidden family-run spots
 
-The local friend you don't have yet. Find independent spots near you, the story behind each one,
-and exactly what to order, with every claim linked to a source.
+**Healthier People. Thriving Family Businesses. Stronger Communities.**
+
+**Problem.** Chicago's well-regarded but lesser-known independent, family-owned restaurants and cafés
+struggle to get new customers, and Chicagoans miss great food and community experiences nearby.
+
+**Solution.** Tell ChiKey what you're in the mood for. It finds independent spots and events that fit
+your diet, budget and the experience you want, shows where it read about each one, takes you there on the
+map, and tells you the story behind the food places and what to order.
 
 ## Run it (from the repo root)
 
 ```bash
-uv add fastapi uvicorn httpx          # once
+uv sync                                                   # once
+uv run sidequest/precompute.py pilsen                     # optional: pre-build lore cards
 uv run uvicorn app:app --app-dir sidequest --reload
 # open http://localhost:8000
 ```
 
 Needs `ANTHROPIC_API_KEY` and `TAVILY_API_KEY` in `.env`, same as the starter.
 
-**Before the demo**, pre-build the cards so it loads instantly:
+## What you can do
 
-```bash
-uv run sidequest/precompute.py pilsen          # or a preset: loop, west-loop, chinatown, logan-square, andersonville
-uv run sidequest/precompute.py 41.88 -87.64    # or any lat/lon (use the venue's)
-```
-
-In the app: pick a neighborhood, click **Use my location**, or right-click the map to start anywhere.
+- **Home**: ask in the search bar, or tap a category (Eat & Drink, Shop Local, Arts & Culture, Outdoors &
+  Parks, Hidden Gems, Events Today). Answers arrive as a chat with cited picks and follow-ups.
+- **Discover Near Me**: the map, with independent cafés, restaurants and bakeries about 10 minutes away,
+  plus a dish passport. Uses your location, or Pilsen if you don't share it.
+- **Surprise Me**: three lesser-known finds of different kinds.
+- **My Adventure**: a timed itinerary of 3 to 5 stops, drawn as a route on the map.
+- **Location**: yours by default when you allow it, or pick a neighborhood.
+- **Story card** (tap a row to read it): click a pick or pin for the story, must order, price, dietary, vibe, family-owned,
+  diners vs. critics and a "still open?" check. **Take me there** opens directions.
+- **Your profile** (☰ menu): dietary needs, budget and experience, saved in your browser. Matching spots
+  rank higher and show a "Matches you" badge.
 
 ## How it works
 
 | Step | File | What happens |
 |---|---|---|
-| Nearby | `places.py` | OpenStreetMap (Overpass, free) finds cafés, restaurants, bakeries in ~10 min walk. Chains (OSM `brand` tag) are dropped. |
-| Gather | `lore.py` | 3 parallel Tavily searches per spot: **press** (Eater, Reader, Block Club, Tribune, Infatuation…), **diners** (Yelp, Tripadvisor; Tavily returns no Reddit pages), **status** (closed/moving, past year). |
-| Card | `lore.py` | Claude builds a structured card from those sources only: hook, lore, must-order, tip, Chicago-only flag, diners-vs-critics, still-open. Every fact cites a source id; same-name places elsewhere are thrown out (Entity pattern). Cached in `sidequest/data/cards/`. |
-| Quest | `lore.py` | "45 min, vegetarian" → Claude picks 2-3 open stops and orders them; route drawn on the map. |
-| Follow | `monitor.py` | Monitor pattern: saves a baseline of URLs for the spot's searches; 🔔 re-runs them (past week) and alerts only on new pages, summarized by Claude (closing = urgent). |
+| Chat | `chat.py` | Claude turns the conversation into a search, 3 parallel Tavily searches run, Claude picks places or events (up to 3, or 5 for an adventure) named in those results, and OpenStreetMap (Nominatim) puts them on the map. |
+| Nearby | `places.py` | OpenStreetMap (Overpass) finds food and coffee spots. Chains are dropped. Results are cached. |
+| Lore | `lore.py` | 3 Tavily searches per spot (**press**, **diners** on Yelp and Tripadvisor, **status**), then Claude writes a structured card from those sources only. Cached in `sidequest/data/cards/`. |
 
-## Tavily skills used
-Search (all lore), Entity (resolve the exact place, reject same-name businesses), Monitor (follow a spot),
-Research-style synthesis with citations (the card). Add List for "must-try dishes in Pilsen" if time allows.
+## Grounding rules (enforced in code)
+
+- A story fact, dish, tip, price, dietary tag, vibe tag or family-owned claim without a real source id is removed.
+- A chat pick is dropped unless a cited source names it.
+- A place is only marked closed if a cited source says so in words.
+- **Under the radar** = liked by diners with at most one press page.
+
+The checks confirm that each claim points to a real source, not that the source says exactly that, so
+click through before relying on one.
 
 ## If something breaks
-- **Overpass is slow/down**: the public mirrors fail at random, so it tries four of them twice. Spot lists are cached in
-  `sidequest/data/nearby/` (delete a file to re-query).
+
 - **A card looks wrong**: click ↻ Refresh lore, or delete its JSON in `sidequest/data/cards/`.
-- **Model ID error**: change `MODEL` in `lore.py` (`claude-sonnet-5-5` or `claude-opus-5-5`).
+- **Overpass is slow or down**: it retries four public mirrors. Delete files in `sidequest/data/nearby/` to re-query.
+- **A pick has no map pin**: OpenStreetMap doesn't know that branch. **Take me there** still searches by name.

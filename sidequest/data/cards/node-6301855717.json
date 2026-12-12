@@ -1,0 +1,138 @@
+{
+  "hook": "A casual Chinatown cafe for fresh buns and comforting, no-fuss dishes on Cermak.",
+  "story": [
+    {
+      "text": "Sunlight Cafe is a family-owned Taishanese cafe at 227 W Cermak Rd in Chicago's Chinatown.",
+      "source_ids": [
+        6,
+        7,
+        11
+      ]
+    },
+    {
+      "text": "It shares the address with Eldo Bakery's listing, and diners mention fresh bread and buns on sale.",
+      "source_ids": [
+        6,
+        7
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Fresh bread and buns",
+    "why": "Diners say the bread and buns are fresh and delicious.",
+    "source_ids": [
+      7
+    ]
+  },
+  "local_tip": {
+    "text": "Open early, from 7:30 am, and closes around 7 pm on weekdays.",
+    "source_ids": [
+      7
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Taishanese-style Chinatown cafe fare, not a dish tied specifically to Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "unknown",
+    "summary": "Diners rate it well (4.3 on Yelp, 3.5 on Tripadvisor); no critic coverage found."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Chinatown Chamber of Commerce member page dated October 2026 lists the Cermak address; Yelp shows posted hours.",
+    "source_ids": [
+      11,
+      7
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "true",
+    "evidence": "A Yelp reviewer calls it a family owned Taishanese cafe.",
+    "source_ids": [
+      6
+    ]
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        10
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "sources": [
+    {
+      "id": 6,
+      "url": "https://m.yelp.com/biz/eldo-bakery-chicago",
+      "title": "ELDO BAKERY - 227 W Cermak Rd, Chicago, Illinois - Phone Number",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://m.yelp.com/biz/sunlight-cafe-chicago",
+      "title": "Sunlight Cafe - Chicago, Illinois",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d4686748-Reviews-Sunlight_Cafe-Chicago_Illinois.html",
+      "title": "SUNLIGHT CAFE, Chicago - Chinatown - Restaurant Reviews, ...",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://www.yelp.com/questions/eZozEv_8vk_8411uE5OwQg/vS2DCVNNDVoRTmRWP_pWSg",
+      "title": "Do they take credit cards? \u2014 Sunlight Cafe",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 10,
+      "url": "https://www.tiktok.com/@quitetheslacker/video/7715852900299328782",
+      "title": "Sunlight Cafe Chicago Chinatown review \u2014 Trying every ... - TikTok",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 11,
+      "url": "https://chicagochinatown.org/member/sunlight-cafe",
+      "title": "Sunlight Cafe - Chicago Chinatown Chamber of Commerce",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": true,
+  "place": {
+    "id": "node-6301855717",
+    "name": "Sunlight Cafe",
+    "lat": 41.8526396,
+    "lon": -87.6331964,
+    "kind": "bakery",
+    "cuisine": "",
+    "address": "227 West Cermak Road",
+    "website": "",
+    "opening_hours": "",
+    "distance_m": 100,
+    "walk_min": 1
+  },
+  "generated_at": "2026-12-12 14:32"
+}

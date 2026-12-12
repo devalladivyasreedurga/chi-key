@@ -1,0 +1,144 @@
+{
+  "hook": "Mediterranean hidden behind a jewelry store: cheap, fast falafel and shawarma in the Loop.",
+  "story": [
+    {
+      "text": "You walk through a jewelry store on Wabash, past cases of watches and necklaces, to reach the ordering counter at the back.",
+      "source_ids": [
+        1,
+        2,
+        6
+      ]
+    },
+    {
+      "text": "It sits on Jeweler's Row, a historic stretch of Wabash in the Loop. The dining area has two floors, and the upstairs is easy to miss.",
+      "source_ids": [
+        1,
+        2,
+        6
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Chicken shawarma",
+    "why": "Diners keep coming back for it, and the hummus and falafel are also praised. Portions are generous for the price.",
+    "source_ids": [
+      4,
+      6,
+      2
+    ]
+  },
+  "local_tip": {
+    "text": "Look for the small sign out front on Wabash, then head to the very back of the jewelry store. Ask the cashier for hot sauce, and try upstairs if downstairs is full. They close by 5:30 on weekdays, so come for lunch or an early dinner.",
+    "source_ids": [
+      2,
+      6
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Mediterranean fare like falafel and shawarma is found in many cities. The jewelry-store setting is what makes it a Chicago original."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "like",
+    "summary": "Both praise cheap, quick, good Mediterranean food and the odd hidden location; diners rave a bit more."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp listing updated December 2026 shows the Wabash location with current reviews and hours.",
+    "source_ids": [
+      4,
+      5
+    ]
+  },
+  "price_hint": {
+    "value": "$",
+    "source_ids": [
+      2,
+      4
+    ]
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        2,
+        7
+      ]
+    }
+  ],
+  "coverage": "rich",
+  "relevant_source_ids": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.theinfatuation.com/chicago/guides/secret-hidden-restaurants-chicago",
+      "title": "A Guide To Chicago\u2019s Secret Restaurants - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.theinfatuation.com/chicago/reviews/oasis-cafe",
+      "title": "Oasis Cafe - Review - Loop - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://www.yelp.com/biz/oasis-cafe-chicago",
+      "title": "OASIS CAFE - Updated December 2026 - 510 Reviews - 234 Photos - Pricing Details ($$) - 21 N Wabash Ave, Chicago, Illinois - Mediterranean - Restaurant Reviews - Phone Number - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.yelp.com/biz/oasis-cafe-chicago?start=40",
+      "title": "OASIS CAFE - Updated November 2026 - 511 Reviews - 234 Photos - 21 N Wabash Ave, Chicago, Illinois - Mediterranean - Restaurant Reviews - Phone Number - Menu - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.tripadvisor.com/ShowUserReviews-g35805-d2409725-r185307016-Oasis_Cafe-Chicago_Illinois.html",
+      "title": "Excellent Mediterranean food hidden in a jewelry store! - Review of Oasis Cafe, Chicago, IL - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.yelp.com/biz/oasis-cafe-chicago?start=80",
+      "title": "Oasis Cafe - Chicago",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-2819241298",
+    "name": "Oasis Cafe",
+    "lat": 41.8826872,
+    "lon": -87.6259327,
+    "kind": "restaurant",
+    "cuisine": "mediterranean",
+    "address": "21 North Wabash Avenue",
+    "website": "https://www.oasiscafeonwabash.com/",
+    "opening_hours": "Mo-Fr 10:00-17:30; Sa 11:00-16:00",
+    "distance_m": 191,
+    "walk_min": 2
+  },
+  "generated_at": "2026-12-12 14:20"
+}

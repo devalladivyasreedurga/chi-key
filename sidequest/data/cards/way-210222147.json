@@ -1,21 +1,22 @@
 {
-  "hook": "Charcoal-grilled chicken in Pilsen with warm tortillas, pickled onions and salsa. Bring cash.",
+  "hook": "Charcoal-grilled chicken with soft tortillas, pickled onions and salsa, at a small cash-only Pilsen counter.",
   "story": [
     {
-      "text": "A small, cash-only Pilsen spot with about eight tables and a short menu built around chicken.",
+      "text": "A small Pilsen spot with about eight tables and a short menu built around chicken: half or whole, or in a bowl, burrito or quesadilla. Steak is an option too.",
       "source_ids": [
         1,
         4
       ]
     },
     {
-      "text": "The Pilsen original has a Ravenswood sibling on Lawrence Ave, which opened in 2025.",
+      "text": "It opened a second location in Ravenswood in 2025, serving the same signature chicken plus burritos, nachos and bowls.",
       "source_ids": [
-        2
+        2,
+        13
       ]
     },
     {
-      "text": "Yelp lists it at 19 years in business.",
+      "text": "Diners on Yelp describe about 19 years in business at the Pilsen address.",
       "source_ids": [
         8,
         9
@@ -24,14 +25,14 @@
   ],
   "must_order": {
     "dish": "Half or whole charcoal-grilled chicken",
-    "why": "Juicy, well-flavored charcoaled meat that comes with soft tortillas, pickled onions and salsa.",
+    "why": "Juicy, flavorful charcoaled meat that comes with a pile of soft tortillas, pickled onions and salsa.",
     "source_ids": [
       1,
       4
     ]
   },
   "local_tip": {
-    "text": "Bring cash. Reviewers have pointed to Tuesday and Thursday buy-one-get-one-free half-chicken deals, but check that they still apply before you go.",
+    "text": "Bring cash. The Pilsen spot has a buy-one-get-one-free half-chicken deal on Tuesdays and Thursdays.",
     "source_ids": [
       1,
       4
@@ -39,32 +40,53 @@
   },
   "chicago_only": {
     "value": false,
-    "why": "Charcoal-grilled Mexican-style chicken is found in many cities, not just Chicago."
+    "why": "Charcoal-grilled Mexican chicken is a popular style found in many cities, not unique to Chicago."
   },
   "locals_vs_critics": {
     "locals": "love",
     "critics": "love",
-    "summary": "Both praise the chicken. Diners also mention fast, friendly service and a clean dining room."
+    "summary": "Both praise the chicken. Diners also note fast, friendly service and a clean dining room."
   },
   "status": {
     "value": "open",
-    "evidence": "Yelp shows the 18th Street location with updates through December 2026.",
+    "evidence": "Yelp reviews at this address were updated in December 2026, and the listing shows 19 years in business.",
     "source_ids": [
       8,
       9
     ]
   },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        1,
+        4,
+        6,
+        9
+      ]
+    }
+  ],
   "coverage": "rich",
   "relevant_source_ids": [
     1,
-    3,
+    2,
     4,
     5,
     6,
     7,
     8,
     9,
-    2
+    13
   ],
   "sources": [
     {
@@ -78,13 +100,6 @@
       "id": 2,
       "url": "https://www.theinfatuation.com/chicago/reviews/pollo-express-lawrence-ave",
       "title": "Pollo Express - Review - Ravenswood - Chicago - The Infatuation",
-      "kind": "critic",
-      "published": ""
-    },
-    {
-      "id": 3,
-      "url": "https://www.theinfatuation.com/chicago/reviews/brasa-roja-express",
-      "title": "Brasa Roja - Review - Irving Park - Chicago - The Infatuation",
       "kind": "critic",
       "published": ""
     },
@@ -129,8 +144,16 @@
       "title": "POLLO EXPRESS - 19 Years in Business - Updated December 2026",
       "kind": "local",
       "published": ""
+    },
+    {
+      "id": 13,
+      "url": "https://www.facebook.com/pollo.express.pilsen/posts/%EF%B8%8Fimportant-update-%EF%B8%8F-ravenswood-is-closed-mondays-but-dont-worry-half-chicken-spe/1511873380947809",
+      "title": "Ravenswood Pollo Express closed on Mondays, specials on ...",
+      "kind": "web",
+      "published": ""
     }
   ],
+  "under_the_radar": false,
   "place": {
     "id": "way-210222147",
     "name": "Pollo Express",
@@ -144,5 +167,5 @@
     "distance_m": 29,
     "walk_min": 1
   },
-  "generated_at": "2026-12-12 13:50"
+  "generated_at": "2026-12-12 14:05"
 }

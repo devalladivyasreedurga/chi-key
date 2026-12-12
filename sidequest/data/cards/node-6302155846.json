@@ -1,32 +1,35 @@
 {
-  "hook": "Pilsen branch of a woman- and employee-owned bakehouse, with house-made pastries, sandwiches and coffee.",
+  "hook": "Pilsen bakery-caf\u00e9 with house-made pastries, conchas and good coffee, from a South Loop favorite.",
   "story": [
     {
-      "text": "The Pilsen caf\u00e9 opened June 27, 2025 at 1248 W. 18th St., a second home for a South Loop bakehouse that grew out of the pandemic.",
+      "text": "The Pilsen spot opened June 27, 2025 at 1248 W. 18th St. It grew out of the South Loop Spoke & Bird, run by a woman-owned, employee-owned hospitality company.",
       "source_ids": [
         3
       ]
     },
     {
-      "text": "Spoke & Bird is woman-owned and employee-owned. Owners Alicia Bird and Scott Golas saw neighborhoods wanted quality baked goods and made-to-order coffee.",
+      "text": "The concept took shape during the pandemic, when owners Alicia Bird and Scott Golas saw neighborhoods wanting quality baked goods and made-to-order coffee.",
       "source_ids": [
         3
       ]
     },
     {
-      "text": "The Pilsen menu has breakfast sandwiches, a chicken Caesar, a broccoli melt on a soft baguette, and both traditional and vegan pastries.",
+      "text": "Its bakehouse also supplies baked goods to the South Loop caf\u00e9 and the Pilsen location.",
       "source_ids": [
         3
       ]
     }
   ],
   "must_order": {
-    "dish": "",
-    "why": "",
-    "source_ids": []
+    "dish": "Pastries and baked goods",
+    "why": "Baked in-house, with traditional and vegan options; the Pilsen menu also has breakfast sandwiches and a broccoli melt on a soft baguette.",
+    "source_ids": [
+      3,
+      5
+    ]
   },
   "local_tip": {
-    "text": "Seating is limited, so expect a quick stop. Beer and wine are available to go.",
+    "text": "Seating is limited, and you can grab beer or wine to go.",
     "source_ids": [
       7,
       11
@@ -34,25 +37,50 @@
   },
   "chicago_only": {
     "value": false,
-    "why": "A neighborhood bakery-caf\u00e9, not a dish or style tied to Chicago."
+    "why": "A neighborhood bakery-caf\u00e9, not a dish tied to Chicago."
   },
   "locals_vs_critics": {
     "locals": "love",
     "critics": "like",
-    "summary": "Diners praise the coffee and in-house pastries; the press mostly covered the Pilsen opening and menu."
+    "summary": "Diners praise the coffee, pastries and welcoming staff; critics note the quality baked goods and local sourcing."
   },
   "status": {
     "value": "open",
-    "evidence": "Opened June 2025 at this address; its website lists hours and diners reviewed it through 2026.",
+    "evidence": "Opened June 2025 at this address; recent posts still promote the Pilsen location.",
     "source_ids": [
       3,
-      9,
-      7
+      11
     ]
   },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [
+    {
+      "label": "vegan",
+      "source_ids": [
+        3
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        7
+      ]
+    }
+  ],
   "coverage": "some",
   "relevant_source_ids": [
     3,
+    5,
     7,
     9,
     11,
@@ -67,17 +95,17 @@
       "published": ""
     },
     {
-      "id": 7,
-      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d11858249-Reviews-The_Spoke_Bird_Pilsen-Chicago_Illinois.html",
-      "title": "The Spoke & Bird (Pilsen) - Chicago Restaurants - Tripadvisor",
+      "id": 5,
+      "url": "https://www.yelp.com/biz/the-spoke-and-bird-chicago-5",
+      "title": "THE SPOKE & BIRD - Updated December 2026 - 63 Reviews - Yelp",
       "kind": "local",
       "published": ""
     },
     {
-      "id": 9,
-      "url": "https://www.spokeandbird.com/menu/baked-goods",
-      "title": "Best Baked Goods in Chicago , IL | The Spoke and Bird",
-      "kind": "web",
+      "id": 7,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d11858249-Reviews-The_Spoke_Bird_Pilsen-Chicago_Illinois.html",
+      "title": "The Spoke & Bird (Pilsen) - Chicago Restaurants - Tripadvisor",
+      "kind": "local",
       "published": ""
     },
     {
@@ -88,6 +116,7 @@
       "published": ""
     }
   ],
+  "under_the_radar": true,
   "place": {
     "id": "node-6302155846",
     "name": "The Spoke & Bird Bakehouse",
@@ -101,5 +130,5 @@
     "distance_m": 80,
     "walk_min": 1
   },
-  "generated_at": "2026-12-12 13:50"
+  "generated_at": "2026-12-12 14:05"
 }

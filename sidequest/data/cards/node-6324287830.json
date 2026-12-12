@@ -1,19 +1,17 @@
 {
-  "hook": "A Pilsen panaderia on 18th Street for a sweet treat to take home.",
+  "hook": "A Pilsen bakery on 18th Street for a sweet treat to carry home.",
   "story": [
     {
-      "text": "It sits at 1339 W 18th St, on the Pilsen stretch of 18th Street known for vintage shops, a bookstore and plant and ceramics stores.",
+      "text": "It sits at 1339 W 18th St in Pilsen, on a stretch of 18th Street known for vintage shops, a community bookstore and plant and ceramics stores.",
       "source_ids": [
         1
       ]
     }
   ],
   "must_order": {
-    "dish": "Pound cake with nuts",
-    "why": "A Yelp reviewer described a ring-shaped nut pound cake that was less dense than most pound cakes.",
-    "source_ids": [
-      5
-    ]
+    "dish": "",
+    "why": "",
+    "source_ids": []
   },
   "local_tip": {
     "text": "",
@@ -21,18 +19,36 @@
   },
   "chicago_only": {
     "value": false,
-    "why": "Mexican panaderias exist well beyond Chicago; this one is a neighborhood bakery stop."
+    "why": "Neighborhood panaderia treats, not a dish tied only to Chicago."
   },
   "locals_vs_critics": {
-    "locals": "unknown",
+    "locals": "like",
     "critics": "like",
-    "summary": "Time Out points to it as a sweet stop on a Pilsen shopping stroll; the one local review only describes a cake."
+    "summary": "Time Out points to it as a sweet stop on 18th Street; one diner review mentions a tasty nut pound cake ring."
   },
   "status": {
     "value": "unknown",
     "evidence": "Not confirmed either way. Check before you go.",
     "source_ids": []
   },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        1
+      ]
+    }
+  ],
   "coverage": "thin",
   "relevant_source_ids": [
     1,
@@ -54,6 +70,7 @@
       "published": ""
     }
   ],
+  "under_the_radar": true,
   "place": {
     "id": "node-6324287830",
     "name": "Panaderia Del Refugio",
@@ -67,5 +84,5 @@
     "distance_m": 93,
     "walk_min": 1
   },
-  "generated_at": "2026-12-12 13:50"
+  "generated_at": "2026-12-12 14:05"
 }

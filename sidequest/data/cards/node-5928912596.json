@@ -1,20 +1,22 @@
 {
-  "hook": "Cheesy, crisp-edged birria tacos with a rich consomm\u00e9 for dunking, in a tiny Pilsen shop.",
+  "hook": "Cheesy, consomm\u00e9-soaked birria tacos crisped on the grill, best taken to go.",
   "story": [
     {
-      "text": "The tacos are doused in chili-laden consomm\u00e9, layered with cheese, filled with beef birria (or chicken or shrimp) and crisped on the grill. You can mix and match in packs of three to 12.",
+      "text": "The original Pilsen spot is small and counter-service, with only four tables, so most people order to go. The decor is a chaotic mix of Star Wars memorabilia and inspirational wooden signs.",
       "source_ids": [
-        1
+        1,
+        3
       ]
     },
     {
-      "text": "It's a small counter-service room with only four tables. The decor is chaotic and charming, with Star Wars memorabilia and inspirational wooden signs.",
+      "text": "The tacos are dunked in chili-laden consomm\u00e9, layered with cheese and crisped on the grill. Fillings are beef birria, chicken or shrimp, sold in packs of three to 12.",
       "source_ids": [
-        1
+        1,
+        4
       ]
     },
     {
-      "text": "A second location opened in Portage Park at 3904 N Cicero Ave, with quesabirria, tacos and birria ramen.",
+      "text": "A second location opened in Portage Park at 3904 N Cicero Ave.",
       "source_ids": [
         2,
         10
@@ -22,15 +24,15 @@
     }
   ],
   "must_order": {
-    "dish": "Beef quesabirria tacos with consomm\u00e9",
-    "why": "Tender birria dunked in the broth and topped with spicy salsa verde, which cuts the richness. The meat is halal.",
+    "dish": "Quesabirria tacos with consomm\u00e9",
+    "why": "Tender birria, crisped with cheese, dunked in the broth and topped with spicy salsa verde that cuts the richness.",
     "source_ids": [
       1,
       11
     ]
   },
   "local_tip": {
-    "text": "Seating is very limited and lines can be long, so plan on takeout. Hours are Tuesday to Saturday, 11:30 to 8.",
+    "text": "Seating is very limited and the line can be long, so plan on takeout and expect a bit of a wait. Closed Mondays.",
     "source_ids": [
       1,
       6,
@@ -39,29 +41,53 @@
   },
   "chicago_only": {
     "value": false,
-    "why": "Quesabirria has roots in Jalisco and Tijuana, so it isn't a Chicago-born style."
+    "why": "Birria tacos with roots in Jalisco and Tijuana, popular well beyond Chicago."
   },
   "locals_vs_critics": {
     "locals": "love",
     "critics": "love",
-    "summary": "Both praise the tacos. Diners add that the line is long and the portions are generous."
+    "summary": "Critics and diners both rave about the tacos; diners add that lines are long but the wait pays off."
   },
   "status": {
     "value": "open",
-    "evidence": "Posted open at this address in December 2025, with fall 2026 hours listed and Yelp updated November 2026.",
+    "evidence": "Posted as open at 1314 W 18th St in December 2025, with fall 2026 hours listed.",
     "source_ids": [
       10,
-      11,
-      6
+      11
     ]
   },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [
+    {
+      "label": "halal",
+      "source_ids": [
+        11
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        1,
+        3
+      ]
+    }
+  ],
   "coverage": "rich",
   "relevant_source_ids": [
     1,
     2,
     3,
     4,
-    5,
     6,
     7,
     10,
@@ -97,13 +123,6 @@
       "published": ""
     },
     {
-      "id": 5,
-      "url": "https://www.theinfatuation.com/chicago/cuisines/tacos",
-      "title": "Tacos - Chicago - The Infatuation",
-      "kind": "critic",
-      "published": ""
-    },
-    {
       "id": 6,
       "url": "https://www.yelp.com/biz/quesabirria-jalisco-chicago-9",
       "title": "QUESABIRRIA JALISCO - Updated November 2026 - 165 Reviews - 167 Photos - 1314 W 18th St, Chicago, Illinois - Tacos - Restaurant Reviews - Phone Number - Menu - Yelp",
@@ -132,6 +151,7 @@
       "published": ""
     }
   ],
+  "under_the_radar": false,
   "place": {
     "id": "node-5928912596",
     "name": "Quesabirria Jalisco",
@@ -145,5 +165,5 @@
     "distance_m": 25,
     "walk_min": 1
   },
-  "generated_at": "2026-12-12 13:50"
+  "generated_at": "2026-12-12 14:05"
 }

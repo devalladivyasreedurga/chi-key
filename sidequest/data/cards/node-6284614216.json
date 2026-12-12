@@ -1,0 +1,105 @@
+{
+  "hook": "Fresh old-fashioned donuts and good coffee, with friendly service, right in the Loop.",
+  "story": [
+    {
+      "text": "A small donut and coffee shop with almost 1,000 Yelp reviews and a 4.5-star average.",
+      "source_ids": [
+        5
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Old-fashioned donut",
+    "why": "Diners call it incredible, with a good cakey inside.",
+    "source_ids": [
+      6,
+      7,
+      8
+    ]
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Craft donuts and coffee are found in many cities."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "unknown",
+    "summary": "Diners praise the fresh donuts, coffee and friendly staff. There are no critic write-ups for this shop."
+  },
+  "status": {
+    "value": "unknown",
+    "evidence": "Listings show a closed label tied to viewing time, with no word of a permanent shutdown.",
+    "source_ids": [
+      6,
+      7,
+      8
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [],
+  "coverage": "thin",
+  "relevant_source_ids": [
+    5,
+    6,
+    7,
+    8
+  ],
+  "sources": [
+    {
+      "id": 5,
+      "url": "https://www.yelp.com/biz/do-rite-donuts-and-coffee-chicago-2?start=820",
+      "title": "Do-Rite Donuts & Coffee - Chicago",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://m.yelp.com/biz/do-rite-donuts-and-coffee-chicago-2?start=20",
+      "title": "DO-RITE DONUTS & COFFEE - CLOSED - Updated November 2026",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://m.yelp.com/biz/do-rite-donuts-and-coffee-chicago-2?rh_count=3&rh_start=0&start=620&ylist=3jFqU-Ms6wteKew-WpmDZQ",
+      "title": "DO-RITE DONUTS & COFFEE - CLOSED - Updated December 2026",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://m.yelp.com/biz/do-rite-donuts-and-coffee-chicago-2",
+      "title": "DO-RITE DONUTS & COFFEE - CLOSED - Updated December 2026",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "under_the_radar": true,
+  "place": {
+    "id": "node-6284614216",
+    "name": "Do-Rite Donuts & Coffee",
+    "lat": 41.8846095,
+    "lon": -87.6299061,
+    "kind": "cafe",
+    "cuisine": "",
+    "address": "50 West Randolph Street",
+    "website": "http://doritedonuts.com/",
+    "opening_hours": "",
+    "distance_m": 202,
+    "walk_min": 3
+  },
+  "generated_at": "2026-12-12 14:21"
+}

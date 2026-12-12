@@ -1,0 +1,110 @@
+{
+  "hook": "A Chinatown stop on Wentworth for bubble tea and ice roll treats.",
+  "story": [
+    {
+      "text": "It sits on South Wentworth Avenue in Chinatown, serving bubble tea alongside sweets like bubble waffles and ice cream.",
+      "source_ids": [
+        8,
+        12
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Ice roll",
+    "why": "One visitor called their decorated ice roll a refreshing sweet break; others got a sundae and a bubble tea.",
+    "source_ids": [
+      9
+    ]
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Bubble tea and ice roll treats are found in many cities."
+  },
+  "locals_vs_critics": {
+    "locals": "mixed",
+    "critics": "unknown",
+    "summary": "Diners enjoyed the sweets, though one reviewer found the counter service unfriendly; no critic coverage found."
+  },
+  "status": {
+    "value": "unknown",
+    "evidence": "Listings show regular hours, but none is dated recently enough to confirm it is open now.",
+    "source_ids": [
+      6
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [],
+  "coverage": "thin",
+  "relevant_source_ids": [
+    6,
+    7,
+    8,
+    9,
+    12
+  ],
+  "sources": [
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/modern-china-tea-shop-oriental-tea-chicago",
+      "title": "Modern China Tea Shop: Oriental Tea - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.yelp.com/biz/oriental-tea-chicago-2",
+      "title": "Oriental Tea - Chicago, Illinois - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d26957784-Reviews-Oriental_Tea-Chicago_Illinois.html",
+      "title": "ORIENTAL TEA, Chicago - Chinatown - Photos & Restaurant Reviews",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d26957784-Reviews-Oriental_Tea-Chicago_Illinois.html?m=42108",
+      "title": "ORIENTAL TEA, Chicago - Photos & Restaurant Reviews - Order Online Food Delivery - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 12,
+      "url": "https://mapstr.com/place/zT5kjmaau5",
+      "title": "Mapstr - Oriental Tea Chicago - Chicago, Bubble tea, Been To, Bubble waffles, Ijs",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-10583112894",
+    "name": "Oriental Tea House",
+    "lat": 41.8515649,
+    "lon": -87.6321584,
+    "kind": "cafe",
+    "cuisine": "bubble tea",
+    "address": "2246 South Wentworth Avenue",
+    "website": "",
+    "opening_hours": "",
+    "distance_m": 105,
+    "walk_min": 1
+  },
+  "generated_at": "2026-12-12 14:32"
+}

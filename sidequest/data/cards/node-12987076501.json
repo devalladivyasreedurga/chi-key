@@ -1,0 +1,134 @@
+{
+  "hook": "Sichuan cooking in Chinatown with spicy wontons and chili rabbit, easy to overlook but worth it.",
+  "story": [
+    {
+      "text": "Dongpo Impression is a Chinatown sibling of the Chengdu Impression Sichuan restaurants, which also run in Lincoln Park, Wicker Park and Edgewater.",
+      "source_ids": [
+        2
+      ]
+    },
+    {
+      "text": "The menu follows Meishan-style Sichuan cooking: spicy, fragrant and fresh.",
+      "source_ids": [
+        5
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Spicy wontons",
+    "why": "A standout alongside the chili rabbit and yu-shiang pork.",
+    "source_ids": [
+      1
+    ]
+  },
+  "local_tip": {
+    "text": "It's BYOB, so bring your own drinks. A picture QR code menu is available alongside the paper one.",
+    "source_ids": [
+      1,
+      7
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Sichuan cooking is not specific to Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "love",
+    "summary": "The Infatuation called it great, and diners praise its authentic Sichuan flavors."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Restaurant listings show regular daily hours at 228 W Cermak Rd in 2026.",
+    "source_ids": [
+      3,
+      7
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        7
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.theinfatuation.com/chicago/reviews/dongpo-impression",
+      "title": "\u4e1c\u5761\u5370\u8c61 Dongpo Impression - Review - Chinatown - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.theinfatuation.com/chicago/guides/the-best-chinese-restaurants-in-chicago",
+      "title": "The 23 Best Chinese Restaurants In Chicago - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://www.yelp.com/biz/dongpo-impression-chicago-4",
+      "title": "Dongpo Impression - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d13505090-Reviews-Dongpo_Impression-Chicago_Illinois.html",
+      "title": "DONGPO IMPRESSION, Chicago - Photos & Restaurant Reviews",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.yelp.com/reservations/dongpo-impression-chicago-4",
+      "title": "Dongpo Impression - Reservations - Szechuan - Chicago, IL - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.restaurantji.com/il/chicago/dongpo-impression-",
+      "title": "Dongpo Impression, Chicago - Menu, Reviews (207), Photos (53) - Restaurantji",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-12987076501",
+    "name": "Dongpo Impression",
+    "lat": 41.8531236,
+    "lon": -87.6329984,
+    "kind": "restaurant",
+    "cuisine": "chinese",
+    "address": "228 West Cermak Road",
+    "website": "http://dongpoimpression.com",
+    "opening_hours": "Mo-Su 11:00-21:30",
+    "distance_m": 108,
+    "walk_min": 1
+  },
+  "generated_at": "2026-12-12 14:32"
+}

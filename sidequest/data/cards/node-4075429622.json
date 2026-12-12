@@ -1,15 +1,15 @@
 {
-  "hook": "Wood-fired Mexican seafood and a beach-party mood, right inside Pilsen's Thalia Hall building.",
+  "hook": "Wood-fired Mexican seafood in Pilsen with a beach-party mood, right inside Thalia Hall.",
   "story": [
     {
-      "text": "Chef Oliver Poilevey opened it in June 2024 with chef-partners Marcos Ascencio and Antonio Incandela and pastry chef Alex Martinez.",
+      "text": "Chef Oliver Poilevey opened it in June 2024 with partners Marcos Ascencio, Antonio Incandela and pastry chef Alex Martinez.",
       "source_ids": [
         2,
         3
       ]
     },
     {
-      "text": "It sits in the Thalia Hall building on 18th Street, in the old Dusek's space.",
+      "text": "It sits in the Thalia Hall building on 18th Street, in the space that was once Dusek's.",
       "source_ids": [
         2,
         3,
@@ -17,46 +17,74 @@
       ]
     },
     {
-      "text": "The team also runs Taqueria Ching\u00f3n, and the housemade tortillas and cheese-fried shrimp taco carry over from there.",
+      "text": "It shares a kitchen family with Obelix and Taqueria Ching\u00f3n, and its housemade tortillas and cheese-fried shrimp taco carry over to Ching\u00f3n.",
       "source_ids": [
         1,
-        2
+        9
       ]
     }
   ],
   "must_order": {
-    "dish": "Tuna Tostada",
-    "why": "Baja tuna with salsa macha, black garlic and citrus. Critics call it a standout, and it's one of the most popular dishes on the menu.",
+    "dish": "Tuna tostada",
+    "why": "Baja tuna with salsa macha, black garlic and citrus is one of the most popular items on the menu.",
     "source_ids": [
       5,
+      4,
       6
     ]
   },
   "local_tip": {
-    "text": "It gets packed, so book a reservation. Sit at the counter to watch the chefs work at the wood-fired oven.",
+    "text": "Reserve ahead, since it gets packed. Sit at the counter to watch the chefs work the wood-fired oven.",
     "source_ids": [
-      5,
-      9
+      9,
+      5
     ]
   },
   "chicago_only": {
     "value": false,
-    "why": "Mexican coastal seafood with a chef-driven twist, not a dish or style tied to Chicago."
+    "why": "Mexican coastal seafood with a chef-driven twist, not a dish tied to Chicago."
   },
   "locals_vs_critics": {
     "locals": "love",
     "critics": "love",
-    "summary": "Both praise the tostadas, the seafood and the warm service."
+    "summary": "Critics and diners both praise the seafood, the wood-fired cooking and the warm, lively room."
   },
   "status": {
     "value": "open",
-    "evidence": "Yelp showed hours and fresh reviews as of December 2026, and a 2026 Restaurant Week menu is posted.",
+    "evidence": "Yelp showed December 2026 reviews, and the listing gives dinner hours at 1227 W 18th St.",
     "source_ids": [
       6,
-      7,
+      7
+    ]
+  },
+  "price_hint": {
+    "value": "$$$",
+    "source_ids": [
+      9,
       10
     ]
   },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "lively",
+      "source_ids": [
+        4,
+        1
+      ]
+    },
+    {
+      "tag": "date night",
+      "source_ids": [
+        4
+      ]
+    }
+  ],
   "coverage": "rich",
   "relevant_source_ids": [
     1,
@@ -142,6 +170,7 @@
       "published": ""
     }
   ],
+  "under_the_radar": false,
   "place": {
     "id": "node-4075429622",
     "name": "Mariscos San Pedro",
@@ -155,5 +184,5 @@
     "distance_m": 154,
     "walk_min": 2
   },
-  "generated_at": "2026-12-12 13:50"
+  "generated_at": "2026-12-12 14:05"
 }

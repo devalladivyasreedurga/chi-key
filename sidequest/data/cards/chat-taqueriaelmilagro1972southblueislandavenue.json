@@ -1,0 +1,146 @@
+{
+  "hook": "Bright Pilsen taqueria next to a tortilla factory, known for carne asada and tamales.",
+  "story": [
+    {
+      "text": "The bright purple, yellow and orange caf\u00e9 sits next door to one of the city's best-known tortilla makers.",
+      "source_ids": [
+        2
+      ]
+    },
+    {
+      "text": "The Pilsen menu matches its Little Village sibling, but this location is the one to try for carne asada.",
+      "source_ids": [
+        3
+      ]
+    },
+    {
+      "text": "El Milagro dates back to 1950 in Chicago, and the Pilsen spot is one of its two main taquerias.",
+      "source_ids": [
+        13
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Carne asada",
+    "why": "Salty, charred skirt steak that stays juicy, piled on tortillas with rice, beans and cabbage slaw.",
+    "source_ids": [
+      3,
+      4
+    ]
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Mexican taqueria fare, not a style tied only to Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "like",
+    "summary": "Both praise the tortillas, tamales and carne asada; diners add that it's fast, fresh and good value."
+  },
+  "status": {
+    "value": "unknown",
+    "evidence": "Listings show hours, but the street number differs from this address, so it's unconfirmed.",
+    "source_ids": [
+      8
+    ]
+  },
+  "price_hint": {
+    "value": "$",
+    "source_ids": [
+      2
+    ]
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        6
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    13
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://theinfatuation.com/chicago/reviews/taqueria-el-milagro",
+      "title": "Taqueria El Milagro - Review - Pilsen - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.timeout.com/chicago/restaurants/taqueria-el-milagro",
+      "title": "Taqueria El Milagro | Restaurants in Lower West Side, Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://www.timeout.com/chicago/restaurants/four-taco-crawls",
+      "title": "Four taco crawls",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d428851-Reviews-or30-Taqueria_El_Milagro-Chicago_Illinois.html",
+      "title": "TAQUERIA EL MILAGRO, Chicago - 1923 S Blue Island Ave, Pilsen - Menu & Prices - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d428851-Reviews-or15-Taqueria_El_Milagro-Chicago_Illinois.html",
+      "title": "TAQUERIA EL MILAGRO, Chicago - 1923 S Blue Island Ave, Pilsen",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://m.yelp.com/biz/el-milagro-taqueria-chicago",
+      "title": "EL MILAGRO TAQUERIA - Updated December 2026 - 484 Reviews",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 13,
+      "url": "https://www.instagram.com/reel/DcUajW_OOtA",
+      "title": "El Milagro was founded in Chicago in 1950! They have ... - Instagram",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "chat-taqueriaelmilagro1972southblueislandavenue",
+    "name": "Taqueria El Milagro",
+    "kind": "restaurant",
+    "cuisine": "",
+    "address": "1972 South Blue Island Avenue",
+    "lat": 41.8553587,
+    "lon": -87.6630543,
+    "walk_min": 5,
+    "website": "",
+    "opening_hours": ""
+  },
+  "generated_at": "2026-12-12 14:07"
+}

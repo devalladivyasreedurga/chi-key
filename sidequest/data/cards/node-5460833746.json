@@ -1,0 +1,193 @@
+{
+  "hook": "Pilsen's favorite jibarito truck-turned-restaurant, now back downtown in the Loop on Wabash.",
+  "story": [
+    {
+      "text": "It began as a popular food truck, then opened a Pilsen restaurant in 2015. The business is woman-owned.",
+      "source_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "The Pilsen spot closed after a fire late last year. The Jibarito Stop then moved to the Loop, at 174 N Wabash.",
+      "source_ids": [
+        12,
+        13
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Pork jibarito",
+    "why": "A critic likes the pork version with arroz con gandules. Lech\u00f3n, steak, vegetarian and vegan versions are also on offer, in full or half sizes.",
+    "source_ids": [
+      1,
+      2
+    ]
+  },
+  "local_tip": {
+    "text": "Half-size jibaritos are available if you want to try a few things.",
+    "source_ids": [
+      2,
+      13
+    ]
+  },
+  "chicago_only": {
+    "value": true,
+    "why": "The jibarito is a Chicago creation, adapted in Humboldt Park in the '90s: a sandwich pressed between fried plantains."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "like",
+    "summary": "Diners rate it 4.3 on Yelp, though some find the food salty and the tostones chewy. Critics praise the jibaritos."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp showed the Wabash Ave location with posted hours, updated December 2026.",
+    "source_ids": [
+      9,
+      7
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [
+    {
+      "label": "vegan",
+      "source_ids": [
+        2,
+        13
+      ]
+    },
+    {
+      "label": "vegetarian options",
+      "source_ids": [
+        2
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        5
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.theinfatuation.com/chicago/guides/the-best-takeout-i-ate-this-month",
+      "title": "The Best Takeout I Ate This Month, When I Could Only Eat Takeout - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.theinfatuation.com/chicago/reviews/the-jibarito-stop",
+      "title": "The Jibarito Stop - Review - Pilsen - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://www.timeout.com/chicago/restaurants/the-jibarito-stop",
+      "title": "The Jibarito Stop | Restaurants in Lower West Side, Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://www.theinfatuation.com/chicago/guides/best-jibaritos-chicago",
+      "title": "The Best Jibaritos In Chicago - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.yelp.com/biz/the-jibarito-stop-chicago-2?hrid=CjVLcMzMAwP3y0p2R0I1Ew&osq=Fast+Lunch",
+      "title": "THE JIBARITO STOP - 174 N Wabash Ave, Chicago, Illinois - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/the-jibarito-stop-chicago-2?hrid=5fDK8MaJY7YPRCouinPvJw&osq=Fast+Lunch",
+      "title": "The Jibarito Stop - 174 N Wabash Ave, Chicago, Illinois - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.yelp.com/biz/the-jibarito-stop-chicago-2?start=40",
+      "title": "THE JIBARITO STOP - Updated November 2026 - 508 Reviews - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.yelp.com/biz/the-jibarito-stop-chicago-2?start=200",
+      "title": "THE JIBARITO STOP - Updated November 2026 - 504 Reviews - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://www.yelp.com/biz/the-jibarito-stop-chicago-2",
+      "title": "THE JIBARITO STOP - Updated December 2026 - 510 Reviews - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 12,
+      "url": "https://whatnow.com/chicago/restaurants/the-jibarito-stop-to-open-in-the-loop-following-fire-at-pilsen-location",
+      "title": "Jibarito Stop to Open in The Loop Following Fire at Pilsen Location",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 13,
+      "url": "https://www.theinfatuation.com/chicago/reviews/the-jibarito-stop-n-wabash-ave",
+      "title": "The Jibarito Stop - Review - Loop - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-5460833746",
+    "name": "The Jibarito Stop",
+    "lat": 41.8852829,
+    "lon": -87.6265685,
+    "kind": "fast_food",
+    "cuisine": "sandwich, puerto rican",
+    "address": "174 North Wabash Avenue",
+    "website": "",
+    "opening_hours": "",
+    "distance_m": 203,
+    "walk_min": 3
+  },
+  "generated_at": "2026-12-12 14:21"
+}

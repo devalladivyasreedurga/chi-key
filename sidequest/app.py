@@ -1,4 +1,4 @@
-"""Chicago Side Quest: FastAPI backend.
+"""ChiKey: FastAPI backend.
 
 Run from the repo root:
     uv run uvicorn app:app --app-dir sidequest --reload
@@ -13,16 +13,17 @@ from pathlib import Path
 from dotenv import find_dotenv, load_dotenv
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import FileResponse
-from pydantic import BaseModel
+from fastapi.staticfiles import StaticFiles
+from pydantic import BaseModel, Field
 
 sys.path.insert(0, str(Path(__file__).parent))
 load_dotenv(find_dotenv())
 
+import chat  # noqa: E402
 import lore  # noqa: E402
-import monitor  # noqa: E402
 import places  # noqa: E402
 
-app = FastAPI(title="Chicago Side Quest")
+app = FastAPI(title="ChiKey")
 STATIC = Path(__file__).parent / "static"
 
 
@@ -31,11 +32,21 @@ class PlaceIn(BaseModel):
     refresh: bool = False
 
 
-class QuestIn(BaseModel):
-    place_ids: list[str]
-    places: list[dict]
-    minutes: int = 45
-    prefs: str = ""
+class Turn(BaseModel):
+    role: str
+    text: str = Field(max_length=600)
+
+
+class ChatIn(BaseModel):
+    messages: list[Turn] = Field(min_length=1, max_length=12)
+    area: str = Field("Chicago", max_length=80)
+    lat: float | None = None
+    lon: float | None = None
+    profile: dict = {}
+    mode: str = Field("discover", max_length=12)
+
+
+app.mount("/static", StaticFiles(directory=STATIC), name="static")
 
 
 @app.get("/")
@@ -65,25 +76,10 @@ def card(body: PlaceIn):
         raise HTTPException(502, f"{type(exc).__name__}: {str(exc)[:160]}")
 
 
-@app.post("/api/quest")
-def quest(body: QuestIn):
-    by_id = {p["id"]: p for p in body.places}
-    cards = [lore.get_card(by_id[pid]) for pid in body.place_ids if pid in by_id]
-    if not cards:
-        raise HTTPException(400, "No spots to plan with yet.")
-    return lore.plan_quest(cards, body.minutes, body.prefs)
-
-
-@app.post("/api/follow")
-def follow(body: PlaceIn):
-    return monitor.follow(body.place)
-
-
-@app.get("/api/follows")
-def follows():
-    return [{"name": r["place"]["name"], "followed_at": r["followed_at"], "last_checked": r["last_checked"]} for r in monitor.list_follows()]
-
-
-@app.post("/api/monitor/check")
-def check():
-    return monitor.check_all()
+@app.post("/api/chat")
+def chat_turn(body: ChatIn):
+    try:
+        return chat.respond([t.model_dump() for t in body.messages], body.area, body.lat, body.lon, body.profile, body.mode)
+    except Exception as exc:
+        print(f"[chat] {exc}")
+        raise HTTPException(502, f"{type(exc).__name__}: {str(exc)[:160]}")

@@ -1,8 +1,8 @@
 {
-  "hook": "Maxwell Street Market favorite turned Pilsen taqueria, with charcoal-grilled asada and al pastor on thick handmade tortillas.",
+  "hook": "Charcoal-grilled tacos on thick handmade tortillas from a longtime Maxwell Street Market vendor, now in Pilsen.",
   "story": [
     {
-      "text": "Longtime Maxwell Street Market vendors, Rubi's moved into a brick-and-mortar space in Pilsen in 2021.",
+      "text": "Longtime Maxwell Street Market vendors, Rubi's moved into a brick-and-mortar space in Pilsen in 2021, serving tacos and quesadillas with charcoal-grilled asada and pastor.",
       "source_ids": [
         2,
         5
@@ -16,9 +16,9 @@
       ]
     },
     {
-      "text": "The menu centers on tacos and quesadillas with charcoal-grilled asada and pastor.",
+      "text": "It's a counter-service spot open Thursday through Sunday, with limited hours.",
       "source_ids": [
-        2,
+        3,
         5
       ]
     }
@@ -32,29 +32,47 @@
     ]
   },
   "local_tip": {
-    "text": "Hours are limited (Thursday to Sunday), so order ahead to skip the line and check the hours before you go.",
+    "text": "Hours are limited, so plan ahead. Ordering ahead can help you skip the wait, and the line moves fast. Ask about specials.",
     "source_ids": [
-      3,
-      5
+      5,
+      13
     ]
   },
   "chicago_only": {
     "value": false,
-    "why": "Excellent Mexican taqueria fare, but not a dish or style unique to Chicago."
+    "why": "Mexican tacos in the Pilsen taqueria tradition, though its Maxwell Street Market roots are very Chicago."
   },
   "locals_vs_critics": {
-    "locals": "like",
+    "locals": "love",
     "critics": "love",
-    "summary": "Critics praise the tacos and the Maxwell Street roots; diner reviews note huge tacos, tasty guac and homemade sauces."
+    "summary": "Both praise the huge, generously stuffed tacos, and critics add the handmade tortillas and charcoal-grilled meats."
   },
   "status": {
     "value": "open",
-    "evidence": "Hours posted as Thursday to Sunday, and a recent guide still lists the Pilsen address.",
+    "evidence": "Posted hours Thursday to Sunday, and a recent guide describes lines at 1316 W. 18th.",
     "source_ids": [
       3,
       13
     ]
   },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        3
+      ]
+    }
+  ],
   "coverage": "rich",
   "relevant_source_ids": [
     1,
@@ -62,6 +80,7 @@
     3,
     5,
     6,
+    7,
     11,
     13
   ],
@@ -102,6 +121,13 @@
       "published": ""
     },
     {
+      "id": 7,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d7259884-Reviews-Rubi_s-Chicago_Illinois.html",
+      "title": "RUBI'S, Chicago - Restaurant Reviews, Photos & Phone Number",
+      "kind": "local",
+      "published": ""
+    },
+    {
       "id": 11,
       "url": "https://www.instagram.com/reel/DezG6yXJu0U",
       "title": "Are these the best tacos in Chicago? We always love to stop at ...",
@@ -116,6 +142,7 @@
       "published": ""
     }
   ],
+  "under_the_radar": false,
   "place": {
     "id": "node-6280027510",
     "name": "Rubi\u2019s Tacos",
@@ -129,5 +156,5 @@
     "distance_m": 31,
     "walk_min": 1
   },
-  "generated_at": "2026-12-12 13:50"
+  "generated_at": "2026-12-12 14:05"
 }

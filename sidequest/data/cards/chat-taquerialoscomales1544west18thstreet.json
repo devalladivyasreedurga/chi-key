@@ -1,0 +1,137 @@
+{
+  "hook": "Long-running Pilsen taqueria with solid tacos, a cheap BYOB meal, and late hours on 18th Street.",
+  "story": [
+    {
+      "text": "Los Comales is a long-standing, family-run taqueria in Pilsen known for solid tacos.",
+      "source_ids": [
+        4
+      ]
+    },
+    {
+      "text": "The Los Comales name goes back to 1973, when Camerino Gonz\u00e1lez took over a restaurant on 26th Street in Little Village. He built it into a chain that once reached 25 restaurants, run by relatives and partners.",
+      "source_ids": [
+        2
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Al pastor tacos",
+    "why": "One diner calls them insanely good. Another found the torta even better than the taco, and the avocado tostada also gets praise.",
+    "source_ids": [
+      7
+    ]
+  },
+  "local_tip": {
+    "text": "It's BYOB, and you get free chips and salsa if you eat in. The Pink Line stops at 18th.",
+    "source_ids": [
+      7,
+      3
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Mexican tacos and tortas, not a style tied to Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "like",
+    "summary": "Diners rave about the tacos, low prices and fast service. Critics call the tacos solid and the place long-standing."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp listing for the 18th Street location was updated November 2026, and Time Out lists daily hours.",
+    "source_ids": [
+      5,
+      3
+    ]
+  },
+  "price_hint": {
+    "value": "$",
+    "source_ids": [
+      7
+    ]
+  },
+  "family_owned": {
+    "value": "true",
+    "evidence": "Described as a long-standing family-run taqueria in Pilsen.",
+    "source_ids": [
+      4
+    ]
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        7
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "sources": [
+    {
+      "id": 2,
+      "url": "https://chicago.suntimes.com/la-voz/2021/6/29/22556155/murio-don-camerino-el-fundador-de-los-restaurantes-los-comales",
+      "title": "Muri\u00f3 Don Camerino, el fundador de los restaurantes Los Comales - Chicago Sun-Times",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://www.timeout.com/chicago/restaurants/taqueria-los-comales",
+      "title": "Taqueria Los Comales | Restaurants in Lower West Side, Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://www.theinfatuation.com/chicago/cuisines/tacos",
+      "title": "Tacos - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.yelp.com/biz/taqueria-los-comales-3-chicago?start=340",
+      "title": "TAQUERIA LOS COMALES 3 - Updated November 2026 - 598 Reviews - 529 Photos - 1544 W 18th St, Chicago, Illinois - Mexican - Restaurant Reviews - Phone Number - Menu - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/taqueria-los-comales-3-chicago?start=180",
+      "title": "TAQUERIA LOS COMALES 3 - Updated November 2026 - 598 Reviews - 529 Photos - 1544 W 18th St, Chicago, Illinois - Mexican - Restaurant Reviews - Phone Number - Menu - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d533904-Reviews-or15-Los_Comales_of_18th_Street-Chicago_Illinois.html",
+      "title": "LOS COMALES OF 18TH STREET, Chicago - Pilsen - Restaurant Reviews, Photos & Phone Number - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "chat-taquerialoscomales1544west18thstreet",
+    "name": "Taqueria Los Comales",
+    "kind": "restaurant",
+    "cuisine": "",
+    "address": "1544 West 18th Street",
+    "lat": 41.8579759,
+    "lon": -87.6655859,
+    "walk_min": 0,
+    "website": "",
+    "opening_hours": ""
+  },
+  "generated_at": "2026-12-12 14:15"
+}

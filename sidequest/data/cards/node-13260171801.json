@@ -1,15 +1,15 @@
 {
-  "hook": "Family-run Pilsen coffeehouse with Mexican-flavored twists on your morning cup.",
+  "hook": "Family-run Pilsen coffeehouse with Mexican-flavored twists on coffee, open early on 18th Street.",
   "story": [
     {
-      "text": "Run by mother and son Gaby Franco and Jose Franco Jr., the family opened this 18th Street spot in 2023. They are from Pilsen.",
+      "text": "Mother-and-son team Gaby Franco and Jose Franco Jr. opened the Pilsen shop in 2023, on the street where the family is from.",
       "source_ids": [
         1,
         4
       ]
     },
     {
-      "text": "It is the second shop for the family. The first opened in Garfield Ridge in 2019.",
+      "text": "It's the second location of a family business that first opened in Garfield Ridge in 2019.",
       "source_ids": [
         4
       ]
@@ -26,20 +26,34 @@
   },
   "chicago_only": {
     "value": false,
-    "why": "A neighborhood coffeehouse, not a dish or style tied to Chicago."
+    "why": "A neighborhood coffeehouse, not a dish or style unique to Chicago."
   },
   "locals_vs_critics": {
     "locals": "love",
-    "critics": "unknown",
-    "summary": "Diners rave about the coffee and its Mexican flavor twists. Press coverage of the Pilsen shop is mostly about its opening."
+    "critics": "like",
+    "summary": "Diners praise the coffee and Mexican-inspired twists; press coverage focuses on the family story and community ties."
   },
   "status": {
     "value": "open",
-    "evidence": "Hours posted for Monday through Tuesday, 6 am to 7 pm, as of December 2026.",
+    "evidence": "Yelp listing updated December 2026 shows daily hours at 1309 W 18th St.",
     "source_ids": [
       6
     ]
   },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "true",
+    "evidence": "Run by mother-and-son Gaby and Jose Franco Jr.; described as a family-run business.",
+    "source_ids": [
+      1,
+      4
+    ]
+  },
+  "dietary": [],
+  "experience": [],
   "coverage": "some",
   "relevant_source_ids": [
     1,
@@ -77,6 +91,7 @@
       "published": ""
     }
   ],
+  "under_the_radar": false,
   "place": {
     "id": "node-13260171801",
     "name": "A Cup of Joe Coffeehouse",
@@ -90,5 +105,5 @@
     "distance_m": 14,
     "walk_min": 1
   },
-  "generated_at": "2026-12-12 13:50"
+  "generated_at": "2026-12-12 14:05"
 }
