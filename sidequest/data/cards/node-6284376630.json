@@ -1,0 +1,134 @@
+{
+  "hook": "A sunny Little Italy breakfast spot with big French toast and all-day coffee.",
+  "story": [
+    {
+      "text": "A cozy, bohemian-feeling cafe with sun-splashed walls, known as much for breakfast as for coffee.",
+      "source_ids": [
+        1
+      ]
+    },
+    {
+      "text": "The menu is printed with a faux coffee-cup ring, and breakfast runs from oversized scones and bagels to frittatas and French toast.",
+      "source_ids": [
+        6
+      ]
+    },
+    {
+      "text": "Reviewers mention the owner, Jim, greeting guests warmly.",
+      "source_ids": [
+        9
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "French Toast",
+    "why": "Brioche stuffed with sweet cream, topped with strawberries, bananas and raspberry sauce; also the most-reviewed dish on Yelp.",
+    "source_ids": [
+      1,
+      6
+    ]
+  },
+  "local_tip": {
+    "text": "Posted hours show it closed Mondays and open Tuesday from 7:30 am to noon, so check ahead before you go.",
+    "source_ids": [
+      7
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "A good neighborhood breakfast and coffee cafe, but not a Chicago-specific style."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "like",
+    "summary": "Diners praise the food, coffee and service; Time Out also likes the frittatas, French toast and sandwiches."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp showed posted hours and a new menu at 1066 W Taylor St as of November 2026.",
+    "source_ids": [
+      6,
+      7
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "true",
+    "evidence": "Reviewers mention the owner, Jim, personally serving guests.",
+    "source_ids": [
+      9
+    ]
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "cozy",
+      "source_ids": [
+        1
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.timeout.com/chicago/restaurants/demitasse-cafe",
+      "title": "Demitasse Cafe | Restaurants in Little Italy, UIC, Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/demitasse-cafe-chicago",
+      "title": "DEMITASSE CAFE - 21 Years in Business - Updated December 2026 - 140 Reviews - 67 Photos - 1066 W Taylor St, Chicago, Illinois - Breakfast & Brunch - Restaurant Reviews - Phone Number - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.yelp.com/biz/demitasse-cafe-chicago?start=20",
+      "title": "DEMITASSE CAFE - Updated November 2026 - 140 Reviews - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.yelp.com/biz/demitasse-cafe-chicago?start=40",
+      "title": "Demitasse Cafe menu photos - Breakfast & Brunch - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d931825-Reviews-Demitasse_Cafe-Chicago_Illinois.html",
+      "title": "DEMITASSE CAFE, Chicago - West Side - Restaurant Reviews ...",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "under_the_radar": true,
+  "place": {
+    "id": "node-6284376630",
+    "name": "Demitasse Coffee",
+    "lat": 41.869618,
+    "lon": -87.6536608,
+    "kind": "cafe",
+    "cuisine": "coffee shop",
+    "address": "1066 West Taylor Street",
+    "website": "",
+    "opening_hours": "",
+    "distance_m": 340,
+    "walk_min": 4
+  },
+  "generated_at": "2026-12-12 14:51"
+}

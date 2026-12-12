@@ -1,0 +1,56 @@
+{
+  "hook": "",
+  "story": [],
+  "must_order": {
+    "dish": "",
+    "why": "",
+    "source_ids": []
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": ""
+  },
+  "locals_vs_critics": {
+    "locals": "unknown",
+    "critics": "unknown",
+    "summary": "Nothing written about this place turned up."
+  },
+  "status": {
+    "value": "unknown",
+    "evidence": "Not confirmed either way. Check before you go.",
+    "source_ids": []
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [],
+  "coverage": "none",
+  "relevant_source_ids": [],
+  "sources": [],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-14018241865",
+    "name": "605 Commons",
+    "lat": 41.8721772,
+    "lon": -87.647975,
+    "kind": "fast_food",
+    "cuisine": "",
+    "address": "750 South Halsted Street",
+    "website": "https://uicdining.sodexomyway.com/en-us/locations/605-commons",
+    "opening_hours": "",
+    "distance_m": 213,
+    "walk_min": 3
+  },
+  "generated_at": "2026-12-12 14:51"
+}

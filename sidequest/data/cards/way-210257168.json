@@ -1,0 +1,132 @@
+{
+  "hook": "Old-school Northern Italian on Taylor Street, a Little Italy fixture for over 30 years.",
+  "story": [
+    {
+      "text": "Tuscany on Taylor opened in June 1990, serving old-school recipes from Northern Italy. It's one of the original restaurants from the Stefani family's group.",
+      "source_ids": [
+        2
+      ]
+    },
+    {
+      "text": "Owner Phil Stefani started in 1980 with a first restaurant on Fullerton Avenue. The Taylor Street spot has drawn notables like Michael Jordan, Bill Clinton and Joe Biden.",
+      "source_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "The pandemic shut it down on March 17, 2020. It reopened for dinner that July, as one of the few full-service Italian places on Taylor Street still going.",
+      "source_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "",
+    "why": "",
+    "source_ids": []
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Classic Northern Italian cooking, not a style tied specifically to Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "like",
+    "summary": "Diners rave about the Italian meals; press coverage focuses on its long history and Little Italy standing."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp lists current dinner hours at this address, updated December 2026.",
+    "source_ids": [
+      7
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "true",
+    "evidence": "Run by the Stefani family; a managing partner and owner Phil Stefani are both quoted.",
+    "source_ids": [
+      1,
+      2
+    ]
+  },
+  "dietary": [],
+  "experience": [],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    8
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://chicago.suntimes.com/columnists/2020/8/2/21350089/phil-stefani-tuscany-taylor-sister-jean-loyola",
+      "title": "Phil Stefani reopens renowned Tuscany on Taylor but warns: We won\u2019t survive until spring - Chicago Sun-Times",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://blockclubchicago.org/2020/07/28/tuscany-on-taylor-reopens-thursday-after-months-of-being-closed-due-to-coronavirus",
+      "title": "Tuscany On Taylor Reopens Thursday After Months Of Being Closed Due To Coronavirus",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://www.timeout.com/chicago/restaurants/tuscany-taylor",
+      "title": "Tuscany Taylor | Restaurants in Little Italy, UIC, Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://m.yelp.com/biz/tuscany-taylor-chicago?start=200",
+      "title": "TUSCANY - TAYLOR - Updated November 2026 - 535 Reviews",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://m.yelp.com/biz/tuscany-taylor-chicago",
+      "title": "TUSCANY - TAYLOR - Updated December 2026 - 536 Reviews",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d480265-Reviews-Tuscany_on_Taylor-Chicago_Illinois.html",
+      "title": "TUSCANY ON TAYLOR, Chicago - West Side - Restaurant Reviews, ...",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "way-210257168",
+    "name": "Tuscany",
+    "lat": 41.8697265,
+    "lon": -87.6518425,
+    "kind": "restaurant",
+    "cuisine": "italian",
+    "address": "1014 West Taylor Street",
+    "website": "https://www.tuscanychicago.com/location/chicago/",
+    "opening_hours": "",
+    "distance_m": 208,
+    "walk_min": 3
+  },
+  "generated_at": "2026-12-12 14:51"
+}

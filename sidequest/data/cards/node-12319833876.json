@@ -1,0 +1,157 @@
+{
+  "hook": "Black and woman-owned South Loop coffee spot known for sweet flavored roasts and a gallery-style seating area.",
+  "story": [
+    {
+      "text": "Founder Christian launched Chicago French Press in 2017 as an online coffee company to help people brew better coffee at home. It started with no storefront.",
+      "source_ids": [
+        4
+      ]
+    },
+    {
+      "text": "The cafe is Black and woman-owned. Its seating area doubles as a rotating gallery for local artists and hosts book clubs, open mics and kids yoga.",
+      "source_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "It began as a pop-up at the Roosevelt Collection in the South Loop, and the shop is now listed at 1021 S Delano Ct W.",
+      "source_ids": [
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Flavored roast coffee",
+    "why": "The shop is known for sweet roasts like Snicker Doodle, Maple Pecan and Chocolate Blueberry. You can buy bags to brew at home.",
+    "source_ids": [
+      3
+    ]
+  },
+  "local_tip": {
+    "text": "Inside seating is limited. In summer, the patio has plenty of tables with umbrellas.",
+    "source_ids": [
+      1,
+      2
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "It is a local coffee shop and roaster, not a dish or style tied to Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "mixed",
+    "critics": "like",
+    "summary": "Critics like the flavored roasts and the community feel. Diners praise the friendly service but one found the coffee ordinary and the pastries pricey."
+  },
+  "status": {
+    "value": "unknown",
+    "evidence": "Hours are posted, but no recent source confirms it is operating, and the listed address differs from the one given.",
+    "source_ids": [
+      3,
+      7
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "cozy",
+      "source_ids": [
+        2
+      ]
+    },
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        1
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.theinfatuation.com/chicago/guides/black-owned-coffee-shops-in-chicago",
+      "title": "19 Black-Owned Coffee Shops In Chicago - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.theinfatuation.com/chicago/reviews/chicago-french-press",
+      "title": "Chicago French Press - Review -  Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://www.timeout.com/chicago/restaurants/chicago-french-press",
+      "title": "Chicago French Press | Restaurants in Loop, Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://www.timeout.com/chicago/news/chicago-french-press-is-democratizing-the-art-of-home-brewed-coffee-091120",
+      "title": "Chicago French Press is democratizing home-brewed coffee",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://m.yelp.com/biz/chicago-french-press-chicago-3",
+      "title": "Chicago French Press - Coffee & Tea",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://m.yelp.com/biz/chicago-french-press-chicago-4",
+      "title": "Chicago French Press Photos - Coffee Roasteries",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://m.yelp.com/biz/chicago-french-press-chicago-2",
+      "title": "Chicago French Press - Coffee Roasteries",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-12319833876",
+    "name": "Chicago French Press",
+    "lat": 41.8717846,
+    "lon": -87.6506788,
+    "kind": "cafe",
+    "cuisine": "",
+    "address": "801 South Morgan Street",
+    "website": "",
+    "opening_hours": "",
+    "distance_m": 104,
+    "walk_min": 1
+  },
+  "generated_at": "2026-12-12 14:51"
+}

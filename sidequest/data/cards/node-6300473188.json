@@ -1,0 +1,120 @@
+{
+  "hook": "Build-your-own poke bowls in the Loop, with fresh ingredients and friendly service.",
+  "story": [
+    {
+      "text": "Poke Pok\u00e9 is a quick-service spot serving customizable poke bowls, salads, ramen and noodles, and it has three locations around Chicago.",
+      "source_ids": [
+        12
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "",
+    "why": "",
+    "source_ids": []
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Poke is a Hawaiian dish, not a Chicago specialty."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "unknown",
+    "summary": "Diners praise the fresh ingredients, friendly staff and guidance in building a bowl; no critic coverage of this spot."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Diner reviews and a Yelp listing show the Wabash Avenue shop operating, with posted hours of 10:30 to 9 on weekdays.",
+    "source_ids": [
+      6,
+      8
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [
+    {
+      "label": "vegan",
+      "source_ids": [
+        12
+      ]
+    },
+    {
+      "label": "gluten-free",
+      "source_ids": [
+        12
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        12
+      ]
+    }
+  ],
+  "coverage": "thin",
+  "relevant_source_ids": [
+    6,
+    7,
+    8,
+    12
+  ],
+  "sources": [
+    {
+      "id": 6,
+      "url": "https://m.yelp.com/biz/poke-pok%C3%A9-chicago",
+      "title": "Poke Pok\u00e9 - Chicago, Illinois",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d12850709-Reviews-Poke_Poke-Chicago_Illinois.html",
+      "title": "Photos & Restaurant Reviews - POKE POKE, Chicago",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://m.yelp.com/biz/poke-pok%C3%A9-chicago?start=10",
+      "title": "Chicago, Illinois - Poke Pok\u00e9",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 12,
+      "url": "https://tavily.com/knowledge/company/5f0GhhayfMHA",
+      "title": "Poke Pok\u00e9",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": true,
+  "place": {
+    "id": "node-6300473188",
+    "name": "Poke Pok\u00e9",
+    "lat": 41.8803679,
+    "lon": -87.626366,
+    "kind": "restaurant",
+    "cuisine": "poke",
+    "address": "118 South Wabash Avenue",
+    "website": "https://www.pokepokechi.com/",
+    "opening_hours": "Mo-Sa 10:30-21:00; Su 10:30-20:30",
+    "distance_m": 152,
+    "walk_min": 2
+  },
+  "generated_at": "2026-12-12 14:56"
+}

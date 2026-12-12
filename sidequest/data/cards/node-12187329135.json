@@ -1,0 +1,129 @@
+{
+  "hook": "Fast, cheap Thai noodles near UIC, famous for its jade noodles.",
+  "story": [
+    {
+      "text": "A longtime quick-bite spot near UIC. Diners who lived nearby as students say it still tastes like it always did.",
+      "source_ids": [
+        5
+      ]
+    },
+    {
+      "text": "Most of the crowd comes from UIC, and it's known as a no-frills hole in the wall.",
+      "source_ids": [
+        5,
+        9
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Jade Noodles",
+    "why": "Diners call them unique and the best noodles around, and one regular has ordered them with tofu dozens of times. Fried tofu also gets mentions.",
+    "source_ids": [
+      5,
+      9
+    ]
+  },
+  "local_tip": {
+    "text": "Service is fast and the portions are decent, not huge. Skip the average appetizers and go for noodles or curries. Street parking right out front has been possible.",
+    "source_ids": [
+      5
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Thai noodle and curry spot, not a style tied to Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "unknown",
+    "summary": "Diners mostly like it as a cheap, fast, reliable spot, with a few complaints about cleanliness and authenticity. No critic coverage found."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp updated December 2026 shows hours of 11 am to 7:30 pm and a new menu.",
+    "source_ids": [
+      6,
+      7
+    ]
+  },
+  "price_hint": {
+    "value": "$",
+    "source_ids": [
+      9
+    ]
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        5
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sources": [
+    {
+      "id": 5,
+      "url": "https://www.yelp.com/biz/thai-bowl-chicago/reviews/tofu",
+      "title": "Reviews - Fried Tofu from Thai Bowl - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/thai-bowl-chicago",
+      "title": "THAI BOWL - Updated December 2026 - 432 Reviews - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.yelp.com/biz/thai-bowl-chicago?start=220",
+      "title": "Thai Bowl - Chicago - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d521335-Reviews-Thai_Bowl-Chicago_Illinois.html",
+      "title": "THAI BOWL, Chicago - Restaurant Reviews, Photos & Phone Number",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d521335-Reviews-or15-Thai_Bowl-Chicago_Illinois.html",
+      "title": "THAI BOWL, Chicago - West Side - Restaurant Reviews, Photos & Phone Number - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "under_the_radar": true,
+  "place": {
+    "id": "node-12187329135",
+    "name": "Thai Bowl",
+    "lat": 41.8693078,
+    "lon": -87.6530582,
+    "kind": "restaurant",
+    "cuisine": "thai",
+    "address": "1049 West Taylor Street",
+    "website": "",
+    "opening_hours": "",
+    "distance_m": 315,
+    "walk_min": 4
+  },
+  "generated_at": "2026-12-12 14:51"
+}

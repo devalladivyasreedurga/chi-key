@@ -1,0 +1,127 @@
+{
+  "hook": "A clubby Loop chophouse with a wine bar, steps from the theaters.",
+  "story": [
+    {
+      "text": "It pairs a clubby chophouse and raw bar with a small wine bar that has its own separate entrance.",
+      "source_ids": [
+        2
+      ]
+    },
+    {
+      "text": "A reviewer noted friendly buzz, well-spaced tables and staff used to serving people in a hurry.",
+      "source_ids": [
+        1
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "",
+    "why": "",
+    "source_ids": []
+  },
+  "local_tip": {
+    "text": "Handy for a pre-show dinner: one diner ate here before seeing Hamilton at the theater across the street.",
+    "source_ids": [
+      8
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "A classic steakhouse style found in many cities."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "mixed",
+    "summary": "Diners rave about food and service; a critic found the menu uneven but liked the room and service."
+  },
+  "status": {
+    "value": "unknown",
+    "evidence": "Not confirmed either way. Check before you go.",
+    "source_ids": []
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "lively",
+      "source_ids": [
+        1,
+        7
+      ]
+    },
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        1
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    2,
+    6,
+    7,
+    8
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.chicagobusiness.com/article/20130112/ISSUE03/301129988/dining-review-grillroom-chophouse",
+      "title": "Dining review: Grillroom Chophouse - Crain's Chicago Business",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.chicagobusiness.com/article/20000521/HOLD/100014334/the-grillroom",
+      "title": "The Grillroom - Crain's Chicago Business",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://m.yelp.com/biz/the-grillroom-chophouse-and-wine-bar-chicago-2?start=200",
+      "title": "The Grillroom Chophouse & Wine Bar - Steakhouses",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://m.yelp.com/biz/the-grillroom-chophouse-and-wine-bar-chicago-2",
+      "title": "The Grillroom Chophouse & Wine Bar - Steakhouses",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d12827937-Reviews-The_Grill_room-Chicago_Illinois.html",
+      "title": "THE GRILL ROOM, Chicago - Downtown / The Loop - Menu, Prices ...",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-2446587867",
+    "name": "The Grill Room",
+    "lat": 41.8806134,
+    "lon": -87.6286511,
+    "kind": "restaurant",
+    "cuisine": "steak house",
+    "address": "33 West Monroe Street",
+    "website": "https://www.grillroom-chicago.com/",
+    "opening_hours": "",
+    "distance_m": 69,
+    "walk_min": 1
+  },
+  "generated_at": "2026-12-12 14:56"
+}

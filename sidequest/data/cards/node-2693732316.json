@@ -1,0 +1,152 @@
+{
+  "hook": "Late-night Mexican-American classics and a giant Super King Burrito, served well into the early morning.",
+  "story": [
+    {
+      "text": "Taco Burrito King is a well-known local Chicago chain, popular with late-night crowds for its fajitas, tacos, quesadillas, sopes and tamales.",
+      "source_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "The Super King Burrito is a 13.5-inch flour tortilla packed with your choice of meat, beans, cheese, lettuce, tomato and sour cream.",
+      "source_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Super King Burrito",
+    "why": "A 13.5-inch flour tortilla stuffed with meat, beans, cheese, lettuce, tomato and sour cream. One diner liked it with pastor and no sour cream.",
+    "source_ids": [
+      1,
+      2,
+      8
+    ]
+  },
+  "local_tip": {
+    "text": "Hours run late, until about 2:30 am. Later at night it can get rowdy, so expect a lively crowd.",
+    "source_ids": [
+      7,
+      8
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "It's a Chicago-area Mexican-American chain, not a dish or style unique to Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "mixed",
+    "critics": "like",
+    "summary": "Critics enjoy it as a satisfying late-night stop, while diners are split, with complaints about quality and service and praise for the big burrito."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Posted hours at 811 W Jackson list 10 am to 2:30 am on weekdays.",
+    "source_ids": [
+      7
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        1,
+        10
+      ]
+    },
+    {
+      "tag": "lively",
+      "source_ids": [
+        1,
+        8
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    2,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.timeout.com/chicago/restaurants/best-late-night-delivery-restaurants-chicago",
+      "title": "11 Delicious Late-Night Delivery Restaurants in Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.timeout.com/chicago/restaurants/taco-burrito-king",
+      "title": "Taco Burrito King | Restaurants in Greektown, Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d5584541-Reviews-Taco_Burrito_King-Chicago_Illinois.html",
+      "title": "TACO BURRITO KING, Chicago - 811 W Jackson Blvd, West Side - Menu & Prices - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.yelp.com/biz/taco-burrito-king-chicago-26",
+      "title": "Taco Burrito King - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.yelp.com/brands/taco-burrito-king",
+      "title": "Taco Burrito King Reviews | Read Customer Service Reviews of tacoburritoking.com",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://www.yelp.com/menu/taco-burrito-king-chicago-16/item/super-king-burrito",
+      "title": "Super King Burrito - Menu - Taco Burrito King - Chicago - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 10,
+      "url": "https://www.yelp.com/biz/taco-burrito-king-chicago-15",
+      "title": "TACO BURRITO KING - Updated November 2026 - 123 Reviews - 61 Photos - 3216 N Harlem Ave, Chicago, Illinois - Mexican - Restaurant Reviews - Phone Number - Yelp",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-2693732316",
+    "name": "Taco Burrito King",
+    "lat": 41.877817,
+    "lon": -87.6477689,
+    "kind": "fast_food",
+    "cuisine": "mexican",
+    "address": "811 West Jackson Boulevard",
+    "website": "",
+    "opening_hours": "",
+    "distance_m": 632,
+    "walk_min": 8
+  },
+  "generated_at": "2026-12-12 14:52"
+}

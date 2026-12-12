@@ -1,0 +1,135 @@
+{
+  "hook": "A West Loop coffee stop with a big menu, steady with UIC students and neighbors.",
+  "story": [
+    {
+      "text": "Ground Up has served coffee at 900 W. Van Buren St. for years. It moved to curbside pickup and delivery when dine-in was banned in 2020.",
+      "source_ids": [
+        1
+      ]
+    },
+    {
+      "text": "In late 2020 it added specialty groceries to stay afloat in the West Loop. It also has a River North location.",
+      "source_ids": [
+        2
+      ]
+    },
+    {
+      "text": "The company says it sources beans globally and roasts locally. It was founded in 2017.",
+      "source_ids": [
+        9
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "",
+    "why": "",
+    "source_ids": []
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "A neighborhood coffee shop, not tied to a Chicago-specific dish."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "unknown",
+    "summary": "Diners call it a good, solid coffee shop with an expansive menu; press coverage is about how it adapted to the pandemic, not its quality."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp listing updated December 2026 shows current weekday hours at this address.",
+    "source_ids": [
+      6
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        8,
+        9
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    2,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://blockclubchicago.org/2020/03/16/chicagos-coffee-shops-going-to-go-only-to-comply-with-governors-ban-on-restaurant-dining",
+      "title": "Chicago's Coffee Shops Going 'To-Go Only' To Comply With Governor's ...",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://blockclubchicago.org/2020/11/09/ground-up-coffee-adds-speciality-groceries-to-stay-afloat-in-west-loop",
+      "title": "Ground Up Coffee Adds Speciality Groceries To Stay Afloat In West Loop",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://m.yelp.com/biz/ground-up-chicago",
+      "title": "GROUND UP - Updated December 2026 - 178 Reviews - 177 Photos",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://m.yelp.com/biz/ground-up-chicago?start=40",
+      "title": "GROUND UP - Updated December 2026 - 178 Reviews - 177 Photos",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.yelp.com/biz/ground-up-chicago?osq=best+coffee+shops&start=10",
+      "title": "Ground Up - Coffee & Tea Near Me - Chicago, Illinois - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://tavily.com/knowledge/company/weTp7Ll4rhUh",
+      "title": "Ground Up Coffee & Bites",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-4953114355",
+    "name": "Ground Up",
+    "lat": 41.8767732,
+    "lon": -87.6497113,
+    "kind": "cafe",
+    "cuisine": "coffee shop",
+    "address": "900 West Van Buren Street",
+    "website": "https://groundupchicago.com",
+    "opening_hours": "Mo-Fr 06:00-18:00; Sa-Su 07:30-17:00",
+    "distance_m": 446,
+    "walk_min": 6
+  },
+  "generated_at": "2026-12-12 14:52"
+}

@@ -1,0 +1,109 @@
+{
+  "hook": "",
+  "story": [
+    {
+      "text": "A West Loop pizza counter that has hosted local teens shooting short films for the nonprofit Luv City.",
+      "source_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "",
+    "why": "",
+    "source_ids": []
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Reviewers describe a thin, crackery tavern-style crust, but nothing here ties the place itself to a Chicago-only dish."
+  },
+  "locals_vs_critics": {
+    "locals": "mixed",
+    "critics": "unknown",
+    "summary": "Diners range from raves about friendly service and tasty thin-crust pizza to complaints about reheated slices; critic coverage is only about a teen film project."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Diner reviews posted at this address as recently as October 2026.",
+    "source_ids": [
+      5
+    ]
+  },
+  "price_hint": {
+    "value": "$",
+    "source_ids": [
+      5
+    ]
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        5
+      ]
+    }
+  ],
+  "coverage": "thin",
+  "relevant_source_ids": [
+    1,
+    2,
+    5,
+    7
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://chicago.suntimes.com/afternoon-edition-newsletter/2025/01/23/trump-birthright-citizenship-chicago-lawn-luv-city",
+      "title": "A Chicago perspective on birthright citizenship",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://chicago.suntimes.com/entertainment-and-culture/2025/01/25/west-side-filmmaking-luv-city-movies-at-risk-teens",
+      "title": "West Side filmmaking program Luv City is keeping teens off the streets ...",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://m.yelp.com/biz/primos-chicago-pizza-chicago",
+      "title": "PRIMOS CHICAGO PIZZA - Updated December 2026 - 213 Reviews - 72 Photos - Affordability Rating ($) - 816 W Van Buren St, Chicago, Illinois - Pizza - Restaurant Reviews - Phone Number - Menu - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://m.yelp.com/biz/primos-chicago-pizza-chicago-2",
+      "title": "PRIMOS CHICAGO PIZZA - Updated November 2026 - Yelp",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-6239075293",
+    "name": "Primos Chicago Pizza",
+    "lat": 41.8768279,
+    "lon": -87.6482101,
+    "kind": "restaurant",
+    "cuisine": "pizza",
+    "address": "816 West Van Buren Street",
+    "website": "",
+    "opening_hours": "",
+    "distance_m": 570,
+    "walk_min": 7
+  },
+  "generated_at": "2026-12-12 14:52"
+}

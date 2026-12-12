@@ -4,6 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>ChiKey · Unlock Your Chicago</title>
+<link rel="icon" href="/static/logo.png?v=2" />
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <style>
@@ -179,6 +180,42 @@
   .motto { font-size: 13px; }
   @media (max-width: 700px) { #mapview { grid-template-columns: 1fr; } }
   @media (max-width: 600px) { .tile { font-size: 15px; padding: 9px 13px; } .mode b { font-size: 15px; } #homeSearch input { font-size: 17px; } }
+  .modes { flex: none; min-height: 0; height: clamp(118px, 19vh, 180px); width: min(960px, 100%); }
+  .mode { min-height: 0; padding: 28px 8px 24px; }
+  .skyline { height: clamp(130px, 24vh, 300px); }
+  @media (max-width: 600px) { .skyline { height: 120px; } }
+  .hoods { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  /* bigger home cards */
+  .home { gap: clamp(8px, 1.6vh, 22px); }
+  .home .logo { height: clamp(56px, 10vh, 130px); }
+  .modes { height: clamp(180px, 29vh, 300px); width: min(1180px, 100%); }
+  .mode b { font-size: clamp(20px, 3.2vh, 30px); }
+  .skyline { height: clamp(100px, 18vh, 260px); }
+  @media (max-width: 600px) { .modes { height: 190px; } .mode b { font-size: 15px; } .skyline { height: 100px; } }
+  /* map touches */
+  .pin-name { background: #fff; border: 1px solid var(--ice); border-radius: 999px; color: var(--navy); font-weight: 700; font-size: 14px; padding: 3px 10px; box-shadow: 0 4px 10px rgba(11,34,64,.15); }
+  .pin-name::before { display: none; }
+  .hood-label span { display: block; transform: translate(-50%, -50%); white-space: nowrap; width: max-content; font-size: 14px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; color: #2b6f93; text-shadow: 0 0 4px #fff, 0 0 4px #fff; }
+  #map.close-up .hood-label { display: none; }
+  .landmark { pointer-events: none; }
+  .landmark svg { width: 46px; height: 46px; fill: #fff; stroke: var(--navy); stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
+  .leaflet-marker-icon > div { transition: transform .15s; }
+  .leaflet-marker-icon.lit { z-index: 2000 !important; }
+  .leaflet-marker-icon.lit > div { transform: scale(1.6); }
+  .spot.lit { border-color: var(--red); transform: translateY(-2px); }
+  /* smaller home logo, key beside the name, highlighted story rows */
+  .home .logo { height: clamp(40px, 7vh, 84px); }
+  #brandSmall { font-size: 24px; }
+  #brandSmall img { height: 30px; }
+  body.on-home #brandSmall { visibility: visible; width: auto; overflow: visible; }
+  details.lore, details.must { border: 2px solid var(--red); border-radius: 18px; padding: 0 16px; margin: 8px 0; background: #fdeef1; }
+  details.must { border-color: var(--sky); background: #e8f5fc; }
+  details.lore > summary, details.must > summary { font-size: 21px; }
+  details.must > summary em { color: var(--navy); font-weight: 800; }
+  .leaflet-marker-icon.picked { z-index: 2000 !important; }
+  .leaflet-marker-icon.picked > div { transform: scale(1.5); }
+  .leaflet-marker-icon.picked::after { content: ""; position: absolute; inset: -6px; border-radius: 50%; border: 3px solid var(--red); animation: pulse 1.3s ease-out infinite; pointer-events: none; }
+  @keyframes pulse { from { transform: scale(.6); opacity: 1; } to { transform: scale(2.4); opacity: 0; } }
 </style>
 </head>
 <body class="on-home">
@@ -192,7 +229,7 @@
 
 <header id="top">
   <select id="area" aria-label="Location"></select>
-  <button id="brandSmall" aria-label="Home"><span>Chi<em>Key</em></span></button>
+  <button id="brandSmall" aria-label="Home"><img src="/static/logo.png?v=2" alt="" /><span>Chi<em>Key</em></span></button>
   <div id="right"><button id="homeBtn">⌂ Home</button><button id="menuBtn" aria-label="Menu">☰</button></div>
   <nav id="menu" hidden>
     <button data-go="home">Home</button><button data-go="chat">Ask ChiKey</button><button data-go="near">Discover near me</button><button data-go="profile">Your profile</button><small>Healthier People. Thriving Family Businesses. Stronger Communities.</small>
@@ -311,7 +348,7 @@ const store = {
   get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
 };
-const state = { presets: [], area: "Chicago", here: null, places: [], byId: {}, cards: {}, stars: [], pins: [], route: null, hereMarker: null,
+const state = { presets: [], area: "Chicago", here: null, places: [], byId: {}, cards: {}, stars: [], pins: [], marks: {}, route: null, hereMarker: null,
                 loaded: false, run: 0, open: null, history: [], mode: "discover", picks: {}, results: [], list: "nearby" };
 const profile = Object.assign({ dietary: [], budget: "", experience: [] }, store.get("profile", {}));
 const FOOD = ["cafe", "restaurant", "bakery", "bar"];
@@ -345,15 +382,45 @@ function ensureMap() {
   const opts = { maxZoom: 19, maxNativeZoom: 16, attribution: "Tiles &copy; Esri" };
   L.tileLayer(esri("World_Light_Gray_Base"), opts).addTo(map);
   L.tileLayer(esri("World_Light_Gray_Reference"), opts).addTo(map);
+  decorate();
   map.on("contextmenu", (e) => { setArea(nearest(e.latlng.lat, e.latlng.lng), e.latlng.lat, e.latlng.lng); showNearby(); });
 }
 function clearMarks() {
-  state.stars.concat(state.pins).forEach((m) => m.remove()); state.stars = []; state.pins = [];
+  state.stars.concat(state.pins).forEach((m) => m.remove()); state.stars = []; state.pins = []; state.marks = {};
   if (state.route) { state.route.remove(); state.route = null; }
 }
 function markHere() {
   if (state.hereMarker) { state.hereMarker.remove(); state.hereMarker = null; }
   if (state.here) state.hereMarker = L.circleMarker(state.here, { radius: 8, color: "#41b6e6", fillOpacity: 1 }).addTo(map).bindTooltip("Search center");
+}
+
+// Neighborhood names and three sketched landmarks, so the pale map still reads as Chicago.
+const HOODS = [["The Loop", 41.8786, -87.6278], ["West Loop", 41.875, -87.662], ["River North", 41.894, -87.634], ["Pilsen", 41.855, -87.66], ["Chinatown", 41.849, -87.632],
+  ["Lincoln Park", 41.9214, -87.6513], ["Wicker Park", 41.9088, -87.6796], ["Logan Square", 41.9294, -87.7076], ["Andersonville", 41.9762, -87.6683], ["Hyde Park", 41.7943, -87.5907]];
+const LANDMARKS = [
+  ["Willis Tower", 41.8789, -87.6359, '<path d="M13 44V24h5V14h12v10h5v20zM20 14V4M28 14V6M8 44h32"/><path d="M18 22v18M24 16v24M30 22v18" fill="none"/>'],
+  ["Cloud Gate", 41.8827, -87.6205, '<path d="M5 34C3 20 14 13 25 13s21 8 19 20c-1 7-9 8-13 2-4-6-10-6-14 0s-11 5-12-1z"/><path d="M11 26c4-8 22-9 27 0" fill="none"/>'],
+  ["Navy Pier wheel", 41.8917, -87.6055, '<circle cx="24" cy="21" r="17"/><path d="M24 4v34M7 21h34M12 9l24 24M36 9L12 33M24 22L14 45M24 22l10 23M8 45h32" fill="none"/><circle cx="24" cy="21" r="3" fill="#e4002b"/>'],
+];
+function decorate() {
+  const still = (lat, lon, className, html, size) => L.marker([lat, lon], { icon: L.divIcon({ className, html, iconSize: size, iconAnchor: [size[0] / 2, size[1] / 2] }), interactive: false, keyboard: false, zIndexOffset: -1000 }).addTo(map);
+  HOODS.forEach(([name, lat, lon]) => still(lat, lon, "hood-label", `<span>${name}</span>`, [0, 0]));
+  LANDMARKS.forEach(([name, lat, lon, art]) => still(lat, lon, "landmark", `<svg viewBox="0 0 48 48" role="img" aria-label="${name}">${art}</svg>`, [46, 46]));
+  const zoom = () => $("#map").classList.toggle("close-up", map.getZoom() >= 15);
+  map.on("zoomend", zoom); zoom();
+}
+// Pointing at a card lights its pin, and the reverse.
+function light(id, on) {
+  state.marks[id]?.getElement()?.classList.toggle("lit", on);
+  document.querySelectorAll("#list .spot[data-id]").forEach((el) => { if (el.dataset.id === id) el.classList.toggle("lit", on); });
+}
+function link(marker, id) { state.marks[id] = marker; marker.on("mouseover", () => light(id, true)).on("mouseout", () => light(id, false)); }
+for (const [type, on] of [["mouseover", true], ["mouseout", false]])
+  $("#list").addEventListener(type, (e) => { const el = e.target.closest(".spot[data-id]"); if (el) light(el.dataset.id, on); });
+
+// The chosen pin pulses.
+function pick(id) {
+  Object.entries(state.marks || {}).forEach(([key, m]) => m.getElement()?.classList.toggle("picked", key === id));
 }
 
 // ---------- location ----------
@@ -369,35 +436,45 @@ const nearest = (lat, lon) => {
   return best && km(best) < 2.5 ? best.name : "Chicago";
 };
 const inChicago = (lat, lon) => lat > 41.4 && lat < 42.3 && lon > -88.4 && lon < -87.4;
-// Use the visitor's location, snapped to a known neighborhood when close. With fallback, start in Pilsen if unavailable.
-function locate(fallback = true) {
+// One shared request, so the prompt appears once (on opening) and later clicks reuse the answer.
+let asking = null;
+const position = () => (asking ||= new Promise((ok, no) => {
+  if (!navigator.geolocation) return no();
+  navigator.geolocation.getCurrentPosition(ok, no, { timeout: 10000, maximumAge: 300000 });
+}).catch((e) => { asking = null; throw e; }));
+// Use the visitor's own position. Resolves false when there is none; never guesses a neighborhood.
+async function locate() {
   const run = state.run;  // a manual choice made meanwhile wins
-  return new Promise((done) => {
-    let settled = false, timer = null;
-    const finish = (apply) => { if (settled) return; settled = true; clearTimeout(timer); if (run === state.run) apply(); done(); };
-    const fail = () => finish(() => { if (fallback) { const p = state.presets.find((x) => x.key === "pilsen"); setArea(p.name, p.lat, p.lon); } });
-    if (!navigator.geolocation) return fail();
-    if (fallback) timer = setTimeout(fail, 4000);
-    navigator.geolocation.getCurrentPosition((pos) => {
-      const { latitude: lat, longitude: lon } = pos.coords;
-      if (!inChicago(lat, lon)) return fail();
-      finish(() => {
-        const name = nearest(lat, lon), p = state.presets.find((x) => x.name === name);
-        if (p) setArea(p.name, p.lat, p.lon); else setArea("Chicago", lat, lon);
-        $("#area").value = "locate";
-        $("#area").selectedOptions[0].textContent = p ? `📍 My location · ${p.name}` : "📍 My location";
-      });
-    }, fail, { timeout: 10000 });
-  });
+  let pos;
+  try { pos = await position(); } catch { return false; }
+  const lat = +pos.coords.latitude.toFixed(3), lon = +pos.coords.longitude.toFixed(3);
+  if (run !== state.run || !inChicago(lat, lon)) return false;
+  const p = state.presets.find((x) => Math.hypot((x.lat - lat) * 111, (x.lon - lon) * 83) < 0.4);
+  setArea(p ? p.name : "Chicago", lat, lon);
+  $("#area").value = "locate";
+  $("#area").selectedOptions[0].textContent = p ? `📍 My location · ${p.name}` : "📍 My location";
+  return true;
 }
 
 // ---------- nearby ----------
 async function showNearby() {
   state.list = "nearby";
-  if (!state.here) await locate();
-  show("mapview");
+  show("mapview");  // open straight away, then wait for the location
+  if (!state.here) {
+    clearMarks();
+    $("#panelTitle").textContent = "Near you";
+    const hoods = `<div class="hoods">${state.presets.map((p) => `<button class="chip" onclick="pickHood('${esc(p.key)}')">${esc(p.name)}</button>`).join("")}</div>`;
+    const run = state.run;
+    $("#list").innerHTML = `<div class="empty">Finding your location… Click Allow if your browser asks.<br>Or pick a neighborhood:${hoods}</div>`;
+    const ok = await locate();
+    if (!ok) {
+      if (run === state.run) $("#list").innerHTML = `<div class="empty">We couldn't get your location. Pick a neighborhood:${hoods}</div>`;
+      return;
+    }
+    if ($("#mapview").hidden || state.list !== "nearby") return;
+  }
   clearMarks(); markHere();
-  map.setView(state.here, 16, { animate: false });
+  map.setView(state.here, 17, { animate: false });
   $("#panelTitle").textContent = state.area === "Chicago" ? "Near you" : `Near you · ${state.area}`;
   if (state.loaded) { state.places.forEach(addStar); renderList(); return; }
   state.loaded = true;
@@ -416,7 +493,14 @@ async function showNearby() {
     while (queue.length && run === state.run) await fetchCard(queue.shift());
   }));
 }
-function addStar(p) { state.stars.push(L.marker([p.lat, p.lon], { icon: starIcon() }).addTo(map).bindTooltip(p.name).on("click", () => openCard(p.id))); }
+function pickHood(key) {
+  const p = state.presets.find((x) => x.key === key);
+  setArea(p.name, p.lat, p.lon); showNearby();
+}
+function addStar(p) {
+  const m = L.marker([p.lat, p.lon], { icon: starIcon() }).addTo(map).bindTooltip(p.name, { className: "pin-name" }).on("click", () => openCard(p.id));
+  state.stars.push(m); link(m, p.id);
+}
 
 async function fetchCard(p, refresh = false) {
   if (!refresh && state.cards[p.id] && !state.cards[p.id].error) return;
@@ -520,7 +604,7 @@ function renderList() {
   const open = $("#list .passport details")?.open ? "open" : "";
   $("#list").innerHTML = progress + ranked.map((p) => {
     const c = state.cards[p.id];
-    return `<div class="spot ${c?.status?.value === "closed" ? "closed" : ""}" onclick="openCard('${esc(p.id)}')"><div class="grow">
+    return `<div class="spot ${c?.status?.value === "closed" ? "closed" : ""}" data-id="${esc(p.id)}" onclick="openCard('${esc(p.id)}')"><div class="grow">
       <h3>${esc(p.name)}</h3><div class="meta">${esc([distance(p), p.cuisine || p.kind].filter(Boolean).join(" · "))}</div>${shortBadges(c)}</div><span class="arrow">→</span></div>`;
   }).join("") + `<div class="passport"><details ${open}><summary>Dish passport<em>${done}/${PASSPORT.length}</em></summary><div class="in">${PASSPORT.map((d, i) =>
       `<label><input type="checkbox" ${passport[d] ? "checked" : ""} onchange="stamp(${i}, this.checked)"> ${esc(d)}</label>`).join("")}</div></details></div>`;
@@ -540,7 +624,7 @@ function renderPick(id) {
 }
 function renderResults() {
   if ($("#mapview").hidden) return;
-  $("#list").innerHTML = state.results.map((p, i) => `<div class="spot" onclick="openCard('${esc(p.id)}')">${pickHTML(p.id, i + 1)}</div>`).join("");
+  $("#list").innerHTML = state.results.map((p, i) => `<div class="spot" data-id="${esc(p.id)}" onclick="openCard('${esc(p.id)}')">${pickHTML(p.id, i + 1)}</div>`).join("");
 }
 // The map only appears once the visitor chooses a place.
 function showResults(openId) {
@@ -551,12 +635,16 @@ function showResults(openId) {
   const pinned = state.results.filter((p) => p.lat != null);
   state.results.forEach((p, i) => {
     if (p.lat == null) return;
-    state.pins.push(L.marker([p.lat, p.lon], { icon: numIcon(i + 1), zIndexOffset: 500 }).addTo(map).bindTooltip(p.name).on("click", () => openCard(p.id)));
+    const m = L.marker([p.lat, p.lon], { icon: numIcon(i + 1), zIndexOffset: 500 }).addTo(map).bindTooltip(p.name, { permanent: true, direction: "right", offset: [14, 0], className: "pin-name" }).on("click", () => openCard(p.id));
+    state.pins.push(m); link(m, p.id);
   });
   if (state.mode === "adventure" && pinned.length > 1) state.route = L.polyline(pinned.map((p) => [p.lat, p.lon]), { color: "#e4002b", weight: 4, dashArray: "6 8" }).addTo(map);
   const target = state.byId[openId];
   if (target?.lat != null) map.setView([target.lat, target.lon], 16, { animate: false });
-  else if (pinned.length) map.fitBounds(L.latLngBounds(pinned.map((p) => [p.lat, p.lon])), { padding: [50, 50], maxZoom: 16, animate: false });
+  else if (pinned.length) {
+    const bounds = L.latLngBounds(pinned.map((p) => [p.lat, p.lon]));
+    map.fitBounds(bounds, { padding: [45, 45], maxZoom: 16, animate: false });
+  }
   renderResults();
   if (openId) openCard(openId);
 }
@@ -685,9 +773,13 @@ function openCard(id) {
   const c = p.food === false ? null : state.cards[id];
   const sameCard = state.open === id;
   state.open = id;
-  if (!sameCard && p.lat != null && map) map.panInside([p.lat, p.lon], { paddingTopLeft: [60, 60], paddingBottomRight: [Math.min($("#drawer").offsetWidth + 40, map.getSize().x - 120), 60] });
+  pick(id);
+  if (!sameCard && p.lat != null && map) {  // zoom to the place, left of the story panel
+    const z = Math.max(map.getZoom(), 17), covered = Math.min($("#drawer").offsetWidth, map.getSize().x * .7);
+    map.flyTo(map.unproject(map.project([p.lat, p.lon], z).add([covered / 2, 0]), z), z, { duration: 1.1 });
+  }
   const why = p.why ? fold("Why ChiKey picked it", "", `<p>${esc(p.why)}${chips(p.sources)}</p>`) : "";
-  const tryIt = p.try_this ? fold("Try", p.try_this, `<p>${esc(p.try_this)}${chips(p.sources)}</p>`) : "";
+  const tryIt = p.try_this ? fold("★ Must try", p.try_this, `<p>${esc(p.try_this)}${chips(p.sources)}</p>`, "must") : "";
   let body = `<h2>${esc(p.name)}</h2><div class="meta">${esc([p.when, distance(p), p.cuisine || p.kind, p.address].filter(Boolean).join(" · "))}</div>`;
   if (p.food === false) body += why + tryIt;
   else if (!c) body += '<p class="meta">Reading up on this one…</p>' + why;
@@ -697,7 +789,7 @@ function openCard(id) {
     if (c.hook) body += `<p class="drawer-hook">${esc(c.hook)}</p>`;
     if (c.story?.length) body += fold("✶ The lore", "", c.story.map((s) => `<p>${esc(s.text)}${cite(s.source_ids, c)}</p>`).join(""), "lore");
     const dish = c.must_order?.dish;
-    if (dish) body += fold("Must order", dish, `<p><b>${esc(dish)}</b>${cite(c.must_order.source_ids, c)}<br>${esc(c.must_order.why)}</p>`);
+    if (dish) body += fold("★ Must order", dish, `<p><b>${esc(dish)}</b>${cite(c.must_order.source_ids, c)}<br>${esc(c.must_order.why)}</p>`, "must");
     body += fold("Good to know", "", goodToKnow(c)) + why;
     if (c.local_tip?.text) body += fold("Local tip", "", `<p>${esc(c.local_tip.text)}${cite(c.local_tip.source_ids, c)}</p>`);
     const m = c.locals_vs_critics || {};
@@ -722,7 +814,7 @@ function openCard(id) {
   if (!sameCard) $("#drawer").scrollTop = 0;
   $("#drawer").classList.add("open");
 }
-function closeDrawer() { state.open = null; $("#drawer").classList.remove("open"); }
+function closeDrawer() { pick(null); state.open = null; $("#drawer").classList.remove("open"); }
 document.addEventListener("keydown", (e) => { if (e.key === "Escape") { closeDrawer(); $("#menu").hidden = true; } });
 
 // ---------- start ----------
@@ -734,7 +826,7 @@ api("/api/presets").then((ps) => {
   const mine = $("#area").options[0];
   mine.textContent = "📍 Locating…";
   $("#area").value = "locate";
-  locate(false).then(() => {
+  locate().then(() => {
     if (mine.textContent !== "📍 Locating…") return;
     mine.textContent = "📍 My location (off)";
     if ($("#area").value === "locate") $("#area").value = "chicago";
@@ -742,7 +834,7 @@ api("/api/presets").then((ps) => {
 });
 $("#area").onchange = async (e) => {
   const value = e.target.value;
-  if (value === "locate") await locate();
+  if (value === "locate") { state.run++; state.here = null; state.loaded = false; state.places = []; if (!$("#mapview").hidden) return showNearby(); await locate(); }
   else if (value === "chicago") setArea("Chicago");
   else { const p = state.presets.find((x) => x.key === value); setArea(p.name, p.lat, p.lon); }
   if (!$("#mapview").hidden) { if (state.here) showNearby(); else show("home"); }

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import math
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 import httpx
@@ -51,20 +52,25 @@ out center tags;
 """
 
 
+def _post(url: str, query: str) -> dict:
+    resp = httpx.post(url, data={"data": query}, headers={"User-Agent": "chikey/0.1 (hackathon demo)"}, timeout=12)
+    resp.raise_for_status()
+    return resp.json()
+
+
 def _fetch(query: str) -> dict:
+    """Ask all the public mirrors at once and take the first answer. Two rounds, since they fail at random."""
     last_err: Exception | None = None
-    for url in OVERPASS_URLS * 2:  # public mirrors fail at random, so go round twice
+    for _ in range(2):
+        pool = ThreadPoolExecutor(len(OVERPASS_URLS))
         try:
-            resp = httpx.post(
-                url,
-                data={"data": query},
-                headers={"User-Agent": "chikey/0.1 (hackathon demo)"},
-                timeout=12,
-            )
-            resp.raise_for_status()
-            return resp.json()
-        except Exception as exc:  # try the next mirror
-            last_err = exc
+            for done in as_completed([pool.submit(_post, url, query) for url in OVERPASS_URLS]):
+                try:
+                    return done.result()
+                except Exception as exc:
+                    last_err = exc
+        finally:
+            pool.shutdown(wait=False, cancel_futures=True)  # don't wait for the slow ones
     raise RuntimeError(f"Overpass API unavailable: {last_err}")
 
 

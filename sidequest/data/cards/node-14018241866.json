@@ -1,0 +1,56 @@
+{
+  "hook": "",
+  "story": [],
+  "must_order": {
+    "dish": "",
+    "why": "",
+    "source_ids": []
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": ""
+  },
+  "locals_vs_critics": {
+    "locals": "unknown",
+    "critics": "unknown",
+    "summary": "Nothing written about this place turned up."
+  },
+  "status": {
+    "value": "unknown",
+    "evidence": "Not confirmed either way. Check before you go.",
+    "source_ids": []
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [],
+  "coverage": "none",
+  "relevant_source_ids": [],
+  "sources": [],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-14018241866",
+    "name": "Sandella's Flatbread Cafe",
+    "lat": 41.8706439,
+    "lon": -87.649655,
+    "kind": "fast_food",
+    "cuisine": "sandwich",
+    "address": "850 West Taylor Street",
+    "website": "",
+    "opening_hours": "Mo-Fr 09:30-16:00",
+    "distance_m": 49,
+    "walk_min": 1
+  },
+  "generated_at": "2026-12-12 14:51"
+}

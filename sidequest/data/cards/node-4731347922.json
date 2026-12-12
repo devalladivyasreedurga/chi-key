@@ -1,0 +1,151 @@
+{
+  "hook": "A Rosebud Italian spot in the Loop with a big outdoor piazza, though it appears to have closed.",
+  "story": [
+    {
+      "text": "Rosetta Italian served classic Rosebud-style Italian fare, with steaks, seafood and some new dishes, near Chicago's downtown entertainment venues.",
+      "source_ids": [
+        6
+      ]
+    },
+    {
+      "text": "It was known for one of the largest outdoor patios in the city, plus an indoor room with red wood paneling, chandeliers and white linen tablecloths.",
+      "source_ids": [
+        6,
+        9
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "",
+    "why": "",
+    "source_ids": []
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Italian-American fare, not a dish tied only to Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "unknown",
+    "summary": "Diners praised the portions, price and ambiance; no Chicago critic coverage found."
+  },
+  "status": {
+    "value": "closed",
+    "evidence": "Listings for this address are marked closed and Rosebud's page says it is moving on.",
+    "source_ids": [
+      6,
+      8,
+      10,
+      11,
+      12
+    ]
+  },
+  "price_hint": {
+    "value": "$$$",
+    "source_ids": [
+      6
+    ]
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [
+    {
+      "label": "vegetarian options",
+      "source_ids": [
+        6
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "tag": "date night",
+      "source_ids": [
+        6,
+        9
+      ]
+    }
+  ],
+  "coverage": "thin",
+  "relevant_source_ids": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/rosetta-italian-chicago-2?start=80",
+      "title": "ROSETTA ITALIAN - CLOSED - Updated February 2026 - 273 Photos & 415 Reviews - 1 S Dearborn St, Chicago, Illinois - Italian - Restaurant Reviews - Phone Number - Menu - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d26666145-Reviews-Rosetta_Italian-Chicago_Illinois.html",
+      "title": "ROSETTA ITALIAN, Chicago - Restaurant Reviews & Phone Number",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.yelp.com/biz/rosetta-italian-chicago-2?start=40",
+      "title": "Rosetta Italian - Chicago, Illinois - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://www.yelp.com/biz/rosetta-italian-chicago-2",
+      "title": "Rosetta Italian - Chicago, Illinois - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 10,
+      "url": "https://www.yelp.com/biz/rosetta-italian-chicago-2?start=120",
+      "title": "Rosetta Italian - Chicago, Illinois - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 11,
+      "url": "https://www.mapquest.com/us/illinois/rosetta-italian-634432834",
+      "title": "Rosetta Italian - CLOSED, 1 S Dearborn St, Chicago, IL 60603, US - MapQuest",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 12,
+      "url": "https://www.facebook.com/p/Rosebud-Rosetta-Italian-100091568169017",
+      "title": "Rosebud Rosetta Italian | Chicago IL",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-4731347922",
+    "name": "Rosetta Italian",
+    "lat": 41.8814165,
+    "lon": -87.6289457,
+    "kind": "restaurant",
+    "cuisine": "italian",
+    "address": "1 South Dearborn Street",
+    "website": "https://rosebudrestaurants.com/",
+    "opening_hours": "Mo-Fr 11:00-21:00; Sa 16:00-21:00",
+    "distance_m": 91,
+    "walk_min": 1
+  },
+  "generated_at": "2026-12-12 14:56"
+}

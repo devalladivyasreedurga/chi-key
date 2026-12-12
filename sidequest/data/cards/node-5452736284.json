@@ -1,0 +1,183 @@
+{
+  "hook": "Old-school West Loop red-sauce Italian with big portions, near the United Center and a favorite before Hawks games.",
+  "story": [
+    {
+      "text": "Viaggio has been around for more than 10 years, which is about 50 in West Loop years. It has the feel of a neighborhood institution.",
+      "source_ids": [
+        4
+      ]
+    },
+    {
+      "text": "It moved to a new spot across the street from its old location. Longtime regulars say it is still warm and inviting.",
+      "source_ids": [
+        5
+      ]
+    },
+    {
+      "text": "The Chicago Reader named it one of its best new restaurants in 2008, calling it an upscale southern Italian red-sauce joint.",
+      "source_ids": [
+        2
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Meatball salad",
+    "why": "Critics tell you to get it, and regulars name it a favorite alongside the chicken marsala.",
+    "source_ids": [
+      4,
+      5
+    ]
+  },
+  "local_tip": {
+    "text": "Portions are big, and the Sunday Gravy pasta could feed a table. Ask your server how much to order. Music can run loud.",
+    "source_ids": [
+      1,
+      5
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Southern Italian red-sauce cooking you can find in many cities."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "like",
+    "summary": "Diners rave about the food and service. Critics call it tasty, comforting and reliable, though not cutting-edge."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp and Tripadvisor show December 2026 updates and a January 2026 visit at this address.",
+    "source_ids": [
+      5,
+      6,
+      7
+    ]
+  },
+  "price_hint": {
+    "value": "$$$",
+    "source_ids": [
+      3
+    ]
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "date night",
+      "source_ids": [
+        3
+      ]
+    },
+    {
+      "tag": "cozy",
+      "source_ids": [
+        5,
+        12
+      ]
+    }
+  ],
+  "coverage": "rich",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    12
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.timeout.com/chicago/restaurants/viaggio-ristorante-lounge",
+      "title": "Viaggio Ristorante & Lounge | Restaurants in West Loop, Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://chicagoreader.com/food/food-issue-2008-best-new-chicago-restaurants",
+      "title": "Food Issue 2008: Best New Chicago Restaurants",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://www.theinfatuation.com/chicago/guides/chicago-italian-restaurants",
+      "title": "The Best Casual Italian Restaurants In Chicago - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://www.theinfatuation.com/chicago/guides/the-west-loop-italian-restaurant-power-rankings",
+      "title": "The West Loop Italian Restaurant Power Rankings - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.yelp.com/biz/viaggio-ristorante-and-lounge-chicago?start=140",
+      "title": "VIAGGIO RESTAURANT CHICAGO - Updated December 2026 - 950 Reviews - 557 Photos - 1027 W Madison St, Chicago, Illinois - Italian - Restaurant Reviews - Phone Number - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d1474992-Reviews-Viaggio_Restaurant_Chicago-Chicago_Illinois.html",
+      "title": "VIAGGIO RESTAURANT CHICAGO - West Side - Restaurant Reviews, Photos & Reservations - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.yelp.com/biz/viaggio-ristorante-and-lounge-chicago?start=280",
+      "title": "VIAGGIO RESTAURANT CHICAGO - Updated December 2026 - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.yelp.com/biz/viaggio-ristorante-and-lounge-chicago?start=600",
+      "title": "Viaggio Restaurant Chicago - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://www.yelp.com/biz/viaggio-ristorante-and-lounge-chicago?start=440",
+      "title": "Viaggio Restaurant Chicago - Italian - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 12,
+      "url": "https://www.concerthotels.com/restaurant/viaggio-ristorante-and-lounge/1442",
+      "title": "Viaggio Ristorante and Lounge \u2013 Italian Dining Near Chicago Music Venues | ConcertHotels.com",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-5452736284",
+    "name": "Viaggio Ristorante & Lounge",
+    "lat": 41.8814724,
+    "lon": -87.6532669,
+    "kind": "restaurant",
+    "cuisine": "italian",
+    "address": "1027 West Madison Street",
+    "website": "https://www.viaggiochicago.com/",
+    "opening_hours": "Su-Th 16:00-21:00; Fr-Sa 16:00-22:00",
+    "distance_m": 625,
+    "walk_min": 8
+  },
+  "generated_at": "2026-12-12 14:52"
+}

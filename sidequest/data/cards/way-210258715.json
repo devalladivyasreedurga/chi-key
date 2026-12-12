@@ -1,0 +1,132 @@
+{
+  "hook": "Old-school Little Italy sub shop, run by the Fontano family for generations.",
+  "story": [
+    {
+      "text": "Aniello Fontano opened a grocery here after World War I. In the 1960s Fontano's Subs opened at the corner of Carpenter and Polk, across from the family's other shop, Carm's.",
+      "source_ids": [
+        3
+      ]
+    },
+    {
+      "text": "The shop is still run by the second and third generations of the family, and it has since grown into a small chain.",
+      "source_ids": [
+        3
+      ]
+    },
+    {
+      "text": "Regulars treat it as their Little Italy favorite, the kind of place people ate at weekly.",
+      "source_ids": [
+        1
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "The Blockbuster",
+    "why": "Ham, salami, capicola, provolone and Swiss on French bread, with lettuce, tomato, mayo, oil and vinegar, plus hot or mild giardiniera.",
+    "source_ids": [
+      2
+    ]
+  },
+  "local_tip": {
+    "text": "Subs come from six inches up to three feet, so size up for a group. Meatball subs and the Big Al and Wise Guy get praise too.",
+    "source_ids": [
+      2,
+      8
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "It's a classic Italian sub shop. Giardiniera gives it a Chicago touch, but the style isn't unique to the city."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "like",
+    "summary": "Diners call them the best subs in town, and critics praise the shop as a lunch and cheap-eats staple."
+  },
+  "status": {
+    "value": "unknown",
+    "evidence": "Not confirmed either way. Check before you go.",
+    "source_ids": []
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "true",
+    "evidence": "Run by the second and third generations of the Fontano family.",
+    "source_ids": [
+      3
+    ]
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    8
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://theinfatuation.com/chicago/reviews/fontanos",
+      "title": "Fontano\u2019s - Review - University Village - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.timeout.com/chicago/restaurants/fontanos-subs-pizzeria",
+      "title": "Fontano's Subs & Pizzeria | Restaurants in Loop, Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://chicago.suntimes.com/2018/10/17/18479968/chicago-little-italy-restaurants-bars-shops",
+      "title": "Chicago\u2019s Little Italy guide: Restaurants, bars and shops - Chicago Sun-Times",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://www.timeout.com/chicago/restaurants/the-best-restaurants-in-little-italy-and-university-village",
+      "title": "Best restaurants in Little Italy and University Village - Time Out",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d794681-Reviews-The_Original_Fontano_s_Subs_Little_Italy-Chicago_Illinois.html",
+      "title": "THE ORIGINAL FONTANO'S SUBS LITTLE ITALY, Chicago",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "way-210258715",
+    "name": "Fontano's Subs",
+    "lat": 41.8720651,
+    "lon": -87.6534324,
+    "kind": "fast_food",
+    "cuisine": "sandwich",
+    "address": "728 South Carpenter Street",
+    "website": "",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-16:00; Su off",
+    "distance_m": 308,
+    "walk_min": 4
+  },
+  "generated_at": "2026-12-12 14:51"
+}

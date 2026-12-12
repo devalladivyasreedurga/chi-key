@@ -1,0 +1,66 @@
+{
+  "hook": "",
+  "story": [],
+  "must_order": {
+    "dish": "",
+    "why": "",
+    "source_ids": []
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": ""
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "unknown",
+    "summary": "One diner review is positive; no critic coverage of this place."
+  },
+  "status": {
+    "value": "unknown",
+    "evidence": "Not confirmed either way. Check before you go.",
+    "source_ids": []
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [],
+  "coverage": "thin",
+  "relevant_source_ids": [
+    6
+  ],
+  "sources": [
+    {
+      "id": 6,
+      "url": "https://m.yelp.com/biz/the-bite-chicago",
+      "title": "The Bite - Chicago, Illinois - Yelp",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "under_the_radar": true,
+  "place": {
+    "id": "node-12187329101",
+    "name": "the Bite",
+    "lat": 41.8696126,
+    "lon": -87.6535636,
+    "kind": "fast_food",
+    "cuisine": "burger, shawarma",
+    "address": "1062 West Taylor Street",
+    "website": "",
+    "opening_hours": "",
+    "distance_m": 333,
+    "walk_min": 4
+  },
+  "generated_at": "2026-12-12 14:51"
+}

@@ -1,0 +1,164 @@
+{
+  "hook": "Colorful, retro West Loop matcha cafe with creative lattes, smoothie bowls and light bites.",
+  "story": [
+    {
+      "text": "Matcha Cita opened its West Loop cafe on April 25, 2022, after starting as a Lincoln Park pop-up. Owners Bianca Pearson and Vincent Lujan run it.",
+      "source_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "The name loosely means 'Matcha Date' in Spanish, a play on the timeless coffee date. Pearson started it out of a love of matcha and interior design.",
+      "source_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "The space is bold and bright, with pastels, tropical wallpaper, disco balls, neon signs and floral swings. A second location opened inside Studio Three in River North.",
+      "source_ids": [
+        2
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Purple Haze latte",
+    "why": "The signature drink: matcha with lavender, CBD and oat milk.",
+    "source_ids": [
+      1,
+      2
+    ]
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "A matcha cafe, not a dish or style tied to Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "like",
+    "summary": "Critics praise the creative drinks and photo-ready look; a diner found the space small but cute, with slow drinks."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp posted weekly hours for this address, and the cafe has been active recently.",
+    "source_ids": [
+      6,
+      10
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "lively",
+      "source_ids": [
+        2,
+        11
+      ]
+    }
+  ],
+  "coverage": "rich",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.timeout.com/chicago/news/two-adorable-matcha-centric-cafes-just-opened-in-chicago-042922",
+      "title": "Two adorable matcha-centric caf\u00e9s just opened in Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://blockclubchicago.org/2022/10/07/matcha-cita-opens-second-location-inside-studio-three-in-river-north",
+      "title": "Matcha Cita Opens Second Location Inside Studio Three In River North",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://blockclubchicago.org/2021/04/01/matchacita-opens-in-lincoln-park-bringing-creative-matcha-focused-drinks-dishes-to-north-side",
+      "title": "Matchacita Opens In Lincoln Park, Bringing Creative, Matcha-Focused Drinks, Dishes To North Side",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://blockclubchicago.org/2024/04/30/taste-of-randolph-2024-friko-phantom-planet-the-beaches-and-more-set-to-play-revamped-event",
+      "title": "Taste Of Randolph 2024: Friko, Phantom Planet, The Beaches And More Set To Play Revamped Event",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/matcha-cita-chicago?start=40",
+      "title": "Matcha Cita - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d27762279-Reviews-Matcha_Cita-Chicago_Illinois.html",
+      "title": "MATCHA CITA, Chicago - West Side - Restaurant Reviews, Phone Number & Reservations - Order Online Food Delivery - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.yelp.com/biz/matcha-cita-chicago",
+      "title": "Matcha Cita - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 10,
+      "url": "https://www.tiktok.com/@jan.g018/video/7673690121186594062",
+      "title": "Matcha Cita West Loop Chicago \u2013 Best Matcha Near 1017 W Lake St",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 11,
+      "url": "https://www.partyslate.com/venues/matcha-cita",
+      "title": "Matcha Cita | Chicago Venue | PartySlate",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "chat-matchacita1017westlakestreet",
+    "name": "Matcha Cita",
+    "kind": "cafe",
+    "cuisine": "",
+    "address": "1017 West Lake Street",
+    "lat": 41.8854038,
+    "lon": -87.6528669,
+    "walk_min": 0,
+    "website": "",
+    "opening_hours": ""
+  },
+  "generated_at": "2026-12-12 14:58"
+}

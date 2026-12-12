@@ -1,0 +1,147 @@
+{
+  "hook": "Tall, jiggly Japanese souffl\u00e9 pancakes in the Loop, a short walk from Michigan Ave.",
+  "story": [
+    {
+      "text": "Hanabusa means 'the floral house' in Japanese. The Chicago cafe opened around 2019 at 29 E. Madison as the second location after one in Toronto.",
+      "source_ids": [
+        1
+      ]
+    },
+    {
+      "text": "It specializes in souffl\u00e9 pancakes, which are much taller than American pancakes and have a custard-like center. Flavors include matcha, chocolate and jasmine tea.",
+      "source_ids": [
+        1
+      ]
+    },
+    {
+      "text": "It's a small space, planned for about 25 seats, with savory sandwiches, coffee and tea alongside the pancakes.",
+      "source_ids": [
+        1
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Nutella souffl\u00e9 pancakes",
+    "why": "Airy pancakes with Nutella, whipped cream, powdered sugar and nuts, balancing sweet toppings with a light texture.",
+    "source_ids": [
+      3
+    ]
+  },
+  "local_tip": {
+    "text": "The entrance is easy to miss on Madison, so look for the sign out front.",
+    "source_ids": [
+      6
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Souffl\u00e9 pancakes come from Japan, not Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "love",
+    "summary": "Diners and writers both praise the pancakes as a rare find in the city."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp showed the cafe updated December 2026, with recent reviews at this address.",
+    "source_ids": [
+      6
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        7
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    11
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://blockclubchicago.org/2019/08/15/hanabusa-japanese-cafe-will-bring-super-fluffy-souffle-pancakes-to-the-loop",
+      "title": "Hanabusa Japanese Cafe Will Bring Super Fluffy 'Souffle Pancakes' To The Loop",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://chicagoreader.com/food/nutella-souffle-pancakes-hanabusa-cafe",
+      "title": "Nutella souffle pancakes at Hanabusa Cafe",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://chicagoreader.com/food/reader-bites/nutella-souffle-pancakes-hanabusa-cafe",
+      "title": "Reader Bites: Nutella souffle pancakes at Hanabusa Cafe - Chicago Reader",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://chicagoreader.com/category/reader-bites/page/2",
+      "title": "Reader Bites Archives - Page 2 of 3 - Chicago Reader",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://chicagoreader.com/category/food/reader-bites/feed",
+      "title": "Reader Bites Archives - Chicago Reader",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://m.yelp.com/biz/hanabusa-cafe-chicago",
+      "title": "HANABUSA CAFE - Updated December 2026 - 576 Reviews",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d23403198-Reviews-Hanabusa_Cafe-Chicago_Illinois.html",
+      "title": "HANABUSA CAFE, Chicago - Theater District - Photos & Restaurant Reviews",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-8094523239",
+    "name": "Hanabusa",
+    "lat": 41.8819385,
+    "lon": -87.6267071,
+    "kind": "cafe",
+    "cuisine": "",
+    "address": "29 East Madison Street",
+    "website": "https://www.hanabusacafechicago.com",
+    "opening_hours": "",
+    "distance_m": 149,
+    "walk_min": 2
+  },
+  "generated_at": "2026-12-12 14:56"
+}

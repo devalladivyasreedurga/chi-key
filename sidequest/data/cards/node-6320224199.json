@@ -1,0 +1,56 @@
+{
+  "hook": "",
+  "story": [],
+  "must_order": {
+    "dish": "",
+    "why": "",
+    "source_ids": []
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": ""
+  },
+  "locals_vs_critics": {
+    "locals": "unknown",
+    "critics": "unknown",
+    "summary": "Nothing written about this place turned up."
+  },
+  "status": {
+    "value": "unknown",
+    "evidence": "Not confirmed either way. Check before you go.",
+    "source_ids": []
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [],
+  "coverage": "none",
+  "relevant_source_ids": [],
+  "sources": [],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-6320224199",
+    "name": "Chicago French Press",
+    "lat": 41.8735997,
+    "lon": -87.6510363,
+    "kind": "cafe",
+    "cuisine": "",
+    "address": "601 South Morgan Street",
+    "website": "https://uicdining.sodexomyway.com/en-us/locations/chicago-french-press",
+    "opening_hours": "Mo-Fr 08:00-15:00",
+    "distance_m": 423,
+    "walk_min": 5
+  },
+  "generated_at": "2026-12-12 14:52"
+}

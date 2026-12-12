@@ -1,0 +1,150 @@
+{
+  "hook": "Pink, party-ready Loop cantina with fresh corn tortillas and self-serve tequila machines.",
+  "story": [
+    {
+      "text": "The huge, pink-tinged dining room feels more like a West Loop pregame spot than a Loop restaurant, with self-serve tequila machines and club beats.",
+      "source_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "It sits about a block from the symphony, so it works for a tostada or quesabirria before a concert.",
+      "source_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "Art-filled windows make it hard to tell from the street what's inside.",
+      "source_ids": [
+        10
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Tuna tostada",
+    "why": "A crunchy fresh corn tortilla piled with tuna, spicy mayo and guacamole. The tortillas are the star, and the birria tacos and whole fish with zarandeado sauce are also praised.",
+    "source_ids": [
+      1,
+      2
+    ]
+  },
+  "local_tip": {
+    "text": "The whole fish with plantains and guacamole is a good shareable for a bigger group.",
+    "source_ids": [
+      2
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Modern Mexican cooking, not a style tied to Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "love",
+    "summary": "Critics rave about the tortillas and food; diners like the wide taco range and the chic look."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp showed Monday and Tuesday hours in December 2026, and a Sun-Times lunch guide from December 2026 covers it.",
+    "source_ids": [
+      4,
+      10
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "lively",
+      "source_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "tag": "date night",
+      "source_ids": [
+        7
+      ]
+    }
+  ],
+  "coverage": "rich",
+  "relevant_source_ids": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.theinfatuation.com/chicago/guides/loop-restaurants-chicago",
+      "title": "The 14 Best Restaurants In The Loop - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.theinfatuation.com/chicago/reviews/momento-cantina",
+      "title": "Momento Cantina - Review - Loop - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://www.yelp.com/biz/momento-cantina-chicago",
+      "title": "MOMENTO CANTINA - Updated December 2026 - 106 Reviews - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d34075632-Reviews-Momento_Cantina-Chicago_Illinois.html",
+      "title": "Momento Cantina - Chicago Restaurants - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.facebook.com/thechicagopescetarian/posts/chicagos-prettiest-restaurants-right-now-are-these1-ummo-2-momento-cantina-3-fiy/2106731006932500",
+      "title": "The Chicago Pescetarian on Facebook: \"Chicago\u2019s Prettiest Restaurants right now are these! 1) UMMO 2) Momento Cantina 3) Fiya 4) Hiro Izak\u2026\"",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 10,
+      "url": "https://chicago.suntimes.com/food-drink/2026/12/08/where-to-eat-lunch-chicago-loop-restaurants",
+      "title": "10 restaurants to grab lunch in Chicago\u2019s Loop - Chicago Sun-Times",
+      "kind": "critic",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-12893352949",
+    "name": "Momento Cantina",
+    "lat": 41.8809573,
+    "lon": -87.6265238,
+    "kind": "restaurant",
+    "cuisine": "mexican",
+    "address": "36 East Monroe Street",
+    "website": "https://www.momentocantina.com",
+    "opening_hours": "",
+    "distance_m": 122,
+    "walk_min": 2
+  },
+  "generated_at": "2026-12-12 14:56"
+}

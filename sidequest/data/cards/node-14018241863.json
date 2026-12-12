@@ -1,0 +1,74 @@
+{
+  "hook": "",
+  "story": [],
+  "must_order": {
+    "dish": "",
+    "why": "",
+    "source_ids": []
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": ""
+  },
+  "locals_vs_critics": {
+    "locals": "unknown",
+    "critics": "unknown",
+    "summary": "No reviews yet from diners or critics."
+  },
+  "status": {
+    "value": "unknown",
+    "evidence": "Not confirmed either way. Check before you go.",
+    "source_ids": []
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [],
+  "coverage": "none",
+  "relevant_source_ids": [
+    6,
+    7
+  ],
+  "sources": [
+    {
+      "id": 6,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d27921834-Reviews-Cor_Coffee-Chicago_Illinois.html?m=66525",
+      "title": "COR COFFEE, Chicago - West Side - Restaurant Reviews & Phone ...",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://m.yelp.com/biz/st-john-paul-ii-newman-center-chicago",
+      "title": "ST. JOHN PAUL II NEWMAN CENTER - Updated December 2026",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-14018241863",
+    "name": "Cor Coffee",
+    "lat": 41.8724115,
+    "lon": -87.6516716,
+    "kind": "cafe",
+    "cuisine": "coffee shop",
+    "address": "700 South Morgan Street",
+    "website": "https://jp2newman.org/cor/",
+    "opening_hours": "Mo-Fr 09:00-16:00",
+    "distance_m": 209,
+    "walk_min": 3
+  },
+  "generated_at": "2026-12-12 14:51"
+}

@@ -1,0 +1,187 @@
+{
+  "hook": "A 1930 red-sauce family joint in Little Italy, still run by the founders' grandson.",
+  "story": [
+    {
+      "text": "Opened in 1930 and still run by the same family. Joey DiBuono, grandson of founders Joseph DiBuono and Teresa Tufano, took over in 1980 and now runs it with his daughter Darci.",
+      "source_ids": [
+        2,
+        1
+      ]
+    },
+    {
+      "text": "It won a James Beard Award in the America's Classics category in 2008.",
+      "source_ids": [
+        2
+      ]
+    },
+    {
+      "text": "There's no sign on the door and no printed menu, just a chalkboard. Regulars fill the room, so it can feel like crashing a family reunion.",
+      "source_ids": [
+        1,
+        3
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Lemon chicken Vesuvio",
+    "why": "The house specialty, heavy on garlic. Regulars order it without looking at the chalkboard.",
+    "source_ids": [
+      11
+    ]
+  },
+  "local_tip": {
+    "text": "Dine-in is cash only, so bring cash.",
+    "source_ids": [
+      14
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Classic Italian-American red-sauce cooking, a style found in many cities."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "love",
+    "summary": "Critics praise the old-school charm and good prices. Diners mention good service and a 4-star Yelp rating."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Hours posted for Tuesday through Sunday, and a 2026 Time Out listing shows it operating.",
+    "source_ids": [
+      9,
+      11
+    ]
+  },
+  "price_hint": {
+    "value": "$$",
+    "source_ids": [
+      1,
+      13
+    ]
+  },
+  "family_owned": {
+    "value": "true",
+    "evidence": "Run by the founders' grandson with his daughter and sisters.",
+    "source_ids": [
+      1,
+      2
+    ]
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "cozy",
+      "source_ids": [
+        10
+      ]
+    }
+  ],
+  "coverage": "rich",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    13,
+    14
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.theinfatuation.com/chicago/reviews/tufanos-vernon-park-tap",
+      "title": "Tufano\u2019s Vernon Park Tap - Review - University Village - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://chicago.suntimes.com/2018/10/17/18479968/chicago-little-italy-restaurants-bars-shops",
+      "title": "Chicago\u2019s Little Italy guide: Restaurants, bars and shops - Chicago Sun-Times",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://www.theinfatuation.com/chicago/guides/best-restaurants-little-italy-university-village",
+      "title": "The Best Restaurants In Little Italy And University Village - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://chicagoreader.com/food/old-school-italian-2",
+      "title": "Old-School Italian",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d428855-Reviews-Tufano_s_Vernon_Park_Tap-Chicago_Illinois.html",
+      "title": "TUFANO'S VERNON PARK TAP, Chicago - West Side - Menu, Prices & Restaurant Reviews - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/tufanos-vernon-park-tap-chicago?start=20",
+      "title": "Tufano's Vernon Park Tap menu photos - Chicago",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://m.yelp.com/biz/tufanos-vernon-park-tap-chicago",
+      "title": "Tufano's Vernon Park Tap menu photos - Italian",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 10,
+      "url": "https://us.trip.com/restaurant/united-states/chicago/detail/tufano-s-vernon-park-tap-17090102",
+      "title": "Tufano's Vernon Park Tap (, Chicago) - Restaurant reviews, menu & contact | Trip.com",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 11,
+      "url": "https://www.timeout.com/chicago/restaurants/tufanos-vernon-park-tap",
+      "title": "Tufano\u2019s Vernon Park Tap | Restaurants in Little Italy, UIC, Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 13,
+      "url": "https://www.gayot.com/restaurants/tufanos-vernon-park-tap-chicago-il-60607_5ch99236.html",
+      "title": "Tufano's Vernon Park Tap Restaurant Chicago IL Reviews | GAYOT",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 14,
+      "url": "https://www.yelp.com/questions/tufanos-vernon-park-tap-do-you-still-have-a-cash-only-policy/tt9CTAXyldozjPGZGuIzQg",
+      "title": "Do you still have a cash only policy? \u2014 Tufano's Vernon Park Tap",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-4399383916",
+    "name": "Tufano's Vernon Park Tap",
+    "lat": 41.8728335,
+    "lon": -87.654064,
+    "kind": "restaurant",
+    "cuisine": "italian",
+    "address": "1073 West Vernon Park Place",
+    "website": "https://sites.google.com/site/tufanosrestaurant/",
+    "opening_hours": "Tu-Th 11:00-20:30, Fr 11:00-21:00, Sa 16:00-21:00, Su 15:00-20:00",
+    "distance_m": 361,
+    "walk_min": 5
+  },
+  "generated_at": "2026-12-12 14:52"
+}

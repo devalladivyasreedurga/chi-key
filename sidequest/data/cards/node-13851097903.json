@@ -1,0 +1,100 @@
+{
+  "hook": "Mexico City-style tacos with spicy salsa, steps from Millennium Park in the Loop.",
+  "story": [
+    {
+      "text": "Momento began as a pop-up at Lollapalooza in 2024 and stayed on through the summer in Grant Park.",
+      "source_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "The Mexican-owned team later opened a full-service restaurant in the Loop with self-order kiosks. Their website warns that the salsa here really does bite.",
+      "source_ids": [
+        1
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Carne asada taco",
+    "why": "A Yelp reviewer raved about how well the carne asada is seasoned, with a spicy kick and great taste.",
+    "source_ids": [
+      6
+    ]
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Mexico City-style tacos are not tied to Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "unknown",
+    "summary": "A diner praises the carne asada at this Wabash spot; critics have not reviewed this location, only the related Grant Park stand and Monroe Street restaurant."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp listing for 44 S Wabash Ave was updated December 2026 with a recent review.",
+    "source_ids": [
+      6
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [],
+  "coverage": "thin",
+  "relevant_source_ids": [
+    1,
+    2,
+    6
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://blockclubchicago.org/2025/05/12/here-are-the-latest-restaurants-and-bars-opening-downtown",
+      "title": "Here Are The Latest Restaurants And Bars Opening Downtown",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.theinfatuation.com/chicago/reviews/momento-taqueria",
+      "title": "Momento Taqueria - Review -  Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://m.yelp.com/biz/momento-taquer%C3%ADa-chicago",
+      "title": "MOMENTO TAQUER\u00cdA - Updated December 2026 - 11 Photos",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-13851097903",
+    "name": "Momento Taquer\u00eda",
+    "lat": 41.8809801,
+    "lon": -87.6263887,
+    "kind": "fast_food",
+    "cuisine": "mexican",
+    "address": "44 South Wabash Avenue",
+    "website": "https://www.momentotaqueria.com",
+    "opening_hours": "",
+    "distance_m": 133,
+    "walk_min": 2
+  },
+  "generated_at": "2026-12-12 14:56"
+}

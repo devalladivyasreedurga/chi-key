@@ -1,0 +1,125 @@
+{
+  "hook": "Cajun-style seafood boil sold by the pound, with your pick of sauces and spice levels.",
+  "story": [
+    {
+      "text": "It sits at 1045 W Madison St, between Aberdeen and Carpenter, and is known for fresh seafood sold by weight.",
+      "source_ids": [
+        9,
+        12
+      ]
+    },
+    {
+      "text": "Guests build their own meal by choosing sauces and spice levels for a Cajun-style seafood boil in a cozy room.",
+      "source_ids": [
+        12
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Cajun-style seafood boil",
+    "why": "Fresh seafood sold by weight, tossed in your choice of sauce and spice level.",
+    "source_ids": [
+      12
+    ]
+  },
+  "local_tip": {
+    "text": "Hours vary by day and it opens later on Sundays, so check before you go.",
+    "source_ids": [
+      9
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Cajun-style seafood boils are common in many cities, not a Chicago specialty."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "unknown",
+    "summary": "Diners praise the very fresh seafood; no critic coverage of this restaurant found."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp showed it with new menu and reviews updated December 2026 at this address.",
+    "source_ids": [
+      7
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "cozy",
+      "source_ids": [
+        12
+      ]
+    }
+  ],
+  "coverage": "thin",
+  "relevant_source_ids": [
+    6,
+    7,
+    8,
+    9,
+    12
+  ],
+  "sources": [
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/madison-crab-house-chicago?start=120",
+      "title": "Madison Crab House - Restaurant Reviews - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.yelp.com/biz/madison-crab-house-chicago?start=100",
+      "title": "MADISON CRAB HOUSE - Updated December 2026 - 236 Reviews",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.yelp.com/biz/madison-crab-house-chicago",
+      "title": "Madison Crab House - Chicago, Illinois - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d23765013-Reviews-Madison_Crab_House-Chicago_Illinois.html",
+      "title": "MADISON CRAB HOUSE, Chicago - Photos & Restaurant Reviews",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 12,
+      "url": "https://www.myguidechicago.com/pt/restaurantes/frutos-do-mar",
+      "title": "Frutos do Mar in Chicago | My Guide Chicago",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": true,
+  "place": {
+    "id": "way-210269296",
+    "name": "Madison Crab House",
+    "lat": 41.8814002,
+    "lon": -87.6538144,
+    "kind": "restaurant",
+    "cuisine": "seafood",
+    "address": "1045 West Madison Street",
+    "website": "https://madisoncrabhouserestaurant.com/",
+    "opening_hours": "Mo-Th 12:30-21:00; Fr-Sa 12:30-22:00; Su 13:00-20:00",
+    "distance_m": 608,
+    "walk_min": 8
+  },
+  "generated_at": "2026-12-12 14:52"
+}

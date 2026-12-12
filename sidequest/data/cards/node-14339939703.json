@@ -1,0 +1,182 @@
+{
+  "hook": "Mission-style burritos in the Loop, back at its original Dearborn spot after a 3.5-year break.",
+  "story": [
+    {
+      "text": "Brothers Leo and Oliver Kremer, inspired by the Bay Area taquerias of their childhood, started Dos Toros in Manhattan in 2009. The Dearborn Street spot was the chain's first outside New York.",
+      "source_ids": [
+        1,
+        10
+      ]
+    },
+    {
+      "text": "The Loop location opened in 2017 at 1 N Dearborn St, left in late 2022, and reopened in May 2026.",
+      "source_ids": [
+        1,
+        2,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "text": "The menu covers burritos, bowls, quesadillas, tacos and salads. The signature Mission-style burrito is layered with melted cheese, avocado, beans and your choice of meat.",
+      "source_ids": [
+        2
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Mission-style burrito",
+    "why": "It's the chain's signature, built with melted cheese, avocado, beans and carnitas, chicken or steak.",
+    "source_ids": [
+      2
+    ]
+  },
+  "local_tip": {
+    "text": "Lines can run long at peak times but move quickly, and seating is limited.",
+    "source_ids": [
+      8
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Mission-style burritos are a San Francisco Bay Area style, and the chain is from New York."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "unknown",
+    "summary": "Diners praise fresh ingredients and friendly staff, with some grumbling about long lines and few seats. Critic coverage is mostly about openings, not reviews."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Reopened May 2026 at 1 N Dearborn St; Yelp updated November 2026.",
+    "source_ids": [
+      2,
+      11,
+      12,
+      7
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "false",
+    "evidence": "It is part of the Founders Table Restaurant Group, which also owns Chopt.",
+    "source_ids": [
+      2,
+      10
+    ]
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        8,
+        9
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.timeout.com/chicago/blog/get-a-1-burrito-and-celebrate-the-opening-of-dos-toros-taqueria-082317",
+      "title": "Get a $1 burrito and celebrate the opening of Dos Toros Taqueria",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://blockclubchicago.org/2026/03/27/naia-brings-huge-patio-to-river-north-kittys-cosmopolitan-club-opens-with-ultra-cold-cocktails",
+      "title": "NAIA Brings Huge Patio To River North, Kitty\u2019s Cosmopolitan Club Opens With Ultra-Cold Cocktails",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://www.timeout.com/chicago/news/get-a-1-burrito-at-the-opening-of-the-latest-dos-toros-location-050318",
+      "title": "Get a $1 burrito at the opening of the latest Dos Toros location",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://www.timeout.com/chicago/news/you-could-win-a-free-burrito-every-day-with-the-new-dos-toros-app-081418",
+      "title": "You could win a free burrito every day with the new Dos Toros app",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://m.yelp.com/biz/dos-toros-taqueria-chicago-2?start=100",
+      "title": "Dos Toros - Burritos, Bowls, and Tacos",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d12947748-Reviews-Dos_Toros_Taqueria-Chicago_Illinois.html",
+      "title": "DOS TOROS TAQUERIA, Chicago - Order Online Food Delivery",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://www.yelp.com/biz/dos-toros-burritos-bowls-and-tacos-chicago",
+      "title": "Dos Toros - Burritos, Bowls, and Tacos",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 10,
+      "url": "https://www.nrn.com/fast-casual/dos-toros-to-reopen-in-chicago",
+      "title": "Dos Toros to reopen in Chicago",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 11,
+      "url": "https://www.instagram.com/reel/DYiQjZEMLhC",
+      "title": "Hey, Chicago. After a 3.5 year hiatus, Dos Toros has just reopened ...",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 12,
+      "url": "https://www.facebook.com/dostorostaqueria/posts/the-time-has-come-dos-toros-returns-to-chicago-on-may-19th-join-us-as-we-re-open/1382556287240676",
+      "title": "The time has come: Dos Toros returns to Chicago on May 19th! Join ...",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-14339939703",
+    "name": "Dos Toros",
+    "lat": 41.8821436,
+    "lon": -87.6291739,
+    "kind": "fast_food",
+    "cuisine": "mexican",
+    "address": "",
+    "website": "",
+    "opening_hours": "",
+    "distance_m": 160,
+    "walk_min": 2
+  },
+  "generated_at": "2026-12-12 14:57"
+}

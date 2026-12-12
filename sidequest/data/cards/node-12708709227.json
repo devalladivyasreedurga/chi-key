@@ -1,0 +1,107 @@
+{
+  "hook": "Fiery, well-priced Indian takeout on Taylor Street, with fresh garlic naan and crisp samosas.",
+  "story": [
+    {
+      "text": "It's a takeout-focused Indian kitchen on West Taylor Street, with online ordering and pickup.",
+      "source_ids": [
+        6,
+        10
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Manchurian cauliflower, keema samosa and garlic naan",
+    "why": "Diners rate the cauliflower and keema samosas highly, and the garlic naan is made fresh and costs about $2.25.",
+    "source_ids": [
+      6
+    ]
+  },
+  "local_tip": {
+    "text": "Plan on takeout, since diners report no dine-in. Spice runs hot, so even 'medium' can be very spicy.",
+    "source_ids": [
+      6,
+      7
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Indian takeout curries and samosas are not tied specifically to Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "unknown",
+    "summary": "Diners like the food, value and packaging, though some find it very spicy or the tikka masala heavy. No critic coverage."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Diner reviews dated through September 2025 and a December 2026 listing update show it operating at this address.",
+    "source_ids": [
+      6
+    ]
+  },
+  "price_hint": {
+    "value": "$",
+    "source_ids": [
+      6
+    ]
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        6,
+        10
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    6,
+    7,
+    10
+  ],
+  "sources": [
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/curry-on-fire-chicago-3",
+      "title": "CURRY ON FIRE - Updated December 2026 - 137 Reviews - 100 Photos - 1030 W Taylor St, Chicago, Illinois - Indian - Restaurant Reviews - Phone Number - Menu - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d13119448-Reviews-Curry_on_Fire-Chicago_Illinois.html",
+      "title": "CURRY ON FIRE, Chicago - Photos & Restaurant Reviews",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 10,
+      "url": "https://tavily.com/knowledge/company/5RFigcf2kkxQ",
+      "title": "Curry on Fire Indian Kitchen",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": true,
+  "place": {
+    "id": "node-12708709227",
+    "name": "Curry On Fire",
+    "lat": 41.869643,
+    "lon": -87.6523766,
+    "kind": "restaurant",
+    "cuisine": "indian",
+    "address": "1030 West Taylor Street",
+    "website": "https://www.curryonfirechicago.com",
+    "opening_hours": "",
+    "distance_m": 248,
+    "walk_min": 3
+  },
+  "generated_at": "2026-12-12 14:51"
+}

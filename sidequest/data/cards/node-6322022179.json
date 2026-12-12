@@ -1,0 +1,193 @@
+{
+  "hook": "A pastel Loop patisserie by the Palmer House door, with cupcakes, macarons and espresso.",
+  "story": [
+    {
+      "text": "Founder Teresa Ging left a Wall Street stock analyst job to bake. Her first shop opened downtown on Wabash in 2009.",
+      "source_ids": [
+        5,
+        12,
+        3
+      ]
+    },
+    {
+      "text": "The Palmer House Hilton location was announced in 2016 as a bigger patisserie. It added croissants, crepes, afternoon tea sandwiches and a full espresso bar.",
+      "source_ids": [
+        1
+      ]
+    },
+    {
+      "text": "Sugar Bliss started in 2007 as a catering and delivery business. Ging studied at Le Cordon Bleu in Paris.",
+      "source_ids": [
+        12,
+        13
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Dollar frosting shots",
+    "why": "The shop's signature: flavors like dark chocolate or strawberry cream cheese, topped with a flower design. Cupcakes and macarons are also praised.",
+    "source_ids": [
+      2,
+      3,
+      6
+    ]
+  },
+  "local_tip": {
+    "text": "Seating is small, so plan on grabbing treats to go. Check current hours, since they have been changing.",
+    "source_ids": [
+      6,
+      11
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "A bakery with cupcakes, macarons and pastries, not a Chicago-specific style."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "like",
+    "summary": "Critics liked the frosting shots and cupcakes; diners praise the macarons, bars, decor and friendly staff."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp shows hours for 122 S Wabash, updated December 2026.",
+    "source_ids": [
+      7,
+      9
+    ]
+  },
+  "price_hint": {
+    "value": "$",
+    "source_ids": [
+      2,
+      3
+    ]
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        6
+      ]
+    },
+    {
+      "tag": "cozy",
+      "source_ids": [
+        6
+      ]
+    }
+  ],
+  "coverage": "rich",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    12,
+    13
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.chicagobusiness.com/article/20160229/BLOGS09/160229851/sugar-bliss-to-open-at-palmer-house-hilton",
+      "title": "Sugar Bliss to open at Palmer House Hilton | Crain's Chicago Business",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "http://www.timeout.com/chicago/restaurants/the-best-cupcakes-in-chicago",
+      "title": "Best cupcakes in Chicago: Bakeries and trucks for the sweet treat",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://www.timeout.com/chicago/restaurants/sugar-bliss-cake-boutique",
+      "title": "Sugar Bliss Cake Boutique | Restaurants in Loop, Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.timeout.com/chicago/food-drink/sugar-bliss-cake-boutique",
+      "title": "Sugar Bliss Cake Boutique",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d1233700-Reviews-Sugar_Bliss-Chicago_Illinois.html",
+      "title": "SUGAR BLISS, Chicago - Downtown / The Loop - Menu, Prices & Restaurant Reviews - Order Online Food Delivery - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.yelp.com/biz/sugar-bliss-chicago-2",
+      "title": "SUGAR BLISS - Updated December 2026 - 127 Reviews - 270 Photos",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.tripadvisor.com/LocationPhotoDirectLink-g35805-d1233700-i441757933-Sugar_Bliss-Chicago_Illinois.html",
+      "title": "Photo: Sugar Bliss Patisserie - Chicago - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://m.yelp.com/biz/sugar-bliss-chicago-2?start=180",
+      "title": "SUGAR BLISS - Updated December 2026 - 127 Reviews - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 11,
+      "url": "https://www.instagram.com/reel/DcC5UKnxDr1",
+      "title": "Instagram",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 12,
+      "url": "https://www.fooda.com/blog/restaurant-partner-spotlight-sugar-bliss",
+      "title": "Sugar Bliss: Spreading Sweetness Through Chicago | Fooda",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 13,
+      "url": "https://growchicago.business/2026/09/10/business-spotlight-sugar-bliss",
+      "title": "Business spotlight: Sugar Bliss \u2013 Grow Chicago",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-6322022179",
+    "name": "Sugar Bliss Patisserie",
+    "lat": 41.8802597,
+    "lon": -87.6263553,
+    "kind": "bakery",
+    "cuisine": "",
+    "address": "122 South Wabash Avenue",
+    "website": "https://www.sugarblisspatisserie.com/",
+    "opening_hours": "",
+    "distance_m": 159,
+    "walk_min": 2
+  },
+  "generated_at": "2026-12-12 14:57"
+}

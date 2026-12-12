@@ -1,0 +1,158 @@
+{
+  "hook": "Craft coffee, matcha and all-day baked goods steps from Millennium Park.",
+  "story": [
+    {
+      "text": "It comes from the team behind Goddess and the Grocer, and focuses on craft coffee and baked goods, with salads, soups and sandwiches for lunch and dinner.",
+      "source_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "Owner Tamar Mizrahi runs six Goddess and the Baker locations, known for specialty lattes, pastries and omelets.",
+      "source_ids": [
+        13
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Chagaccino",
+    "why": "A visitor came back three times for the matcha drinks and this mushroom, cinnamon and espresso drink.",
+    "source_ids": [
+      6
+    ]
+  },
+  "local_tip": {
+    "text": "It gets busy and the line can reach the door. Inside seating is communal, with private tables outside. Buy a cup and get your drink free.",
+    "source_ids": [
+      6,
+      8
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "A cafe with coffee, bakes and sandwiches that you could find in many cities."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "unknown",
+    "summary": "Diners praise the friendly staff, drink variety and food; critics only give a short description."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Recent diner reviews from August 2026 describe visits to this Wabash location.",
+    "source_ids": [
+      6
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "true",
+    "evidence": "Owner Tamar Mizrahi runs the Goddess and the Baker locations.",
+    "source_ids": [
+      13
+    ]
+  },
+  "dietary": [
+    {
+      "label": "vegetarian options",
+      "source_ids": [
+        6
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        6
+      ]
+    },
+    {
+      "tag": "lively",
+      "source_ids": [
+        6,
+        8
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    2,
+    6,
+    7,
+    8,
+    9,
+    13
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.timeout.com/chicago/restaurants/goddess-the-baker",
+      "title": "Goddess & The Baker | Restaurants in Loop, Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.timeout.com/chicago/restaurants/goddess-the-baker-2",
+      "title": "Goddess & the Baker | Restaurants in Loop, Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d8040726-Reviews-or135-Goddess_and_the_Baker_33_S_Wabash_Millennium_Park-Chicago_Illinois.html",
+      "title": "GODDESS AND THE BAKER, 33 S WABASH-MILLENNIUM PARK, Chicago - Theater District - Menu, Prices & Restaurant Reviews - Order Online Food Delivery - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d8040726-Reviews-Goddess_and_the_Baker_33_S_Wabash_Millennium_Park-Chicago_Illinois.html",
+      "title": "GODDESS AND THE BAKER, 33 S WABASH-MILLENNIUM PARK ...",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.yelp.com/biz/goddess-and-the-baker-chicago-14?start=860",
+      "title": "Goddess and the Baker, 33 S Wabash-Millennium Park - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://www.yelp.com/biz/goddess-and-the-baker-chicago-14?hrid=T246HUgR8AdFGIeA2B4grg&osq=Armenian+Bakery",
+      "title": "Goddess and the Baker, 33 S Wabash-Millennium Park Photos - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 13,
+      "url": "https://www.juf.org/jewish-chicago/at-the-table",
+      "title": "At the table - JUF \u2013 Together for good",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-4729978589",
+    "name": "Goddess and the Baker",
+    "lat": 41.8814084,
+    "lon": -87.6259452,
+    "kind": "cafe",
+    "cuisine": "",
+    "address": "33 South Wabash Avenue",
+    "website": "https://www.goddessandthebaker.com/",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-20:00; Su 08:00-18:00",
+    "distance_m": 176,
+    "walk_min": 2
+  },
+  "generated_at": "2026-12-12 14:57"
+}

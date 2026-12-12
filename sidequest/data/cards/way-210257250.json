@@ -1,0 +1,170 @@
+{
+  "hook": "Old-school Italian beef and homemade Italian ice on a quiet corner, with a short wait.",
+  "story": [
+    {
+      "text": "Aniello Fontano opened a grocery here after World War I, and the storefront has been a Little Italy staple since 1929.",
+      "source_ids": [
+        1
+      ]
+    },
+    {
+      "text": "In the 1960s it became a restaurant serving Chicago-style hot dogs, Italian beef and subs. Second and third generations of the Fontano family still run it.",
+      "source_ids": [
+        1
+      ]
+    },
+    {
+      "text": "The Italian ice comes in 11 homemade flavors, from lemon and lime to blue raspberry, chocolate and banana.",
+      "source_ids": [
+        2
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Italian beef with jus",
+    "why": "The beef is the main attraction. The jus is peppery like a consomm\u00e9, and the bread is good enough to order the sandwich dry.",
+    "source_ids": [
+      3
+    ]
+  },
+  "local_tip": {
+    "text": "Add a cup of homemade Italian ice, especially in summer. The wait is much shorter than at the busier spots nearby.",
+    "source_ids": [
+      1,
+      2
+    ]
+  },
+  "chicago_only": {
+    "value": true,
+    "why": "Italian beef, Chicago-style hot dogs and Italian ice are classic Chicago neighborhood stand fare."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "love",
+    "summary": "Critics praise the beef and jus. Diners like the fresh food, hot dogs and good-value combos."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Recent diner reviews and a Yelp listing show it operating at 1057 W Polk St.",
+    "source_ids": [
+      7,
+      8,
+      11
+    ]
+  },
+  "price_hint": {
+    "value": "$",
+    "source_ids": [
+      7
+    ]
+  },
+  "family_owned": {
+    "value": "true",
+    "evidence": "Run by second and third generations of the Fontano family.",
+    "source_ids": [
+      1
+    ]
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        3,
+        6
+      ]
+    }
+  ],
+  "coverage": "rich",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    11
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://chicago.suntimes.com/2018/10/17/18479968/chicago-little-italy-restaurants-bars-shops",
+      "title": "Chicago\u2019s Little Italy guide: Restaurants, bars and shops - Chicago Sun-Times",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.timeout.com/chicago/restaurants/carms-beef-and-italian-ice",
+      "title": "Carm's Beef and Italian Ice | Restaurants in Little Italy, UIC, Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://www.theinfatuation.com/chicago/guides/best-restaurants-little-italy-university-village",
+      "title": "The Best Restaurants In Little Italy And University Village - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://theinfatuation.com/chicago/reviews/carms-beef",
+      "title": "Carm's Beef and Italian Ice - Review - University Village - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.theinfatuation.com/chicago/reviews/patio-restaurant",
+      "title": "Patio Restaurant - Review - Little Italy - Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d4199450-Reviews-Carm_s_Little_Italy-Chicago_Illinois.html",
+      "title": "CARM'S LITTLE ITALY, Chicago - Photos & Restaurant Reviews",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.yelp.com/biz/carms-beef-and-italian-ice-chicago",
+      "title": "Carm's Beef & Italian Ice - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.yelp.com/biz/carms-beef-and-italian-ice-chicago?start=40",
+      "title": "Carm's Beef & Italian Ice - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 11,
+      "url": "https://www.instagram.com/p/DaSuRAmuBHq",
+      "title": "Has anyone told you an Italian Beef wouldn't solve your problems? I didn' ...",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "way-210257250",
+    "name": "Carm's Little Italy",
+    "lat": 41.8716481,
+    "lon": -87.6534228,
+    "kind": "fast_food",
+    "cuisine": "",
+    "address": "1057 West Polk Street",
+    "website": "https://www.carmslittleitaly.com",
+    "opening_hours": "",
+    "distance_m": 292,
+    "walk_min": 4
+  },
+  "generated_at": "2026-12-12 14:51"
+}

@@ -1,0 +1,147 @@
+{
+  "hook": "A Loop coffee stop from a homegrown Chicago mini-chain that roasts its own beans.",
+  "story": [
+    {
+      "text": "Dollop started in Uptown. Owner Dan Weiss, a Rogers Park native, bought it from his friends, the original owners, in 2009 and has grown it to around 19 shops.",
+      "source_ids": [
+        2
+      ]
+    },
+    {
+      "text": "The brand roasts its own coffee and makes pastries and breads in its own bakehouse.",
+      "source_ids": [
+        1
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Turmeric chai latte with the veggie sandwich",
+    "why": "A pairing Time Out recommends at Dollop. The sandwich has goat cheese spread, tomato, roasted red peppers and cucumber.",
+    "source_ids": [
+      1
+    ]
+  },
+  "local_tip": {
+    "text": "",
+    "source_ids": []
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "A well-run local coffee chain, but coffee shops like this aren't unique to Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "like",
+    "summary": "Critics praise the fresh baking and laptop-friendly spaces. Diners at this Monroe St shop mention pour-overs and tea, though one wished for better coffee and food."
+  },
+  "status": {
+    "value": "unknown",
+    "evidence": "No recent source confirms operating hours at 55 W Monroe St.",
+    "source_ids": [
+      6
+    ]
+  },
+  "price_hint": {
+    "value": "$",
+    "source_ids": [
+      1,
+      3
+    ]
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "work-friendly",
+      "source_ids": [
+        1
+      ]
+    },
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        8,
+        9
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    2,
+    5,
+    6,
+    8,
+    9
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.timeout.com/chicago/restaurants/best-coffee-shops-in-chicago",
+      "title": "40 Best Coffee Shops in Chicago For A Pick Me Up In 2023",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://blockclubchicago.org/2022/06/08/dollop-cafe-opens-in-the-south-loop-offering-coffee-craft-cocktails-and-a-late-night-menu",
+      "title": "Dollop Cafe Opens In The South Loop, Offering Coffee, Craft Cocktails And A Late-Night Menu",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://www.timeout.com/chicago/restaurants/dollop-coffee-co-2",
+      "title": "Dollop Coffee Co. | Restaurants in Streeterville, Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://blockclubchicago.org/2019/10/31/dollop-coffees-newest-shop-in-ravenswood-opens-with-expanded-breakfast-choices-walk-up-window-to-come",
+      "title": "Dollop Coffee's Newest Shop In Ravenswood Opens With Expanded Breakfast Choices (Walk-Up Window To Come)",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d12362399-Reviews-Dollop_Coffee-Chicago_Illinois.html",
+      "title": "DOLLOP COFFEE, Chicago - 55 W Monroe St, Downtown / The Loop",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.yelp.com/biz/dollop-coffee-chicago-26",
+      "title": "Dollop Coffee - Chicago, Illinois - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://www.yelp.com/biz/dollop-coffee-chicago-20",
+      "title": "Dollop Coffee - Chicago, Illinois - Yelp",
+      "kind": "local",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-12217307930",
+    "name": "Dollop Coffee Co.",
+    "lat": 41.8805838,
+    "lon": -87.6297237,
+    "kind": "cafe",
+    "cuisine": "coffee shop",
+    "address": "55 West Monroe Street",
+    "website": "",
+    "opening_hours": "",
+    "distance_m": 150,
+    "walk_min": 2
+  },
+  "generated_at": "2026-12-12 14:56"
+}

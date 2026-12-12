@@ -1,0 +1,135 @@
+{
+  "hook": "West Loop sushi and ramen under one roof, with a patio for warm nights.",
+  "story": [
+    {
+      "text": "Ryota opened in the West Loop in 2025 as a newer sushi spot, with signature maki and premium sets topped with caviar.",
+      "source_ids": [
+        1
+      ]
+    },
+    {
+      "text": "The menu pairs sushi with three kinds of ramen: Tokyo-style, brothless, or veggie.",
+      "source_ids": [
+        1
+      ]
+    },
+    {
+      "text": "A patio opened for the 2026 season, and the restaurant has teamed up with a guest chef from Thailand.",
+      "source_ids": [
+        8
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Umi Tuna Roll",
+    "why": "One of the most-photographed and most-reviewed dishes on diners' lists, alongside the Kawa Salmon Roll and the Tan Tan Ramen.",
+    "source_ids": [
+      5
+    ]
+  },
+  "local_tip": {
+    "text": "Closed Mondays; open noon to 9:30 pm most days, later on Friday and Saturday. Reservations can be booked online.",
+    "source_ids": [
+      6,
+      7
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Japanese sushi and ramen, not a Chicago-specific style."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "unknown",
+    "summary": "Diners rate it well (4.5 stars on Resy); the one critic note only flags that it exists and hasn't reviewed it."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp showed current hours and recent reviews as of December 2026; a patio opened in April 2026.",
+    "source_ids": [
+      5,
+      6,
+      8
+    ]
+  },
+  "price_hint": {
+    "value": "$",
+    "source_ids": [
+      7
+    ]
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [
+    {
+      "label": "vegetarian options",
+      "source_ids": [
+        1
+      ]
+    }
+  ],
+  "experience": [],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    5,
+    6,
+    7,
+    8
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.theinfatuation.com/chicago/reviews/ryota",
+      "title": "Ryota - Review - West Loop - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.yelp.com/biz/ryota-chicago?msockid=2df90e764b1a6a713cad18b04ae66b58",
+      "title": "RYOTA - Updated December 2026 - 80 Reviews - 239 Photos - 1131 W Madison St, Chicago, Illinois - Sushi Bars - Restaurant Reviews - Phone Number - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/ryota-chicago",
+      "title": "RYOTA - Updated December 2026 - 82 Reviews - 240 Photos - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://resy.com/cities/chicago-il/venues/ryota",
+      "title": "Book Your Ryota Reservation Now on Resy",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.facebook.com/realsergelato/videos/tokyo-style-sushi-and-ramen-in-west-loop-they-also-just-opened-their-new-patio-f/843014328859481",
+      "title": "Sergelato on Facebook: \"TOKYO-STYLE SUSHI AND RAMEN IN WEST LOOP! \ud83c\uddef\ud83c\uddf5 They also just opened their NEW patio for the season!\u2026\"",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": true,
+  "place": {
+    "id": "node-5460629402",
+    "name": "Ryota",
+    "lat": 41.8815052,
+    "lon": -87.6555558,
+    "kind": "restaurant",
+    "cuisine": "sushi",
+    "address": "1131 West Madison Street",
+    "website": "https://ryotachicago.com",
+    "opening_hours": "Mo-Th,Su 12:00-21:30; Fr-Sa 12:00-22:30",
+    "distance_m": 614,
+    "walk_min": 8
+  },
+  "generated_at": "2026-12-12 14:52"
+}

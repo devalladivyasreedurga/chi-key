@@ -1,0 +1,183 @@
+{
+  "hook": "A bank-and-caf\u00e9 hybrid in the Loop with free WiFi, two floors of seating and Verve coffee.",
+  "story": [
+    {
+      "text": "Capital One leased space for this caf\u00e9 in an office-and-retail building at State and Monroe, announced in 2017.",
+      "source_ids": [
+        2
+      ]
+    },
+    {
+      "text": "It is part bank, part caf\u00e9. Anyone can come in, whether they bank with Capital One or not, and the space has ATMs and in-person help from staff called Ambassadors.",
+      "source_ids": [
+        10,
+        4
+      ]
+    },
+    {
+      "text": "It is one of a handful of Capital One caf\u00e9s in Chicago, alongside Lincoln Park, Lakeview and Hyde Park.",
+      "source_ids": [
+        1
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Matcha drink or espresso tonic",
+    "why": "Diners call out the matcha lemonade, espresso tonic and honey lavender latte, and the matcha is discounted for Capital One card users.",
+    "source_ids": [
+      6
+    ]
+  },
+  "local_tip": {
+    "text": "Bring a Capital One card for discounts on drinks. Seating is on two levels, and the cafe has WiFi and power outlets for working.",
+    "source_ids": [
+      6,
+      7,
+      10
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Capital One runs similar caf\u00e9s in many U.S. cities."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "unknown",
+    "summary": "Diners praise the friendly service, bright seating and good drinks; press coverage is about the bank's caf\u00e9 concept, not the food."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Capital One posted about the State Street caf\u00e9 in September 2026, and a visit was shared in April 2026.",
+    "source_ids": [
+      14,
+      12
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "false",
+    "evidence": "It is run by Capital One, a national bank.",
+    "source_ids": [
+      10
+    ]
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "work-friendly",
+      "source_ids": [
+        9,
+        10
+      ]
+    },
+    {
+      "tag": "cozy",
+      "source_ids": [
+        9
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    2,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    14,
+    4
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://blockclubchicago.org/2020/01/23/capital-1-bails-on-wicker-park-lease-tavern-spot-vacant-once-again",
+      "title": "Capital One Bails On Wicker Park Lease, Which Means Prime Former Tavern Spot Vacant Once Again",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.chicagobusiness.com/article/20171115/CRED03/171119933/capital-one-opening-state-street-cafe",
+      "title": "Capital One opening State Street cafe - Crain's Chicago Business",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://www.timeout.com/newyork/news/capital-one-just-opened-a-cafe-in-columbus-circle-that-looks-just-like-a-bank-022725",
+      "title": "Capital One Caf\u00e9s are all around the U.S.: see inside the newest one in NYC",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/capital-one-caf%C3%A9-chicago-5",
+      "title": "CAPITAL ONE CAF\u00c9 - Updated November 2026 - 126 Reviews - 224 Photos - 100 S State St, Chicago, Illinois - Banks & Credit Unions - Phone Number - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d17786627-Reviews-Capital_One_Cafe-Chicago_Illinois.html",
+      "title": "CAPITAL ONE CAF\u00c9, Chicago - 100 S State St, Downtown / The Loop",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://m.yelp.com/biz/capital-one-caf%C3%A9-chicago-6",
+      "title": "Capital One Caf\u00e9 - Chicago, Illinois",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://www.yelp.com/biz/capital-one-cafe-chicago-6",
+      "title": "Capital One Caf\u00e9 - Chicago, Illinois - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 10,
+      "url": "https://www.capitalone.com/local/chicago-statestreet",
+      "title": "Caf\u00e9, Bank & ATM at State Street Chicago | Capital One Caf\u00e9",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 12,
+      "url": "https://www.instagram.com/p/DXwtmluDbcc",
+      "title": "Kelly Stumpe - The Car Mom on Instagram: \"#CapitalOnePartner I had such a fun time at the @capitalonecafe at State Street in Chicago last week\u2026\"",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 14,
+      "url": "https://www.facebook.com/CapitalOneCafe/posts/chicago-enjoy-convenient-banking-at-capital-one-caf%C3%A9-visit-us-at-our-southport-s/1520427386784080",
+      "title": "Capital One Caf\u00e9 on Facebook: \"Chicago, enjoy convenient banking at Capital One Caf\u00e9. Visit us at our Southport, State Street, and \u2026\"",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-12118894952",
+    "name": "Capital One Caf\u00e9 at State Street",
+    "lat": 41.8805553,
+    "lon": -87.6280002,
+    "kind": "cafe",
+    "cuisine": "coffee shop, tea",
+    "address": "100 South State Street",
+    "website": "https://www.capitalone.com/local/chicago-statestreet/",
+    "opening_hours": "Mo-Fr 07:00-19:00; Sa-Su 09:00-18:00",
+    "distance_m": 49,
+    "walk_min": 1
+  },
+  "generated_at": "2026-12-12 14:56"
+}

@@ -1,0 +1,181 @@
+{
+  "hook": "A 1954 walk-up stand in Little Italy serving hand-made Italian ice with real lemon rind.",
+  "story": [
+    {
+      "text": "The DiPaolo family opened Mario's in 1954, and the family still owns and runs it.",
+      "source_ids": [
+        4,
+        9
+      ]
+    },
+    {
+      "text": "Flavors are made by hand from squeezed fruit, sugar and ice, with bits of lemon rind in the lemon.",
+      "source_ids": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "text": "It's a seasonal stand, usually opening around May 1 and closing in September.",
+      "source_ids": [
+        2,
+        4,
+        11
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Lemon Italian ice",
+    "why": "Tart and sweet in good balance, with little chunks of lemon rind for freshness.",
+    "source_ids": [
+      1,
+      2
+    ]
+  },
+  "local_tip": {
+    "text": "It's summer only (about May through September) and cash only. The line moves fast.",
+    "source_ids": [
+      2,
+      4,
+      11,
+      5,
+      7
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Italian ice is made in many cities, though this stand is a Little Italy tradition."
+  },
+  "locals_vs_critics": {
+    "locals": "love",
+    "critics": "love",
+    "summary": "Both praise the natural, not-too-sweet flavors; diners also note how fast the service is."
+  },
+  "status": {
+    "value": "unknown",
+    "evidence": "Seasonal stand; it reopens May 1, 2026, and is closed for the winter now.",
+    "source_ids": [
+      9,
+      11
+    ]
+  },
+  "price_hint": {
+    "value": "$",
+    "source_ids": [
+      2
+    ]
+  },
+  "family_owned": {
+    "value": "true",
+    "evidence": "The DiPaolo family opened it in 1954 and still owns and operates it.",
+    "source_ids": [
+      4
+    ]
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        1,
+        5,
+        7
+      ]
+    }
+  ],
+  "coverage": "rich",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.theinfatuation.com/chicago/reviews/marios-italian-lemonade",
+      "title": "Mario\u2019s Italian Lemonade - Review - Little Italy - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.timeout.com/chicago/restaurants/marios-italian-lemonade",
+      "title": "Mario's Italian Lemonade | Restaurants in Little Italy, UIC, Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://blockclubchicago.org/2025/06/23/the-ultimate-guide-to-chicago-ice-cream-2025-100-spots-for-scoops-popsicles-gelato-italian-ice-and-more",
+      "title": "The Ultimate Guide To Chicago Ice Cream 2025: 100+ Spots For Scoops, Popsicles, Gelato, Italian Ice And More",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://blockclubchicago.org/2023/05/02/marios-italian-lemonade-reopens-for-the-season-in-little-italy",
+      "title": "Mario's Italian Lemonade Reopens For The Season In Little Italy",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.yelp.com/biz/marios-italian-lemonade-chicago?start=460",
+      "title": "1068 W Taylor St, Chicago, Illinois - Mario's Italian Lemonade - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.yelp.com/biz/marios-italian-lemonade-chicago?start=500",
+      "title": "Mario's Italian Lemonade - Chicago - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.yelp.com/biz/marios-italian-lemonade-chicago?start=120",
+      "title": "Mario's Italian Lemonade - Chicago, Illinois - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://secretchicago.com/marios-italian-lemonade-chicago-2026-opening",
+      "title": "Mario's Italian Lemonade to Reopen Next Month in Chicago",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 11,
+      "url": "https://illinoiscommunity.com/articles/chicago-food-neighborhoods-guide",
+      "title": "Chicago Food Neighborhoods | Where to Eat by Area \u00b7 Illinois Community",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "way-1294780459",
+    "name": "Mario's Italian Lemonade",
+    "lat": 41.8695834,
+    "lon": -87.6537266,
+    "kind": "fast_food",
+    "cuisine": "dessert, italian ice",
+    "address": "1068 West Taylor Street",
+    "website": "http://www.marioslemonade.com/",
+    "opening_hours": "10:00-23:00",
+    "distance_m": 346,
+    "walk_min": 4
+  },
+  "generated_at": "2026-12-12 14:51"
+}

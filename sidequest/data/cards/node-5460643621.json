@@ -1,0 +1,167 @@
+{
+  "hook": "Irish-themed West Loop scoop shop with loaded mix-ins, soft serve and shakes on Madison.",
+  "story": [
+    {
+      "text": "The shop leans into an Irish theme, and you can get almost any ice cream topped with Lucky Charms.",
+      "source_ids": [
+        3
+      ]
+    },
+    {
+      "text": "A Greek frozen yogurt shop, billed as Chicago's first, opened at the same West Loop address as part of the Cone family.",
+      "source_ids": [
+        10
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Ice cream with Lucky Charms",
+    "why": "The Irish-theme signature: nearly any ice cream can be topped with the cereal.",
+    "source_ids": [
+      3
+    ]
+  },
+  "local_tip": {
+    "text": "Ask about the buy-one-get-one single scoop deal. The shop says it's open all year, but Tuesday hours have been posted as closed, so check before you go.",
+    "source_ids": [
+      9
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Gourmet ice cream, shakes and soft serve are found everywhere, not tied to Chicago."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "unknown",
+    "summary": "Diners call it a cozy spot with fun flavors and loaded mix-ins; critic coverage is brief and doesn't give a clear verdict."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Instagram posts describe the shop as open all year, with a new frozen yogurt shop opening at 1047 W Madison.",
+    "source_ids": [
+      9,
+      10
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "cozy",
+      "source_ids": [
+        5,
+        6
+      ]
+    },
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        5,
+        7
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.timeout.com/chicago/restaurants/best-ice-cream-in-chicago",
+      "title": "20 Best Ice Cream Shops in Chicago for a Frozen Treat",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://theinfatuation.com/chicago/reviews/cone-gourmet-ice-cream",
+      "title": "Cone Gourmet Ice Cream - Review - West Loop - Chicago - The Infatuation",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://www.timeout.com/chicago/restaurants/cone-gourmet-ice-cream",
+      "title": "Cone Gourmet Ice Cream | Restaurants in West Loop, Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.yelp.com/biz/cone-gourmet-ice-cream-chicago",
+      "title": "CONE GOURMET ICE CREAM - Updated December 2026 - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/cone-gourmet-ice-cream-chicago?start=60",
+      "title": "Cone Gourmet Ice Cream - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d4840080-Reviews-Cone_Gourmet_Ice_Cream-Chicago_Illinois.html",
+      "title": "Cone Gourmet Ice Cream - Chicago Restaurants - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d4840080-Reviews-or15-Cone_Gourmet_Ice_Cream-Chicago_Illinois.html",
+      "title": "CONE GOURMET ICE CREAM, Chicago - West Side - Photos & Restaurant Reviews - Order Online Food Delivery - Tripadvisor",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://www.instagram.com/p/DYw8XD2NDtt",
+      "title": "Buy 1 single scoop of ice cream, get 1 free \ud83c\udf66 See you soon! #conechicago # ...",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 10,
+      "url": "https://www.instagram.com/p/DavRskxkcRD",
+      "title": "NOW OPEN! \ud83d\udccd Cone Gourmet Ice Cream @novafroyo \ud83c\udfd9\ufe0f West Loop \ud83c\udfe0 ...",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-5460643621",
+    "name": "Cone Gourmet Ice Cream",
+    "lat": 41.8814852,
+    "lon": -87.6539786,
+    "kind": "ice_cream",
+    "cuisine": "",
+    "address": "1047 West Madison Street",
+    "website": "https://conechicago.com/",
+    "opening_hours": "Mo-Th 15:00-22:00; Fr-Sa 13:00-00:00; Su 13:00-23:00",
+    "distance_m": 616,
+    "walk_min": 8
+  },
+  "generated_at": "2026-12-12 14:52"
+}

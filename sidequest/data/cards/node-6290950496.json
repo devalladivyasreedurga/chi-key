@@ -1,0 +1,177 @@
+{
+  "hook": "Build your own stir-fry bowl in the Loop, with a few tricks from Time Out for getting it right.",
+  "story": [
+    {
+      "text": "Flat Top Grill is a Chicago-born stir-fry chain. It was bought out of bankruptcy in 2013 by an investor group that planned slow growth.",
+      "source_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "text": "The original North Avenue restaurant closed in May 2013. The chain later overhauled its menu and was sold to bd's Mongolian Grill in 2016.",
+      "source_ids": [
+        4,
+        5,
+        1
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Custom stir-fry bowl with a roti bread stick",
+    "why": "Pick your own sauces and fillings. Add the stick for buttered flatbread before you hand over the bowl; tofu, tempeh and egg are tastier than the meats.",
+    "source_ids": [
+      2,
+      3
+    ]
+  },
+  "local_tip": {
+    "text": "Time Out suggests brown rice, a mix of yellow curry, vindaloo and chile paste, and peanuts. There is no parking nearby, so take transit or find a lot.",
+    "source_ids": [
+      2,
+      7
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "Mongolian-style stir-fry bowls are a chain concept, not a Chicago-specific dish."
+  },
+  "locals_vs_critics": {
+    "locals": "like",
+    "critics": "like",
+    "summary": "Diners call it fresh, filling and clean, with a 3.6 Yelp rating. Time Out is fond of the build-your-own bowl."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Yelp showed this Wabash location with posted hours in December 2026.",
+    "source_ids": [
+      8,
+      7
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [
+    {
+      "label": "vegetarian options",
+      "source_ids": [
+        2
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        10
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.chicagobusiness.com/topic/stir-crazy",
+      "title": "Stir Crazy News & Articles | Crain's Chicago Business",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 2,
+      "url": "https://www.timeout.com/chicago/restaurants/flat-top-grill",
+      "title": "Flat Top Grill | Restaurants in Loop, Chicago",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 3,
+      "url": "https://www.timeout.com/chicago/blog/chicago-get-a-malaysian-restaurant-already",
+      "title": "Chicago, get a Malaysian restaurant already",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 4,
+      "url": "https://www.chicagobusiness.com/article/20130606/CRED03/130609883/bankruptcy-behind-them-flat-top-and-stir-crazy-poised-to-expand-again",
+      "title": "Bankruptcy behind them, Flat Top and Stir Crazy poised to expand ...",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.chicagobusiness.com/article/20160201/BLOGS09/160209993/flat-top-grill-sold-to-bd-s-mongolian-grill",
+      "title": "Flat Top Grill sold to bd's Mongolian Grill - Crain's Chicago Business",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.yelp.com/biz/flat-top-grill-chicago-7?start=240",
+      "title": "Flat Top Grill - Chicago - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 7,
+      "url": "https://www.yelp.com/biz/flat-top-grill-chicago-7?start=60",
+      "title": "FLAT TOP GRILL - Updated December 2026 - 869 Reviews - 533 Photos - 30 S Wabash Ave, Chicago, Illinois - Asian Fusion - Restaurant Reviews - Phone Number - Menu - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.yelp.com/biz/flat-top-grill-chicago-7",
+      "title": "FLAT TOP GRILL - Updated December 2026 - 869 Reviews - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 9,
+      "url": "https://www.yelp.com/biz/flat-top-grill-chicago-7?start=200",
+      "title": "FLAT TOP GRILL - Updated January 2026 - 510 Photos & 800 Reviews - 30 S Wabash Ave, Chicago, Illinois - Asian Fusion - Restaurant Reviews - Phone Number - Menu - Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 10,
+      "url": "https://tavily.com/knowledge/company/3hGmGo2m6uah",
+      "title": "Flat Top Grill",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "node-6290950496",
+    "name": "Flat Top Grill",
+    "lat": 41.8811741,
+    "lon": -87.6263798,
+    "kind": "restaurant",
+    "cuisine": "asian",
+    "address": "30 South Wabash Avenue",
+    "website": "https://www.flattopgrill.com/",
+    "opening_hours": "Su-Th 11:00-22:00; Fr,Sa 11:00-23:00",
+    "distance_m": 136,
+    "walk_min": 2
+  },
+  "generated_at": "2026-12-12 14:56"
+}

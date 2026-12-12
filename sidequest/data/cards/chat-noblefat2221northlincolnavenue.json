@@ -1,0 +1,137 @@
+{
+  "hook": "A matcha-and-breakfast cafe in Lincoln Park that grew out of farmers market lines.",
+  "story": [
+    {
+      "text": "Noble Fat sold matcha at farmers markets before opening its permanent cafe at 2221 N. Lincoln Ave. in Lincoln Park last year.",
+      "source_ids": [
+        1
+      ]
+    },
+    {
+      "text": "It still draws long lines at the Logan Square Farmers Market and Green City Market for both its matcha and its food.",
+      "source_ids": [
+        1
+      ]
+    }
+  ],
+  "must_order": {
+    "dish": "Matcha (try the mango matcha)",
+    "why": "Matcha is what built the following, and a mango matcha shows up in diner photos alongside a longanissa sandwich.",
+    "source_ids": [
+      1,
+      6,
+      10
+    ]
+  },
+  "local_tip": {
+    "text": "The cafe is closed some days, so check current hours before you go; one visitor found it closed on a Wednesday.",
+    "source_ids": [
+      8,
+      10,
+      12
+    ]
+  },
+  "chicago_only": {
+    "value": false,
+    "why": "A matcha and breakfast cafe, not a Chicago-specific dish or style."
+  },
+  "locals_vs_critics": {
+    "locals": "unknown",
+    "critics": "like",
+    "summary": "Press notes the long lines for its matcha and food; diner reviews give no clear verdict."
+  },
+  "status": {
+    "value": "open",
+    "evidence": "Cafe posts hours at 2221 N. Lincoln Ave. and Yelp was updated December 2026.",
+    "source_ids": [
+      5,
+      10
+    ]
+  },
+  "price_hint": {
+    "value": "",
+    "source_ids": []
+  },
+  "family_owned": {
+    "value": "unknown",
+    "evidence": "",
+    "source_ids": []
+  },
+  "dietary": [],
+  "experience": [
+    {
+      "tag": "quick bite",
+      "source_ids": [
+        8,
+        10
+      ]
+    }
+  ],
+  "coverage": "some",
+  "relevant_source_ids": [
+    1,
+    5,
+    6,
+    8,
+    10,
+    12
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://blockclubchicago.org/2026/11/11/3-hour-waits-for-matcha-heres-the-tea-on-chicagos-obsession",
+      "title": "3-Hour Waits For Matcha? Here\u2019s The Tea On Chicago\u2019s Obsession",
+      "kind": "critic",
+      "published": ""
+    },
+    {
+      "id": 5,
+      "url": "https://www.yelp.com/biz/noble-fat-chicago",
+      "title": "NOBLE FAT - Updated December 2026 - 77 Reviews - 151 Photos",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 6,
+      "url": "https://www.m.yelp.com/biz_photos/noble-fat-chicago?rg=1&select=DvMd4rdhEUHa7KrAOOrxpw",
+      "title": "Longanissa sandwhich, mango matcha - Photo of Noble Fat - Updated May, 2026 \u2014 Yelp",
+      "kind": "local",
+      "published": ""
+    },
+    {
+      "id": 8,
+      "url": "https://www.instagram.com/p/DWju_d2FnHT",
+      "title": "Noble Fat - Chicago, IL The space is quiet, clean, minimal. The menu had ...",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 10,
+      "url": "https://www.noblefat.com/home",
+      "title": "Matcha",
+      "kind": "web",
+      "published": ""
+    },
+    {
+      "id": 12,
+      "url": "https://www.facebook.com/NobleFat/posts/a-little-more-time-for-matcha-sunthu-9-am5-pmfrisat-9-am530-pm-extended-hours-/1949848443018669",
+      "title": "Noble Fat winter hours in Lincoln Park Chicago",
+      "kind": "web",
+      "published": ""
+    }
+  ],
+  "under_the_radar": false,
+  "place": {
+    "id": "chat-noblefat2221northlincolnavenue",
+    "name": "Noble Fat",
+    "kind": "cafe",
+    "cuisine": "",
+    "address": "2221 North Lincoln Avenue",
+    "lat": 41.922555,
+    "lon": -87.6443804,
+    "walk_min": 0,
+    "website": "",
+    "opening_hours": ""
+  },
+  "generated_at": "2026-12-12 14:58"
+}
